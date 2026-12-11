@@ -1,0 +1,1869 @@
+problem,lang,variant,claude_verdict,claude_note,run_status,run_output_or_error,your_verdict,your_note,final_verdict
+"Accumulator-factory","python","accumulator-factory-2","yes","closure with nonlocal","ok","<function accumulator.<locals>.f at 0x7efca6e18e00>
+8.3","yes","","yes"
+"Accumulator-factory","java","accumulator-factory-2","yes","closure over an array cell with int/double handling","ok","8.3","yes","","yes"
+"Accumulator-factory","javascript","accumulator-factory-1","yes","closure","ok","function (n) {
+    return (sum += n);
+  }<br>
+8.3","yes","","yes"
+"Accumulator-factory","cpp","accumulator-factory-5","no","fragment: only type-coercion helpers; no accumulator factory; run: does not compile (fragment)","compile_error","main.cpp:1:1: error: ‘boost’ does not name a type","no","","no"
+"Accumulator-factory","go","accumulator-factory","yes","closure with int/float type switch","ok","8.3","yes","","yes"
+"Accumulator-factory","rust","accumulator-factory-2","partial","nightly Fn-trait implementation plus a Number enum and an extra String demo; run: needs a nightly compiler (#![feature])","compile_error","error[E0554]: `#![feature]` may not be used on the stable release channel","partial","","partial"
+"Accumulator-factory","csharp","accumulator-factory","yes","dynamic closure","ok","8.3","yes","","yes"
+"Accumulator-factory","php","accumulator-factory-1","yes","create_function with a static variable (deprecated API); run: fails on PHP 8 (create_function was removed); valid PHP 5/7","runtime_error","PHP Fatal error:  Uncaught Error: Call to undefined function create_function() in /tmp/hc_3hpq0n2z/main.php:4","yes","","yes"
+"Accumulator-factory","ruby","accumulator-factory-3","yes","lambda closure bound as a method","ok","8.3","yes","","yes"
+"Accumulator-factory","kotlin","accumulator-factory","yes","closures, overloaded for Double and Int, with an extra Int demo","ok","8.3
+8","yes","","yes"
+"Accumulator-factory","ocaml","accumulator-factory","yes","ref-cell closure (floats only)","ok","8.3","yes","","yes"
+"Accumulator-factory","haskell","accumulator-factory-1","yes","STRef closure in the ST monad","ok","8.3","yes","","yes"
+"Accumulator-factory","racket","accumulator-factory","yes","curried closure with set!; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Anagrams","python","anagrams-4","yes","same algorithm (sorted-letter key, largest groups); verbose functional helper prelude","ok","abel able bale bela elba
+caret carte cater crate trace
+angel angle galen glean lange
+alger glare lager large regal
+elan lane lean lena neal
+evil levi live veil vile","yes","","yes"
+"Anagrams","java","anagrams-2","yes","same algorithm; unusually verbose functional style (custom tryWithResources helper)","ok","[abel, able, bela, bale, elba]
+[crate, trace, cater, caret, carte]
+[angel, angle, lange, glean, galen]
+[alger, regal, lager, large, glare]
+[lane, lean, lena, neal, elan]
+[live, levi, veil, vile, evil]","yes","","yes"
+"Anagrams","javascript","anagrams-2","partial","prints the 10 largest groups instead of only the groups of maximal size","ok","abel able bale bela elba
+alger glare lager large regal
+angel angle galen glean lange
+caret carte cater crate trace
+elan lane lean lena neal
+evil levi live veil vile
+abet bate beat beta
+aden dane dean edna
+aires aries arise raise
+amen mane mean name","partial","","partial"
+"Anagrams","cpp","anagrams","yes","same algorithm; reads a local file","ok","abel, able, bale, bela, elba, 
+caret, carte, cater, crate, trace, 
+angel, angle, galen, glean, lange, 
+alger, glare, lager, large, regal, 
+elan, lane, lean, lena, neal, 
+evil, levi, live, veil, vile,","yes","","yes"
+"Anagrams","go","anagrams","yes","same algorithm","ok","[elan lane lean lena neal]
+[angel angle galen glean lange]
+[alger glare lager large regal]
+[evil levi live veil vile]
+[abel able bale bela elba]
+[caret carte cater crate trace]","yes","","yes"
+"Anagrams","rust","anagrams-2","partial","different key (product of primes) and prints every group, with no max-size filter; run: prints every anagram group, confirming no max-size filter","ok","loss 
+precious 
+expedient 
+simulcast 
+blandish 
+temperance 
+wondrous 
+globulin 
+european 
+serious 
+bien 
+insert sinter 
+shuddery 
+builtin 
+adieu 
+hypothetic 
+issue susie 
+sensate 
+highest 
+kindergarten 
+kaplan 
+oppressor 
+heft 
+querulous 
+soul 
+swampy 
+abc cab 
+thick 
+woody 
+quantify 
+locomotive 
+nest sent 
+thursday 
+virtuosi 
+ccny 
+francisco 
+marinade 
+relish 
+pdp 
+terrapin 
+explanation 
+excretor","partial","","partial"
+"Anagrams","csharp","anagrams","yes","same algorithm via LINQ grouping","ok","abel able bale bela elba
+alger glare lager large regal
+angel angle galen glean lange
+caret carte cater crate trace
+elan lane lean lena neal
+evil levi live veil vile","yes","","yes"
+"Anagrams","php","anagrams","yes","same algorithm","ok","Array
+(
+    [0] => abel
+    [1] => able
+    [2] => bale
+    [3] => bela
+    [4] => elba
+)
+Array
+(
+    [0] => alger
+    [1] => glare
+    [2] => lager
+    [3] => large
+    [4] => regal
+)
+Array
+(
+    [0] => angel
+    [1] => angle
+    [2] => galen
+    [3] => glean
+    [4] => lange
+)
+Array
+(
+    [0] => caret
+    [1] => carte
+    [2] => cater
+    [3] => crate
+    [4] => trace
+)
+Array
+(
+    [0] => elan
+ ","yes","","yes"
+"Anagrams","ruby","anagrams-1","yes","same algorithm","ok","[""abel"", ""able"", ""bale"", ""bela"", ""elba""]
+[""alger"", ""glare"", ""lager"", ""large"", ""regal""]
+[""angel"", ""angle"", ""galen"", ""glean"", ""lange""]
+[""caret"", ""carte"", ""cater"", ""crate"", ""trace""]
+[""elan"", ""lane"", ""lean"", ""lena"", ""neal""]
+[""evil"", ""levi"", ""live"", ""veil"", ""vile""]","yes","","yes"
+"Anagrams","kotlin","anagrams","yes","same algorithm","ok","[abel, able, bale, bela, elba]
+[alger, glare, lager, large, regal]
+[angel, angle, galen, glean, lange]
+[caret, carte, cater, crate, trace]
+[elan, lane, lean, lena, neal]
+[evil, levi, live, veil, vile]","yes","","yes"
+"Anagrams","ocaml","anagrams","yes","same algorithm; hand-written explode/implode helpers","ok","regal large lager glare alger
+ elba bela bale able abel
+ trace crate cater carte caret
+ neal lena lean lane elan
+ vile veil live levi evil
+ lange glean galen angle angel","yes","","yes"
+"Anagrams","haskell","anagrams-3","yes","same algorithm","ok","[""abel"",""able"",""bale"",""bela"",""elba""]
+[""caret"",""carte"",""cater"",""crate"",""trace""]
+[""angel"",""angle"",""galen"",""glean"",""lange""]
+[""alger"",""glare"",""lager"",""large"",""regal""]
+[""elan"",""lane"",""lean"",""lena"",""neal""]
+[""evil"",""levi"",""live"",""veil"",""vile""]","yes","","yes"
+"Anagrams","racket","anagrams","yes","same algorithm","ok","'((""vile"" ""veil"" ""live"" ""levi"" ""evil"") (""neal"" ""lena"" ""lean"" ""lane"" ""elan"") (""lange"" ""glean"" ""galen"" ""angle"" ""angel"") (""regal"" ""large"" ""lager"" ""glare"" ""alger"") (""elba"" ""bela"" ""bale"" ""able"" ""abel"") (""trace"" ""crate"" ""cater"" ""carte"" ""caret""))","yes","","yes"
+"Apply-a-callback-to-an-array","python","apply-a-callback-to-an-array-3","partial","one-line fragment; calls square() without defining it","runtime_error/python2","NameError: name 'square' is not defined","partial","","partial"
+"Apply-a-callback-to-an-array","java","apply-a-callback-to-an-array-1","partial","three passes (print, square in place, print) with two callback interfaces","ok","1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+1
+4
+9
+16
+25
+36
+49
+64
+81
+100","partial","","partial"
+"Apply-a-callback-to-an-array","javascript","apply-a-callback-to-an-array-2","yes","map with a squaring callback","ok","(no output: no driver or bare expression)","yes","","yes"
+"Apply-a-callback-to-an-array","cpp","apply-a-callback-to-an-array-2","yes","for_each with a printing/squaring callback","ok","1 4 9 16 25","yes","","yes"
+"Apply-a-callback-to-an-array","go","apply-a-callback-to-an-array-2","partial","two demonstrations (each and Map) plus a custom slice type","ok","1
+4
+9
+16
+25
+[1 4 9 16 25]","partial","","partial"
+"Apply-a-callback-to-an-array","rust","apply-a-callback-to-an-array","yes","map with a printing callback","ok","1
+2
+3
+4
+5","yes","","yes"
+"Apply-a-callback-to-an-array","csharp","apply-a-callback-to-an-array-2","partial","two demonstrations (named callback and anonymous delegate)","ok","Printing squares using a callback:
+1
+4
+9
+16
+25
+Printing squares using an anonymous method:
+1
+4
+9
+16
+25","partial","","partial"
+"Apply-a-callback-to-an-array","php","apply-a-callback-to-an-array","yes","array_map with a cube callback","ok","Array
+(
+    [0] => 1
+    [1] => 8
+    [2] => 27
+    [3] => 64
+    [4] => 125
+)","yes","","yes"
+"Apply-a-callback-to-an-array","ruby","apply-a-callback-to-an-array-2","yes","each with a squaring block","ok","1
+4
+9
+16
+25","yes","","yes"
+"Apply-a-callback-to-an-array","kotlin","apply-a-callback-to-an-array","yes","map with a squaring lambda","ok","[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]","yes","","yes"
+"Apply-a-callback-to-an-array","ocaml","apply-a-callback-to-an-array-5","yes","List.iter with a printing callback","ok","12345","yes","","yes"
+"Apply-a-callback-to-an-array","haskell","apply-a-callback-to-an-array-3","yes","one-line bind with a squaring function (bare expression); run: bare expression, not a runnable program","runtime_error","Main.hs:1:1: error:","yes","","yes"
+"Apply-a-callback-to-an-array","racket","apply-a-callback-to-an-array","partial","two demonstrations (for/vector and vector-map)","ok","'#(1 4 9 16 25)
+'#(1 4 9 16 25)","partial","","partial"
+"Averages-Arithmetic-mean","python","averages-arithmetic-mean-5","yes","sum/len with an empty-list guard","ok/python2","2.3","yes","","yes"
+"Averages-Arithmetic-mean","java","averages-arithmetic-mean","yes","method only, no main","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Averages-Arithmetic-mean","javascript","averages-arithmetic-mean-6","yes","reduce/length with an empty guard","ok","(no output: no driver or bare expression)","yes","","yes"
+"Averages-Arithmetic-mean","cpp","averages-arithmetic-mean-3","yes","template function only; uses std::accumulate without including <numeric>; run: does not compile (std::accumulate needs <numeric>)","compile_error","main.cpp:7:15: error: ‘accumulate’ is not a member of ‘std’","yes","","yes"
+"Averages-Arithmetic-mean","go","averages-arithmetic-mean","partial","compensated (exact) summation plus seven test vectors; far more than a plain mean","ok","Vector: []
+Mean undefined
+
+Vector: [+Inf +Inf]
+Mean of 2 numbers is +Inf
+
+Vector: [+Inf -Inf]
+Mean of 2 numbers is NaN
+
+Vector: [3 1 4 1 5 9]
+Mean of 6 numbers is 3.8333333333333335
+
+Vector: [1e+20 3 1 4 1 5 9 -1e+20]
+Mean of 8 numbers is 2.875
+
+Vector: [10 9 8 7 6 5 4 3 2 1 0 0 0 0 0.11]
+Mean of 15 numbers is 3.674
+
+Vector: [10 20 30 40 50 -100 4.7 -1100]
+Mean of 8 numbers is -130.6625","partial","","partial"
+"Averages-Arithmetic-mean","rust","averages-arithmetic-mean","yes","fold/len, with two test calls","ok","mean of [2.0, 3.0, 5.0, 7.0, 13.0, 21.0, 33.0, 54.0]: 17.25
+mean of []: NaN","yes","","yes"
+"Averages-Arithmetic-mean","csharp","averages-arithmetic-mean-2","yes","loop sum / length, two demo calls","ok","3
+3","yes","","yes"
+"Averages-Arithmetic-mean","php","averages-arithmetic-mean","yes","array_sum/count with an empty guard","ok","3.8333333333333","yes","","yes"
+"Averages-Arithmetic-mean","ruby","averages-arithmetic-mean","yes","sum/size; demo loops over prefixes","ok","array size 6 : 3.8333333333333335
+array size 5 : 2.8
+array size 4 : 2.25
+array size 3 : 2.6666666666666665
+array size 2 : 2.0
+array size 1 : 3.0
+array size 0 : NaN","yes","","yes"
+"Averages-Arithmetic-mean","kotlin","averages-arithmetic-mean","yes","uses the built-in average()","ok","average = 5.500000","yes","","yes"
+"Averages-Arithmetic-mean","ocaml","averages-arithmetic-mean-2","partial","two functions (floats and ints), no driver","ok","(no output: no driver or bare expression)","partial","","partial"
+"Averages-Arithmetic-mean","haskell","averages-arithmetic-mean-1","yes","sum/genericLength with an empty guard; run: does not compile (Data.List not imported)","runtime_error","Main.hs:3:20: error:","yes","","yes"
+"Averages-Arithmetic-mean","racket","averages-arithmetic-mean","yes","library mean, three demo calls","ok","999/2
+3
+5","yes","","yes"
+"CRC-32","python","crc-32-3","yes","table-driven CRC-32; functional iterate/index helpers","ok","414fa339","yes","","yes"
+"CRC-32","java","crc-32-2","partial","calls the library java.util.zip.CRC32; main method only, no imports","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","partial","","partial"
+"CRC-32","javascript","crc-32","yes","table-driven; verbose functional helper prelude (enumFromTo, take, iterate)","ok","0x414fa339","yes","","yes"
+"CRC-32","cpp","crc-32-1","yes","table-driven; C++20 ranges/concepts style","ok","414fa339","yes","","yes"
+"CRC-32","go","crc-32-2","yes","table-driven","ok","414fa339","yes","","yes"
+"CRC-32","rust","crc-32","yes","table-driven","ok","414fa339","yes","","yes"
+"CRC-32","csharp","crc-32-1","partial","class only (no driver) with region markers and exception-wrapping boilerplate","compile_error","(no message)","partial","","partial"
+"CRC-32","php","crc-32","partial","one-line call to the built-in crc32()","ok","414fa339","partial","","partial"
+"CRC-32","ruby","crc-32-2","yes","table-driven; divisor built from polynomial exponents","ok","0x414fa339","yes","","yes"
+"CRC-32","kotlin","crc-32","partial","calls the library java.util.zip.CRC32","ok","The CRC-32 checksum of 'The quick brown fox jumps over the lazy dog' = 414fa339","partial","","partial"
+"CRC-32","ocaml","crc-32","partial","calls the library Zlib.update_crc; run: needs the external Zlib (camlzip) library","runtime_error","Error: Unbound module Zlib","partial","","partial"
+"CRC-32","haskell","crc-32-1","yes","table-driven","ok","414fa339","yes","","yes"
+"CRC-32","racket","crc-32","partial","bit-at-a-time loop without a lookup table","ok","""414fa339""","partial","","partial"
+"Call-an-object-method","python","call-an-object-method","yes","class definition plus instance/class/static call forms","runtime_error","NameError: name 'someParameter' is not defined","yes","","yes"
+"Call-an-object-method","java","call-an-object-method-2","yes","call-syntax snippet","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Call-an-object-method","javascript","call-an-object-method","yes","one-line call snippet","runtime_error","ReferenceError: x is not defined","yes","","yes"
+"Call-an-object-method","cpp","call-an-object-method","yes","static, instance and pointer call snippets","compile_error","main.cpp:1:1: error: ‘MyClass’ does not name a type; did you mean ‘class’?","yes","","yes"
+"Call-an-object-method","go","call-an-object-method-2","no","defines a type and its methods but never calls one","runtime_error","cannot execute: [Errno 13] Permission denied: './prog'","no","","no"
+"Call-an-object-method","rust","call-an-object-method","partial","calls methods, but has a syntax error (missing comma in println!); run: does not compile (missing comma in println!)","compile_error","error: expected `,`, found `lots_of_references`","partial","","partial"
+"Call-an-object-method","csharp","call-an-object-method","yes","static and instance call snippets","compile_error","(no message)","yes","","yes"
+"Call-an-object-method","php","call-an-object-method","yes","static, dynamic-class and instance calls","runtime_error","PHP Fatal error:  Uncaught Error: Class ""MyClass"" not found in /tmp/hc_l7mbf8m9/main.php:3","yes","","yes"
+"Call-an-object-method","ruby","call-an-object-method","yes","class and instance call forms","runtime_error","main.rb:1:in `<main>': uninitialized constant MyClass (NameError)","yes","","yes"
+"Call-an-object-method","kotlin","call-an-object-method","yes","instance and companion-object calls","ok","Hello instance world!
+Hello static world!","yes","","yes"
+"Call-an-object-method","ocaml","call-an-object-method","yes","one-line method call","runtime_error","Error: Unbound value my_obj","yes","","yes"
+"Call-an-object-method","haskell","call-an-object-method","no","emulates an object with a record but never calls the method; contains a typo (instanse); run: does not compile (parse error)","runtime_error","Main.hs:6:19: error: parse error on input ‘where’","no","","no"
+"Call-an-object-method","racket","call-an-object-method","yes","send to a timer% object","runtime_error","system error: libfontconfig.so.1: cannot open shared object file: No such file or directory","yes","","yes"
+"Catalan-numbers","python","catalan-numbers-1","yes","three formulas (direct, recursive sum, recursive fraction), memoized, printed as a table","ok","CAT_DIRECT CATR1      CATR2     
+========== ========== ==========
+1          1          1         
+1          1          1         
+2          2          2         
+5          5          5         
+14         14         14        
+42         42         42        
+132        132        132       
+429        429        429       
+1430       1430       1430      
+4862       4862       4862      
+1679","yes","","yes"
+"Catalan-numbers","java","catalan-numbers","yes","three formulas with BigInteger; verbose class-per-formula structure","ok","Formula 1     Formula 2     Formula 3
+C( 0) =            1             1             1
+C( 1) =            1             1             1
+C( 2) =            2             2             2
+C( 3) =            5             5             5
+C( 4) =           14            14            14
+C( 5) =           42            42            42
+C( 6) =          132           132           132
+C( 7) =          42","yes","","yes"
+"Catalan-numbers","javascript","catalan-numbers-2","yes","one formula; generator-based functional prelude","ok","(no output: no driver or bare expression)","yes","","yes"
+"Catalan-numbers","cpp","catalan-numbers-1","no","header file with class declarations only; no implementation","compile_error","(.text+0x1b): undefined reference to `main'","no","","no"
+"Catalan-numbers","go","catalan-numbers-2","yes","one formula (recursive fraction) with big.Int","ok","1
+2
+5
+14
+42
+132
+429
+1430
+4862
+16796
+58786
+208012
+742900
+2674440
+9694845","yes","","yes"
+"Catalan-numbers","rust","catalan-numbers-2","yes","one formula as an iterator","ok","c_n(0) = 1
+c_n(1) = 2
+c_n(2) = 5
+c_n(3) = 14
+c_n(4) = 42
+c_n(5) = 132
+c_n(6) = 429
+c_n(7) = 1430
+c_n(8) = 4862
+c_n(9) = 16796
+c_n(10) = 58786
+c_n(11) = 208012
+c_n(12) = 742900
+c_n(13) = 2674440
+c_n(14) = 9694845","yes","","yes"
+"Catalan-numbers","csharp","catalan-numbers","partial","three formulas plus timing code and an app-config lookup","compile_error","(no message)","partial","","partial"
+"Catalan-numbers","php","catalan-numbers-1","yes","one formula (recursive sum), cached","ok","0 = 1
+1 = 1
+2 = 2
+3 = 5
+4 = 14
+5 = 42
+6 = 132
+7 = 429
+8 = 1430
+9 = 4862
+10 = 16796
+11 = 58786
+12 = 208012
+13 = 742900
+14 = 2674440
+15 = 9694845","yes","","yes"
+"Catalan-numbers","ruby","catalan-numbers","partial","three formulas plus a Benchmark harness and memoize gem; run: needs the memoize gem","runtime_error","<internal:/usr/lib/ruby/vendor_ruby/rubygems/core_ext/kernel_require.rb>:86:in `require': cannot load such file -- memoize (LoadError)","partial","","partial"
+"Catalan-numbers","kotlin","catalan-numbers","yes","three formulas, cached","ok","1        1        1
+        1        1        1
+        2        2        2
+        5        5        5
+       14       14       14
+       42       42       42
+      132      132      132
+      429      429      429
+     1430     1430     1430
+     4862     4862     4862
+    16796    16796    16796
+    58786    58786    58786
+   208012   208012   208012
+   742900   742900   742900
+  2674440  26744","yes","","yes"
+"Catalan-numbers","ocaml","catalan-numbers","partial","four variants plus a 10-million-run benchmark harness","ok","imperative (10000000 runs) : 4.029
+recursive (10000000 runs) : 3.672
+hand-memoized (10000000 runs) : 0.860
+memoized (10000000 runs) : 0.757
+ 0       1       1       1       1
+ 1       1       1       1       1
+ 2       2       2       2       2
+ 3       5       5       5       5
+ 4      14      14      14      14
+ 5      42      42      42      42
+ 6     132     132     132     132
+ 7     429     ","partial","","partial"
+"Catalan-numbers","haskell","catalan-numbers-1","no","power-series Num instance fragment; never computes Catalan numbers","runtime_error","Main.hs:0:62: error:","no","","no"
+"Catalan-numbers","racket","catalan-numbers","yes","one formula (recursive sum), memoized; run: needs the memoize package from the package server","runtime_error","main.rkt:2:9: collection not found","yes","","yes"
+"Deal-cards-for-FreeCell","python","deal-cards-for-freecell","yes","Microsoft LCG plus shuffle and 8-column print","ok","Hand 11982
+AH AS 4H AC 2D 6S TS JS
+3D 3H QS QC 8S 7H AD KS
+KD 6H 5S 4D 9H JH 9S 3C
+JC 5D 5C 8C 9D TD KH 7C
+6C 2C TH QH 6D TC 4S 7S
+JD 7D 8H 9C 2H QD 4C 5H
+KC 8D 2S 3S","yes","","yes"
+"Deal-cards-for-FreeCell","java","deal-cards-for-freecell","yes","same algorithm; the 52-card deck is spelled out literally","ok","JD 2D 9H JC 5D 7H 7C 5H
+KD KC 9S 5S AD QC KH 3H
+2S KS 9D QD JS AS AH 3C
+4C 5C TS QH 4H AC 4D 7S
+3S TD 4S TH 8H 2C JH 7D
+6D 8S 8D QS 6C 3D 8C TC
+6S 9C 2H 6H 
+
+7D AD 5C 3S 5S 8C 2D AH
+TD 7S QD AC 6D 8H AS KH
+TH QC 3H 9D 6S 8D 3D TC
+KD 5H 9S 3C 8S 7H 4D JS
+4C QS 9C 9H 7C 6H 2C 2S
+4S TS 2H 5D JC 6C JH QH
+JD KS KC 4H","yes","","yes"
+"Deal-cards-for-FreeCell","javascript","deal-cards-for-freecell","yes","same algorithm; relies on the Joose Class() library and has no driver call; run: needs the Joose Class() library","runtime_error","ReferenceError: Class is not defined","yes","","yes"
+"Deal-cards-for-FreeCell","cpp","deal-cards-for-freecell-2","yes","same algorithm in an OOP style (Random/Card/Deck classes); run: does not compile on GCC 13 (uint32_t without <cstdint>)","compile_error","main.cpp:10:13: error: ‘uint32_t’ has not been declared","yes","","yes"
+"Deal-cards-for-FreeCell","go","deal-cards-for-freecell","yes","same algorithm plus command-line argument validation","ok","usage: deal [game]
+       where game is a number in the range 1 to 32000","yes","","yes"
+"Deal-cards-for-FreeCell","rust","deal-cards-for-freecell","partial","the LCG, the core of the task, comes from an external crate; run: needs an external crate","compile_error","error[E0463]: can't find crate for `linear_congruential_generator`","partial","","partial"
+"Deal-cards-for-FreeCell","csharp","deal-cards-for-freecell-1","yes","same algorithm; heavily OOP (enums, validated properties)","ok","JD 2D 9H JC 5D 7H 7C 5H 
+KD KC 9S 5S AD QC KH 3H 
+2S KS 9D QD JS AS AH 3C 
+4C 5C TS QH 4H AC 4D 7S 
+3S TD 4S TH 8H 2C JH 7D 
+6D 8S 8D QS 6C 3D 8C TC 
+6S 9C 2H 6H 
+
+7D AD 5C 3S 5S 8C 2D AH 
+TD 7S QD AC 6D 8H AS KH 
+TH QC 3H 9D 6S 8D 3D TC 
+KD 5H 9S 3C 8S 7H 4D JS 
+4C QS 9C 9H 7C 6H 2C 2S 
+4S TS 2H 5D JC 6C JH QH 
+JD KS KC 4H","yes","","yes"
+"Deal-cards-for-FreeCell","php","deal-cards-for-freecell","yes","same algorithm; the formatter puts each literal card on its own line","ok","======= Game 1 ========
+JD 2D 9H JC 5D 7H 7C 5H
+KD KC 9S 5S AD QC KH 3H
+2S KS 9D QD JS AS AH 3C
+4C 5C TS QH 4H AC 4D 7S
+3S TD 4S TH 8H 2C JH 7D
+6D 8S 8D QS 6C 3D 8C TC
+6S 9C 2H 6H
+
+====== Game 617 =======
+7D AD 5C 3S 5S 8C 2D AH
+TD 7S QD AC 6D 8H AS KH
+TH QC 3H 9D 6S 8D 3D TC
+KD 5H 9S 3C 8S 7H 4D JS
+4C QS 9C 9H 7C 6H 2C 2S
+4S TS 2H 5D JC 6C JH QH
+JD KS KC 4H
+
+===== Game 11982 ======
+AH AS 4H AC 2D","yes","","yes"
+"Deal-cards-for-FreeCell","ruby","deal-cards-for-freecell","yes","same algorithm plus argument parsing","ok","Game #20
+ KS 5H 6S 3H KC 7H KH 8C
+ 6H 6D TS 9S 5C 5D 2C 4S
+ QC 9D 3D JH 2H TD QS 9H
+ JC 7C AC QH JD 3S 5S TC
+ TH 9C 3C 8D 8S QD 6C 2D
+ KD JS AS 7D 8H 4D 4C AH
+ 2S AD 4H 7S
+
+Game #10
+ 5S 5H 6H 6S 5D 4D 2H JH
+ KD 2S QD 2D AS 9C 3S JD
+ JC 9H 6C 7C 7S QH 8H 3C
+ TS 7H TC QC KC 4H 9S KS
+ 9D TD AH QS 3D 4C JS 2C
+ KH AD 8S 7D AC 5C 4S 8C
+ 8D 6D TH 3H","yes","","yes"
+"Deal-cards-for-FreeCell","kotlin","deal-cards-for-freecell","yes","same algorithm with a generic LCG class","ok","Game #1:
+J♦  2♦  9♥  J♣  5♦  7♥  7♣  5♥  
+K♦  K♣  9♠  5♠  A♦  Q♣  K♥  3♥  
+2♠  K♠  9♦  Q♦  J♠  A♠  A♥  3♣  
+4♣  5♣  T♠  Q♥  4♥  A♣  4♦  7♠  
+3♠  T♦  4♠  T♥  8♥  2♣  J♥  7♦  
+6♦  8♠  8♦  Q♠  6♣  3♦  8♣  T♣  
+6♠  9♣  2♥  6♥  
+
+Game #617:
+7♦  A♦  5♣  3♠  5♠  8♣  2♦  A♥  
+T♦  7♠  Q♦  A♣  6♦  8♥  A♠  K♥  
+T♥  Q♣  3♥  9♦  6♠  8♦  3♦  T♣  
+K♦  5♥  9♠  3♣  8♠  7♥  4♦  J♠  
+4♣  Q♠  9♣  9♥  7♣  6♥  2♣  2♠  ","yes","","yes"
+"Deal-cards-for-FreeCell","ocaml","deal-cards-for-freecell","yes","same algorithm","ok","Deal 20:
+KS 5H 6S 3H KC 7H KH 8C
+6H 6D TS 9S 5C 5D 2C 4S
+QC 9D 3D JH 2H TD QS 9H
+JC 7C AC QH JD 3S 5S TC
+TH 9C 3C 8D 8S QD 6C 2D
+KD JS AS 7D 8H 4D 4C AH
+2S AD 4H 7S","yes","","yes"
+"Deal-cards-for-FreeCell","haskell","deal-cards-for-freecell","yes","same algorithm using ST arrays","ok","Deal 20:
+KS 5H 6S 3H KC 7H KH 8C
+6H 6D TS 9S 5C 5D 2C 4S
+QC 9D 3D JH 2H TD QS 9H
+JC 7C AC QH JD 3S 5S TC
+TH 9C 3C 8D 8S QD 6C 2D
+KD JS AS 7D 8H 4D 4C AH
+2S AD 4H 7S","yes","","yes"
+"Deal-cards-for-FreeCell","racket","deal-cards-for-freecell","yes","same algorithm with an LCG generator submodule","ok","Game #1
+JD 2D 9H JC 5D 7H 7C 5H
+KD KC 9S 5S AD QC KH 3H
+2S KS 9D QD JS AS AH 3C
+4C 5C TS QH 4H AC 4D 7S
+3S TD 4S TH 8H 2C JH 7D
+6D 8S 8D QS 6C 3D 8C TC
+6S 9C 2H 6H
+
+Game #617
+7D AD 5C 3S 5S 8C 2D AH
+TD 7S QD AC 6D 8H AS KH
+TH QC 3H 9D 6S 8D 3D TC
+KD 5H 9S 3C 8S 7H 4D JS
+4C QS 9C 9H 7C 6H 2C 2S
+4S TS 2H 5D JC 6C JH QH
+JD KS KC 4H","yes","","yes"
+"Detect-division-by-zero","python","detect-division-by-zero","yes","try/except ZeroDivisionError in a function","ok","(no output: no driver or bare expression)","yes","","yes"
+"Detect-division-by-zero","java","detect-division-by-zero-2","yes","try/catch ArithmeticException; method only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Detect-division-by-zero","javascript","detect-division-by-zero","partial","only detects 0/0 via isNaN; x/0 = Infinity goes undetected; run: browser-only (alert)","runtime_error","ReferenceError: alert is not defined","partial","","partial"
+"Detect-division-by-zero","cpp","detect-division-by-zero","yes","SIGFPE signal handler, the language-appropriate mechanism","runtime_error","(no message)","yes","","yes"
+"Detect-division-by-zero","go","detect-division-by-zero","yes","recover from a panic","ok","1 true
+0 false","yes","","yes"
+"Detect-division-by-zero","rust","detect-division-by-zero","yes","checked_div","ok","5 / 4 = 1
+4 / 0 results in a division by zero","yes","","yes"
+"Detect-division-by-zero","csharp","detect-division-by-zero","yes","catch DivideByZeroException","ok","System.DivideByZeroException: Attempted to divide by zero.
+   at RosettaCode.Program.Main(String[] args) in /tmp/hc_n17bakei/app/Program.cs:line 13","yes","","yes"
+"Detect-division-by-zero","php","detect-division-by-zero-1","yes","error_get_last check","ok","(no output: no driver or bare expression)","yes","","yes"
+"Detect-division-by-zero","ruby","detect-division-by-zero-3","yes","rescue ZeroDivisionError","ok","(no output: no driver or bare expression)","yes","","yes"
+"Detect-division-by-zero","kotlin","detect-division-by-zero","yes","catch ArithmeticException, with a demo","ok","Attempted to divide by zero","yes","","yes"
+"Detect-division-by-zero","ocaml","detect-division-by-zero-1","yes","catch Division_by_zero","ok","(no output: no driver or bare expression)","yes","","yes"
+"Detect-division-by-zero","haskell","detect-division-by-zero","yes","Control.Exception.catch; run: does not compile (ambiguous type in check)","runtime_error","Main.hs:4:3: error:","yes","","yes"
+"Detect-division-by-zero","racket","detect-division-by-zero","yes","with-handlers for divide-by-zero","ok","Divided by zero","yes","","yes"
+"Evolutionary-algorithm","python","evolutionary-algorithm-1","partial","adds crossover (mating) of two parents on top of mutation; Python 2","ok/python2","#100 , fitness: 46.4%, 'MEmHINzSLPTLIhAQICukt WnABOL'
+#200 , fitness: 60.7%, 'METHINCSGITycxbLIKE wOWYAFjL'
+#300 , fitness: 71.4%, 'METHINKS IMPxS yIKE ReWEAXEx'
+#400 , fitness: 85.7%, 'MElHINKj IT IS LIKE AsWEASEH'
+#500 , fitness: 96.4%, 'METHINKS IT IS LIKE A WEASEu'
+#525 , fitness: 100.0%, 'METHINKS IT IS LIKE A WEASEL'","partial","","partial"
+"Evolutionary-algorithm","java","evolutionary-algorithm","yes","weasel program with an adaptive mutation rate","ok","100: NPCHICKPOCT USPLIKY AOWJYWEL, fitness: 14, rate: 0.455
+200: NPCHIYKPTIT LUPLIKY AAWJAWEL, fitness: 15, rate: 0.42250000000000004
+300: NPCHIYKPTIT LUPLIKY AAWJAWEL, fitness: 15, rate: 0.42250000000000004
+400: MJHHINSNOIT IC LIKW A WERHEL, fitness: 19, rate: 0.29250000000000004
+500: MJTHINQAFIT IS LIKW A WERSEL, fitness: 22, rate: 0.195
+METHINKS IT IS LIKE A WEASEL, 595","yes","","yes"
+"Evolutionary-algorithm","javascript","evolutionary-algorithm-1","partial","ES5 reduce/map polyfills plus a generic Generator/Population/Evolver framework; run: browser-only (window)","runtime_error","ReferenceError: window is not defined","partial","","partial"
+"Evolutionary-algorithm","cpp","evolutionary-algorithm","yes","weasel program; fitness uses alphabet distance","ok","SNCYARDVF BFN GJUKCAW FGRSFJ: -154
+QKBYDPGSFZAEQYDGXNCYXACGURIG: -142
+QJZ GRJQD  DSXBF LAZXCAFUTFG: -121
+RMX IPJSAAYBQWAECMDWXCYEWTEG: -97
+OLZAIPJS BABNT DFPDWXAYBWTEJ: -87
+OIYAJOJSZAABNT GGMFW AZBWQEJ: -77
+OIYAJOHSBBAZNT JGJFY ZWBZRDJ: -66
+OFY JQKS BYZNTBJGJFY ZWEZRDJ: -57
+OEYCJPKS EY NSBJDJFY ZWEZRGJ: -51
+OEYCIMKS FW NSDJDJGYAYWEZTGM: -48
+NEYCIMKS FTCLSDJDJGY AWDZTGM: -46
+NEVEIMNS FTCLSAJDJGZ AW","yes","","yes"
+"Evolutionary-algorithm","go","evolutionary-algorithm","yes","weasel program","ok","MY REOHOOYWQUHPYEHWDJV JEUVN
+MY REOHOOYWQUHPYEHWDJV JAUVN
+MY REOHOOYWQUHPYIHWDJV JAUVN
+MY REOHSOYWQUHPYIHWDJV JAUVN
+ME REOHSOYWQUHPWIHWDJV JAUVN
+ME REOHSOYWQUHPWIHWDJV JASVN
+ME REOHSOYWQUHPWIKWDJV JASVN
+ME RBOHSOYWQUHPWIKEDJV JASVN
+ME RBOHSOYWQUHPWIKEDAU JASVN
+ME RQOHSOYWQIHPWIKEDAU JASVN
+ME HQOHSNYWQIHPWIKEDAU JASVN
+ME HQOHSNYWQIHPWIKEDA  JASVN
+ME HQOHSNIWQIHPWIKEDA  JASVN
+ME HQOHSLIWQIHPWIKEDA W","yes","","yes"
+"Evolutionary-algorithm","rust","evolutionary-algorithm","yes","weasel program; run: needs the rand crate","compile_error","error[E0463]: can't find crate for `rand`","yes","","yes"
+"Evolutionary-algorithm","csharp","evolutionary-algorithm","yes","weasel program via LINQ","ok","START:       ZYJYYPFQQ D DZRQXDEHRCLLPQI  fitness: 2
+     #     1 ZYJYYPFQQIV DZRQXDEHRCLLPQI  fitness: 3
+     #     2 ZEJYYPFQQIV DZRQXDEHRCLLPQI  fitness: 4
+     #     3 ZEJYYPFQQIV DZRQXDE RCLLPQIJ fitness: 5
+     #     4 ZEJYYPFQQIV IZRQXDE SCLLPQIJ fitness: 6
+     #     5 ZEMYYPFQQIV IZRLXDE SCLLPQIJ fitness: 7
+     #     6 ZEMYYPFQQIV IZ LXDE YCLLPQIJ fitness: 8
+     #     7 ZEMHYPFQQIV IZ L","yes","","yes"
+"Evolutionary-algorithm","php","evolutionary-algorithm","yes","weasel program","ok","Generation 1, score 27: TXANCTAEQQANWFIKIBINENXUEYNY
+Generation 2, score 26: TXTNCTAPQQANWFIKIBINEVXUEYNY
+Generation 3, score 25: TXTNCTPPQQTNWFIKIBINEVJUEYNY
+Generation 4, score 25: TXTNCTPPQQTNWFIKIBINEVJUEYNY
+Generation 5, score 25: TXTNCTPPQQTNWFIKIBINEVJUEYNY
+Generation 6, score 24: TXTNCTPPQQTNWFIKIBINEVWUEYNY
+Generation 7, score 23: TXTNCTPPQQTNWSIKIBINEVWUEYNY
+Generation 8, score 22: TXTNC","yes","","yes"
+"Evolutionary-algorithm","ruby","evolutionary-algorithm","yes","weasel program with an exponential fitness/rate","ok","1 0.22   0.0 GFWXCPPWOCSLERFSQYUPQLGOPMJW
+   2 0.22   0.0 MFWXCPPWOCSLESFSZAU XLGOAMJI
+   3 0.22   0.0 VFSXCPPWOCSLKSFSZDX X NOAMHH
+   4 0.22   0.0 LFSKCPPWOSSLQSFSZDH A DUAMHH
+   5 0.22   0.0 QFSKCPPWOSH QFFSHDH A DUAYHH
+   6 0.22   0.0 CFSKCPPW IN QFFSHDT A DUAYHP
+   7 0.22   0.0 WFSKCPPW IN QRFQHKT A DMAYHP
+   8 0.22   0.0 WFSJCPPW IE QRFQHKT A TMAYHP
+   9 0.22   0.0 WFSJCPPW JE QRFQHKB A TMAYH","yes","","yes"
+"Evolutionary-algorithm","kotlin","evolutionary-algorithm","yes","weasel program","ok","GWWLPOIKXSFMGXHQIJBG KYXVHN
+ GWWLPOIKXSFMGXHQIJBG KZXYHN
+Evolution found target after 156 generations","yes","","yes"
+"Evolutionary-algorithm","ocaml","evolutionary-algorithm","yes","weasel program (deprecated mutable-string API); run: does not compile on modern OCaml (mutable String.create/s.[i] <- removed)","runtime_error","Error: This expression has type string but an expression was expected of type","yes","","yes"
+"Evolutionary-algorithm","haskell","evolutionary-algorithm-1","yes","weasel program","ok","gen:   0  fitn:   0%  ""XRCXJIETDYHQLAHUGCOPBLG  EFF""
+gen:  20  fitn:  57%  ""MRFHIRLSDYT LSHUGKJ A TEASEL""
+gen:  40  fitn:  86%  ""METHIFNS MT IS LXKE A WEASEL""
+gen:  60  fitn:  93%  ""METHINOS PT IS LIKE A WEASEL""
+gen:  80  fitn: 100%  ""METHINKS IT IS LIKE A WEASEL""","yes","","yes"
+"Evolutionary-algorithm","racket","evolutionary-algorithm","partial","parameter sweep: 50 population sizes times 10 runs, reporting averages; run: parameter sweep exceeds the 20 s limit, confirming the extra scope","timeout","(no message)","partial","","partial"
+"Execute-a-system-command","python","execute-a-system-command-3","yes","Popen ls, capture and print","ok/python2","main.py
+unixdict.txt","yes","","yes"
+"Execute-a-system-command","java","execute-a-system-command-2","yes","Runtime.exec with manual stream copying; verbose","ok","total 220
+drwx------ 2 root   4096 Nov 19 22:19 .
+drwxrwxrwt 1 root   4096 Nov 19 22:19 ..
+-rw-r--r-- 1 root    852 Nov 19 22:19 Main.java
+-rw-r--r-- 1 root 206403 Nov 19 22:19 unixdict.txt","yes","","yes"
+"Execute-a-system-command","javascript","execute-a-system-command-2","yes","Rhino runCommand, two variants; run: Rhino-only (runCommand)","runtime_error","ReferenceError: runCommand is not defined","yes","","yes"
+"Execute-a-system-command","cpp","execute-a-system-command","partial","single-statement fragment system(""pause"") with no includes or main","compile_error","main.cpp:1:7: error: expected constructor, destructor, or type conversion before ‘(’ token","partial","","partial"
+"Execute-a-system-command","go","execute-a-system-command","yes","exec.Command","ok","total 2572
+-rw-r--r-- 1 root root     202 Nov 19 22:19 main.go
+-rwxr-xr-x 1 root root 2417518 Nov 19 22:19 prog
+-rw-r--r-- 1 root root  206403 Nov 19 22:19 unixdict.txt","yes","","yes"
+"Execute-a-system-command","rust","execute-a-system-command","yes","Command::new(...).output()","ok","main.rs
+prog
+unixdict.txt","yes","","yes"
+"Execute-a-system-command","csharp","execute-a-system-command-2","yes","Process.Start; output not captured","ok","Program.cs
+app.csproj
+obj
+out","yes","","yes"
+"Execute-a-system-command","php","execute-a-system-command-2","partial","four alternative ways to run the command","ok","main.php
+unixdict.txt
+main.php
+unixdict.txt
+main.php
+unixdict.txt","partial","","partial"
+"Execute-a-system-command","ruby","execute-a-system-command","partial","seven alternative ways to run the command","ok","main.rb
+unixdict.txt
+main.rb
+unixdict.txt","partial","","partial"
+"Execute-a-system-command","kotlin","execute-a-system-command","yes","Runtime.exec, printing output; run: Windows-only (cmd /C dir)","runtime_error","Exception in thread ""main"" java.io.IOException: Cannot run program ""cmd"": Exec failed, error: 2 (No such file or directory)","yes","","yes"
+"Execute-a-system-command","ocaml","execute-a-system-command-2","yes","Unix.open_process with output capture","ok","(no output: no driver or bare expression)","yes","","yes"
+"Execute-a-system-command","haskell","execute-a-system-command","yes","system ""ls""","ok","Main.hs
+unixdict.txt","yes","","yes"
+"Execute-a-system-command","racket","execute-a-system-command","partial","four alternative ways to run the command","ok","main.rkt
+unixdict.txt
+total 208
+-rw-r--r-- 1 root root    170 Nov 19 22:19 main.rkt
+-rw-r--r-- 1 root root 206403 Nov 19 22:19 unixdict.txt
+total 208
+-rw-r--r-- 1 root root    170 Nov 19 22:19 main.rkt
+-rw-r--r-- 1 root root 206403 Nov 19 22:19 unixdict.txt
+#t
+'(""main.rkt"" ""unixdict.txt"")
+#t
+#t","partial","","partial"
+"Factors-of-an-integer","python","factors-of-an-integer-4","partial","builds factors from prime powers (wheel factorization) rather than trial division; no driver","ok","(no output: no driver or bare expression)","partial","","partial"
+"Factors-of-an-integer","java","factors-of-an-integer","yes","trial division (loops n-1 down to sqrt); method only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Factors-of-an-integer","javascript","factors-of-an-integer-1","yes","trial division up to sqrt(n), sorted","ok","(no output: no driver or bare expression)","yes","","yes"
+"Factors-of-an-integer","cpp","factors-of-an-integer","yes","trial division up to sqrt(n), sorted","ok","Factors of 3135 are: 1 3 5 11 15 19 33 55 57 95 165 209 285 627 1045 3135 
+Factors of   45 are: 1 3 5 9 15 45 
+Factors of   60 are: 1 2 3 4 5 6 10 12 15 20 30 60 
+Factors of   81 are: 1 3 9 27 81","yes","","yes"
+"Factors-of-an-integer","go","factors-of-an-integer","partial","builds factors from a prime factorization; ten test values including very large ones","ok","Factors of -1 not computed
+
+Factors of 0 not computed
+
+Factors of 1: [1]
+Number of factors = 1
+
+Factors of 2: [1 2]
+Number of factors = 2
+
+Factors of 3: [1 3]
+Number of factors = 2
+
+Factors of 53: [1 53]
+Number of factors = 2
+
+Factors of 45: [1 3 9 5 15 45]
+Number of factors = 6
+
+Factors of 64: [1 2 4 8 16 32 64]
+Number of factors = 7
+
+Factors of 600851475143: [1 71 839 59569 1471 104441 1234169 8","partial","","partial"
+"Factors-of-an-integer","rust","factors-of-an-integer-1","yes","trial division up to sqrt(n), sorted; assert-based driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Factors-of-an-integer","csharp","factors-of-an-integer-1","partial","interactive console loop reading numbers from stdin","ok","(no output: no driver or bare expression)","partial","","partial"
+"Factors-of-an-integer","php","factors-of-an-integer","yes","trial division up to sqrt(n); function only","ok","(no output: no driver or bare expression)","yes","","yes"
+"Factors-of-an-integer","ruby","factors-of-an-integer-2","yes","trial division up to sqrt(n) as an Integer method","ok","45 : [1, 3, 5, 9, 15, 45]
+53 : [1, 53]
+64 : [1, 2, 4, 8, 16, 32, 64]","yes","","yes"
+"Factors-of-an-integer","kotlin","factors-of-an-integer","yes","trial division up to n/2","ok","11 => 1 11
+21 => 1 3 7 21
+32 => 1 2 4 8 16 32
+45 => 1 3 5 9 15 45
+67 => 1 67
+96 => 1 2 3 4 6 8 12 16 24 32 48 96","yes","","yes"
+"Factors-of-an-integer","ocaml","factors-of-an-integer","yes","filter over 1..n; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Factors-of-an-integer","haskell","factors-of-an-integer-7","yes","trial division up to sqrt(n); no driver","runtime_error","Main.hs:0:62: error:","yes","","yes"
+"Factors-of-an-integer","racket","factors-of-an-integer","partial","three methods (naive, factorize-based, library divisors) plus timing on a huge number","ok","'(1 2 3 4 5 6 8 10 12 15 20 24 30 40 60 120)
+'(1 2 3 4 5 6 8 10 12 15 20 24 30 40 60 120)
+cpu time: 14 real time: 18 gc time: 0
+7776
+'(1 2 3 4 5 6 8 10 12 15 20 24 30 40 60 120)
+cpu time: 2 real time: 4 gc time: 0
+7776","partial","","partial"
+"Generate-lower-case-ASCII-alphabet","python","generate-lower-case-ascii-alphabet-2","partial","generic enumFromTo/fTable functional machinery over six ranges (Greek, Hebrew, emoji, floats); run: crashes only because our comment stripping removed the module docstring it reads (__doc__); the original runs","runtime_error","TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'","partial","","partial"
+"Generate-lower-case-ASCII-alphabet","java","generate-lower-case-ascii-alphabet-2","yes","char loop","ok","lower ascii: abcdefghijklmnopqrstuvwxyz, length: 26","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","javascript","generate-lower-case-ascii-alphabet-3","yes","generic code-point range, applied to a-z and an emoji range","ok","(no output: no driver or bare expression)","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","cpp","generate-lower-case-ascii-alphabet","yes","std::iota; no output","ok","(no output: no driver or bare expression)","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","go","generate-lower-case-ascii-alphabet","yes","function only (no package/main); run: function without package clause (fragment)","compile_error","main.go:1:1: expected 'package', found 'func'","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","rust","generate-lower-case-ascii-alphabet-1","yes","map over 0..26","ok","['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","csharp","generate-lower-case-ascii-alphabet-2","yes","iterator property","ok","abcdefghijklmnopqrstuvwxyz","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","php","generate-lower-case-ascii-alphabet","yes","range('a','z')","ok","array(26) {
+  [0]=>
+  string(1) ""a""
+  [1]=>
+  string(1) ""b""
+  [2]=>
+  string(1) ""c""
+  [3]=>
+  string(1) ""d""
+  [4]=>
+  string(1) ""e""
+  [5]=>
+  string(1) ""f""
+  [6]=>
+  string(1) ""g""
+  [7]=>
+  string(1) ""h""
+  [8]=>
+  string(1) ""i""
+  [9]=>
+  string(1) ""j""
+  [10]=>
+  string(1) ""k""
+  [11]=>
+  string(1) ""l""
+  [12]=>
+  string(1) ""m""
+  [13]=>
+  string(1) ""n""
+  [14]=>
+  string(1) ""o""
+  [15]=>
+  string(1) ""p","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","ruby","generate-lower-case-ascii-alphabet","yes","range to_a, two spellings","ok","[""a"", ""b"", ""c"", ""d"", ""e"", ""f"", ""g"", ""h"", ""i"", ""j"", ""k"", ""l"", ""m"", ""n"", ""o"", ""p"", ""q"", ""r"", ""s"", ""t"", ""u"", ""v"", ""w"", ""x"", ""y"", ""z""]
+[""a"", ""b"", ""c"", ""d"", ""e"", ""f"", ""g"", ""h"", ""i"", ""j"", ""k"", ""l"", ""m"", ""n"", ""o"", ""p"", ""q"", ""r"", ""s"", ""t"", ""u"", ""v"", ""w"", ""x"", ""y"", ""z""]","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","kotlin","generate-lower-case-ascii-alphabet","yes","CharArray init","ok","abcdefghijklmnopqrstuvwxyz","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","ocaml","generate-lower-case-ascii-alphabet-2","yes","Array.init (bare expression)","ok","(no output: no driver or bare expression)","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","haskell","generate-lower-case-ascii-alphabet-2","yes","enumFromTo","ok","""abcdefghijklmnopqrstuvwxyz""","yes","","yes"
+"Generate-lower-case-ASCII-alphabet","racket","generate-lower-case-ascii-alphabet","yes","build-list; run: no #lang line (fragment)","runtime_error","file: /tmp/hc_peh8mqag/main.rkt","yes","","yes"
+"Leonardo-numbers","python","leonardo-numbers-2","yes","generator; functional helper prelude for chunked printing","ok","First 25 Leonardo numbers:
+[1, 1, 3, 5, 9, 15, 25, 41, 67, 109, 177, 287, 465, 753, 1219, 1973
+ 3193, 5167, 8361, 13529, 21891, 35421, 57313, 92735, 150049]
+
+First 25 Fibonacci numbers:
+[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610
+ 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368]","yes","","yes"
+"Leonardo-numbers","java","leonardo-numbers","yes","array loop, both sequences","ok","The first 25 Leonardo numbers with L[0] = 1, L[1] = 1 and add number = 1 are:
+[1, 1, 3, 5, 9, 15, 25, 41, 67, 109, 177, 287, 465, 753, 1219, 1973, 3193, 5167, 8361, 13529, 21891, 35421, 57313, 92735, 150049]
+
+The first 25 Leonardo numbers with L[0] = 0, L[1] = 1 and add number = 0 are:
+[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 4","yes","","yes"
+"Leonardo-numbers","javascript","leonardo-numbers-2","yes","generator; verbose functional helper prelude","ok","(no output: no driver or bare expression)","yes","","yes"
+"Leonardo-numbers","cpp","leonardo-numbers","yes","loop with default arguments","ok","Leonardo Numbers: 1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049 
+
+Fibonacci Numbers: 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368","yes","","yes"
+"Leonardo-numbers","go","leonardo-numbers","yes","array loop","ok","The first 25 Leonardo numbers with L[0] = 1, L[1] = 1 and add number = 1 are:
+[1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049]
+
+The first 25 Leonardo numbers with L[0] = 0, L[1] = 1 and add number = 0 are:
+[0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368]","yes","","yes"
+"Leonardo-numbers","rust","leonardo-numbers","yes","iterator","ok","First 25 Leonardo numbers:
+1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049 
+First 25 Fibonacci numbers:
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368","yes","","yes"
+"Leonardo-numbers","csharp","leonardo-numbers","yes","iterator","ok","1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368","yes","","yes"
+"Leonardo-numbers","php","leonardo-numbers","yes","loop printing both sequences","ok","Leonardo numbers (1, 1, 1):
+1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049 
+Fibonacci numbers (0, 1, 0):
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368","yes","","yes"
+"Leonardo-numbers","ruby","leonardo-numbers","yes","enumerator","ok","[1, 1, 3, 5, 9, 15, 25, 41, 67, 109, 177, 287, 465, 753, 1219, 1973, 3193, 5167, 8361, 13529, 21891, 35421, 57313, 92735, 150049]
+[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368]","yes","","yes"
+"Leonardo-numbers","kotlin","leonardo-numbers","yes","array loop","ok","The first 25 Leonardo numbers with L[0] = 1, L[1] = 1 and add number = 1 are:
+1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049
+
+The first 25 Leonardo numbers with L[0] = 0, L[1] = 1 and add number = 0 are:
+0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368","yes","","yes"
+"Leonardo-numbers","ocaml","leonardo-numbers","yes","Seq","ok","First 25 Leonardo numbers:
+ 1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049
+First 25 Fibonacci numbers:
+ 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368","yes","","yes"
+"Leonardo-numbers","haskell","leonardo-numbers-1","yes","unfoldr, chunked printing","ok","First 25 default (1, 1, 1) Leonardo numbers:
+
+	1,1,3,5,9,15,25,41,67,109,177,287,465,753,1219,1973
+	3193,5167,8361,13529,21891,35421,57313,92735,150049
+
+First 25 of the (0, 1, 0) Leonardo numbers (= Fibonacci numbers):
+
+	0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610
+	987,1597,2584,4181,6765,10946,17711,28657,46368","yes","","yes"
+"Leonardo-numbers","racket","leonardo-numbers","yes","named-let loop, plus a rackunit test module","ok","'(1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049)
+'(0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368)","yes","","yes"
+"Longest-increasing-subsequence","python","longest-increasing-subsequence-1","yes","O(n log n) binary-search/patience algorithm","ok","a L.I.S. of [3, 2, 6, 4, 5, 1] is [2, 4, 5]
+a L.I.S. of [0, 8, 4, 12, 2, 10, 6, 14, 1, 9, 5, 13, 3, 11, 7, 15] is [0, 2, 6, 9, 11, 15]","yes","","yes"
+"Longest-increasing-subsequence","java","longest-increasing-subsequence","yes","patience sorting with back-pointers","ok","an L.I.S. of [3, 2, 6, 4, 5, 1] is [2, 4, 5]
+an L.I.S. of [0, 8, 4, 12, 2, 10, 6, 14, 1, 9, 5, 13, 3, 11, 7, 15] is [0, 2, 6, 9, 11, 15]","yes","","yes"
+"Longest-increasing-subsequence","javascript","longest-increasing-subsequence-1","partial","different algorithm (O(n^2) DP); the driver calls a function name that does not exist; run: crashes (driver calls an undefined function), confirming the bug","runtime_error","ReferenceError: getLongestIncreasingSubsequence is not defined","partial","","partial"
+"Longest-increasing-subsequence","cpp","longest-increasing-subsequence-2","yes","patience sorting with back-pointers; typedef-heavy templates","ok","2 4 5 
+0 2 6 9 11 15","yes","","yes"
+"Longest-increasing-subsequence","go","longest-increasing-subsequence","yes","patience sorting with back-pointers","ok","an L.I.S. of [3 2 6 4 5 1] is [2 4 5]
+an L.I.S. of [0 8 4 12 2 10 6 14 1 9 5 13 3 11 7 15] is [0 2 6 9 11 15]","yes","","yes"
+"Longest-increasing-subsequence","rust","longest-increasing-subsequence","yes","O(n log n) binary-search algorithm","ok","[2, 4, 5]
+[0, 2, 6, 9, 11, 15]","yes","","yes"
+"Longest-increasing-subsequence","csharp","longest-increasing-subsequence-1","partial","different algorithm (exponential recursive search); no driver","compile_error","(no message)","partial","","partial"
+"Longest-increasing-subsequence","php","longest-increasing-subsequence","yes","patience sorting with back-pointers","ok","Array
+(
+    [0] => 2
+    [1] => 4
+    [2] => 5
+)
+Array
+(
+    [0] => 0
+    [1] => 2
+    [2] => 6
+    [3] => 9
+    [4] => 11
+    [5] => 15
+)","yes","","yes"
+"Longest-increasing-subsequence","ruby","longest-increasing-subsequence","yes","patience sorting with back-pointers","ok","[2, 4, 5]
+[0, 2, 6, 9, 11, 15]","yes","","yes"
+"Longest-increasing-subsequence","kotlin","longest-increasing-subsequence","yes","O(n log n) binary-search algorithm","ok","[2, 4, 5]
+[0, 2, 6, 9, 11, 15]","yes","","yes"
+"Longest-increasing-subsequence","ocaml","longest-increasing-subsequence-1","partial","different algorithm (quadratic list-based DP); run: correct lengths (3 and 6)","ok","3 4 5
+0 4 6 9 13 15","partial","","partial"
+"Longest-increasing-subsequence","haskell","longest-increasing-subsequence-2","yes","patience sorting in ST with Unicode operator aliases; run: does not compile without the UnicodeSyntax extension","runtime_error","Main.hs:15:1: error:","yes","","yes"
+"Longest-increasing-subsequence","racket","longest-increasing-subsequence","yes","patience sorting with gvectors; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Maze-generation","python","maze-generation","yes","recursive depth-first backtracker with ASCII output","ok","+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+
+|        |  |                    |        |     |
++  +--+  +  +  +--+--+  +--+  +--+  +  +  +--+  +
+|  |  |  |     |     |  |     |     |  |        |
++  +  +  +--+--+  +  +  +--+--+  +--+  +--+--+  +
+|  |     |        |  |     |     |     |        |
++  +  +--+  +--+--+  +--+  +  +--+  +--+  +--+--+
+|  |        |  |     |     |     |  |  |  |     |
+","yes","","yes"
+"Maze-generation","java","maze-generation","yes","recursive DFS with direction bitmasks, ASCII output","ok","+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
+|           |       |                                                       |   |
++---+---+   +   +   +---+---+---+---+---+---+---+   +---+---+---+---+---+   +   +
+|       |   |   |                               |   |       |       |   |   |   |
++   +   +   +   +---+---+---+---+---+---+---+   +   +   +   +   +   +   ","yes","","yes"
+"Maze-generation","javascript","maze-generation-1","yes","iterative DFS with an explicit path stack plus ASCII display; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Maze-generation","cpp","maze-generation","partial","DFS generator buried in Windows GDI bitmap drawing code plus an interactive console loop; run: Windows-only (windows.h)","compile_error","main.cpp:1:10: fatal error: windows.h: No such file or directory","partial","","partial"
+"Maze-generation","go","maze-generation","yes","recursive DFS, ASCII output","ok","+---+---+---+---+---+---+
+|       |           |   |
++   +   +   +---+   +   +
+|   |       |   |   |   |
++   +---+---+   +   +   +
+|   |       |       |   |
++   +   +   +---+---+   +
+|       |               |
++---+---+---+---+---+---+","yes","","yes"
+"Maze-generation","rust","maze-generation","yes","iterative DFS with an explicit stack, plus entry/exit doors; run: needs the rand crate","compile_error","error[E0433]: failed to resolve: use of undeclared crate or module `rand`","yes","","yes"
+"Maze-generation","csharp","maze-generation","yes","recursive DFS with flag enums; prints via Debug.WriteLine; run: prints via Debug.WriteLine, so a release build shows nothing","ok","(no output: no driver or bare expression)","yes","","yes"
+"Maze-generation","php","maze-generation","yes","DFS with backtracking plus optional debug logging and doors","ok","+---+---+---+---+---+---+---+   +---+---+
+|           |           |                 
++   +---+---+   +---+   +   +   +---+---+
+|   |       |   |   |   |   |           |
++   +   +   +   +   +   +   +---+---+   +
+|   |   |       |   |       |           |
++   +   +---+---+   +---+---+   +---+   +
+|   |   |                   |   |   |   |
++   +   +   +---+---+   +---+   +   +   +
+|   |   |   |        ","yes","","yes"
+"Maze-generation","ruby","maze-generation","yes","recursive DFS plus entry/exit","ok","+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+   +---+---+
+|       |           |                       |               |           |       |
++   +   +   +---+---+   +---+---+   +---+   +   +---+---+   +   +---+---+   +   +
+|   |       |       |       |       |       |       |       |   |       |   |   |
++   +---+---+   +   +   +---+   +---+---+---+---+   +   +   +   +   +   ","yes","","yes"
+"Maze-generation","kotlin","maze-generation","yes","recursive DFS with direction bitmasks (port of the Java)","ok","+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
+|   |                   |           |       |                           |       |
++   +---+---+---+   +   +   +---+   +   +---+   +---+---+   +   +---+---+   +   +
+|                   |       |   |   |       |       |   |   |   |           |   |
++---+---+---+---+---+---+---+   +   +---+   +---+   +   +   +---+   +---","yes","","yes"
+"Maze-generation","ocaml","maze-generation","yes","recursive DFS with hash tables, ASCII output","ok","+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+
+|       |                                   |                   |               |
++   +   +   +---+   +---+---+---+---+---+   +   +---+---+---+   +---+   +---+   +
+|   |       |   |                       |   |       |       |       |   |       |
++   +---+---+   +---+---+---+---+---+   +   +   +   +---+   +---+   +   ","yes","","yes"
+"Maze-generation","haskell","maze-generation","yes","recursive DFS in the ST monad, ASCII output","ok","+---+---+---+---+---+---+---+---+---+---+---+
+|                       |       |           |
++   +---+   +---+---+---+---+   +   +   +---+
+|   |       |           |       |   |       |
++   +---+---+   +---+   +   +---+---+---+   +
+|               |   |       |               |
++   +---+---+---+   +---+---+   +---+---+   +
+|       |                   |           |   |
++---+   +   +---+---+---+   +---","yes","","yes"
+"Maze-generation","racket","maze-generation-1","partial","generates the maze but has no display code","ok","(no output: no driver or bare expression)","partial","","partial"
+"Monte-Carlo-methods","python","monte-carlo-methods-2","yes","estimate pi by random throws; Python 2 with optional psyco; run: Python 2; 10^8 throws exceed the 20 s limit (algorithm fine)","timeout/python2","(no message)","yes","","yes"
+"Monte-Carlo-methods","java","monte-carlo-methods-2","yes","parallel stream estimate of pi","ok","3.1688
+3.13508
+3.141956
+3.1411428
+3.14145076","yes","","yes"
+"Monte-Carlo-methods","javascript","monte-carlo-methods-2","yes","reduce-based estimate; small helper prelude","ok","1000 samples: 3.184
+10000 samples: 3.1276
+100000 samples: 3.14152
+1000000 samples: 3.141444
+10000000 samples: 3.1415376","yes","","yes"
+"Monte-Carlo-methods","cpp","monte-carlo-methods","yes","mt19937 estimate of pi; run: needs C++23 <print> (GCC 14+)","compile_error","main.cpp:3:10: fatal error: print: No such file or directory","yes","","yes"
+"Monte-Carlo-methods","go","monte-carlo-methods-2","yes","loop estimate of pi; run: needs the golang.org/x/exp module","compile_error","main.go:8:2: no required module provides package golang.org/x/exp/rand: go.mod file not found in current directory or any parent directory; see 'go help modules'","yes","","yes"
+"Monte-Carlo-methods","rust","monte-carlo-methods","yes","estimate of pi plus deviation printout; run: needs the rand crate","compile_error","error[E0463]: can't find crate for `rand`","yes","","yes"
+"Monte-Carlo-methods","csharp","monte-carlo-methods","yes","loop estimate of pi","ok","10,000:3.1556
+    100,000:3.14332
+  1,000,000:3.137288
+ 10,000,000:3.14146
+100,000,000:3.14123816","yes","","yes"
+"Monte-Carlo-methods","php","monte-carlo-methods","yes","single run; stray duplicate closing tag; run: starts with the short open tag <?, so PHP 8 prints the source as text instead of running it","ok","<?
+$loop = 1000000;
+$count = 0;
+for ($i=0; $i<$loop; $i++) {
+  $x = rand() / getrandmax();
+  $y = rand() / getrandmax();
+  if(($x*$x) + ($y*$y)<=1) $count++;
+}
+echo ""loop="".number_format($loop)."", count="".number_format($count)."", pi="".($count/$loop*4);
+?>
+ ?>","yes","","yes"
+"Monte-Carlo-methods","ruby","monte-carlo-methods","yes","count-based estimate of pi","ok","1000 samples: PI = 3.156
+   10000 samples: PI = 3.1352
+  100000 samples: PI = 3.14852
+ 1000000 samples: PI = 3.142432
+10000000 samples: PI = 3.1416456","yes","","yes"
+"Monte-Carlo-methods","kotlin","monte-carlo-methods","yes","estimate of pi plus error-percentage table","ok","Iterations -> Approx Pi  -> Error%
+----------    ----------    ------
+     1000  -> 3.18000000 -> 1.2225
+    10000  -> 3.13880000 -> 0.0889
+   100000  -> 3.13556000 -> 0.1920
+  1000000  -> 3.14259200 -> 0.0318
+ 10000000  -> 3.14079720 -> 0.0253
+100000000  -> 3.14171024 -> 0.0037","yes","","yes"
+"Monte-Carlo-methods","ocaml","monte-carlo-methods","yes","recursive estimate; function only","ok","(no output: no driver or bare expression)","yes","","yes"
+"Monte-Carlo-methods","haskell","monte-carlo-methods-2","yes","foldM estimate of pi","ok","3.232
+3.1528
+3.14008
+3.139092","yes","","yes"
+"Monte-Carlo-methods","racket","monte-carlo-methods-2","partial","generic Monte Carlo framework with periodic progress reporting","ok","1000000 samples of 10000000: 785230 passed -> 78523/25000
+2000000 samples of 10000000: 1571152 passed -> 98197/31250
+3000000 samples of 10000000: 2356463 passed -> 2356463/750000
+4000000 samples of 10000000: 3142053 passed -> 3142053/1000000
+5000000 samples of 10000000: 3927001 passed -> 3927001/1250000
+6000000 samples of 10000000: 4712693 passed -> 4712693/1500000
+7000000 samples of 10000000: 549","partial","","partial"
+"N-queens-problem","python","n-queens-problem-4","yes","generator-based backtracking; prints the first solution","ok","[(1, 1), (2, 5), (3, 8), (4, 6), (5, 3), (6, 7), (7, 2), (8, 4)]","yes","","yes"
+"N-queens-problem","java","n-queens-problem","yes","iterative backtracking; prints every board","ok","Solution 1
+|Q|_|_|_|_|_|_|_|
+|_|_|_|_|Q|_|_|_|
+|_|_|_|_|_|_|_|Q|
+|_|_|_|_|_|Q|_|_|
+|_|_|Q|_|_|_|_|_|
+|_|_|_|_|_|_|Q|_|
+|_|Q|_|_|_|_|_|_|
+|_|_|_|Q|_|_|_|_|
+
+
+Solution 2
+|Q|_|_|_|_|_|_|_|
+|_|_|_|_|_|Q|_|_|
+|_|_|_|_|_|_|_|Q|
+|_|_|Q|_|_|_|_|_|
+|_|_|_|_|_|_|Q|_|
+|_|_|_|Q|_|_|_|_|
+|_|Q|_|_|_|_|_|_|
+|_|_|_|_|Q|_|_|_|
+
+
+Solution 3
+|Q|_|_|_|_|_|_|_|
+|_|_|_|_|_|_|Q|_|
+|_|_|_|Q|_|_|_|_|
+|_|_|_|_|_|Q|_|_|
+|_|","yes","","yes"
+"N-queens-problem","javascript","n-queens-problem-2","partial","functional prelude plus a multi-solution grid renderer","ok",".......  .......  .......  .......  ♛......  ♛......  ♛......  ♛......  ♛......  ♛......
+.♛.....  ..♛....  ...♛...  ....♛..  ..♛....  ..♛....  ...♛...  ...♛...  ...♛...  ....♛..
+...♛...  .....♛.  ♛......  ..♛....  .......  ....♛..  .......  .♛.....  .....♛.  .♛.....
+.....♛.  .♛.....  ....♛..  ♛......  .....♛.  .......  ..♛....  .......  ..♛....  .....♛.
+♛......  ....♛..  .♛.....  .....♛.  ...♛... ","partial","","partial"
+"N-queens-problem","cpp","n-queens-problem-3","partial","random-start search with Windows console cursor drawing and an interactive loop","compile_error","main.cpp:1:10: fatal error: windows.h: No such file or directory","partial","","partial"
+"N-queens-problem","go","n-queens-problem-2","yes","backtracking with diagonal arrays; one solution","ok","0,0 1,6 2,4 3,7 4,1 5,3 6,5 7,2
+ ♕  .  .  .  .  .  .  . 
+ .  .  .  .  .  .  ♕  . 
+ .  .  .  .  ♕  .  .  . 
+ .  .  .  .  .  .  .  ♕ 
+ .  ♕  .  .  .  .  .  . 
+ .  .  .  ♕  .  .  .  . 
+ .  .  .  .  .  ♕  .  . 
+ .  .  ♕  .  .  .  .  .","yes","","yes"
+"N-queens-problem","rust","n-queens-problem-3","partial","different algorithm: brute force over all permutations (itertools); count only; run: needs the itertools crate","compile_error","error[E0463]: can't find crate for `itertools`","partial","","partial"
+"N-queens-problem","csharp","n-queens-problem-2","partial","different algorithm: LINQ brute force over permutations; run: correct (92 solutions)","ok","8-queens has 92 solutions
+Position is row, value is column:-
+First Solution: 0 4 7 5 2 6 1 3","partial","","partial"
+"N-queens-problem","php","n-queens-problem-1","partial","HTML web form with an embedded base64 image; permutation brute force with symmetry handling","ok","<html>
+<head>
+<title>
+n x n Queen solving program
+</title>
+</head>
+<body>
+<h1>n x n Queen solving program</h1><form name=""input"" action=""index.php"" method=""post"">
+&nbsp&nbsp&nbsp&nbspNumber of columns/rows <select name=""boardX"" />
+<option value=""1"">One</option>
+<option value=""2"">Two</option>
+<option value=""3"">Three</option>
+<option value=""4"" >Four</option>
+<option value=""5"">Five</option>
+<option v","partial","","partial"
+"N-queens-problem","ruby","n-queens-problem-1","partial","different algorithm: explicit closed-form construction, no search","ok","n=1
+Q
+
+n=2
+no solutions for n=2
+
+
+n=3
+no solutions for n=3
+
+
+n=4
+. Q . .
+. . . Q
+Q . . .
+. . Q .
+
+n=5
+. Q . . .
+. . . Q .
+Q . . . .
+. . Q . .
+. . . . Q
+
+n=6
+. Q . . . .
+. . . Q . .
+. . . . . Q
+Q . . . . .
+. . Q . . .
+. . . . Q .
+
+n=7
+. Q . . . . .
+. . . Q . . .
+. . . . . Q .
+Q . . . . . .
+. . Q . . . .
+. . . . Q . .
+. . . . . . Q
+
+n=8
+. Q . . . . . .
+. . . Q . . . .
+. . . . . Q . .
+. . . . . . . Q","partial","","partial"
+"N-queens-problem","kotlin","n-queens-problem","yes","backtracking, counting solutions for n=1..14","ok","For a 1 x 1 board:
+  Solutions = 1
+  First is [0]
+
+For a 2 x 2 board:
+  Solutions = 0
+
+For a 3 x 3 board:
+  Solutions = 0
+
+For a 4 x 4 board:
+  Solutions = 2
+  First is [1, 3, 0, 2]
+
+For a 5 x 5 board:
+  Solutions = 10
+  First is [0, 2, 4, 1, 3]
+
+For a 6 x 6 board:
+  Solutions = 4
+  First is [1, 3, 5, 0, 2, 4]
+
+For a 7 x 7 board:
+  Solutions = 40
+  First is [0, 2, 4, 6, 1, 3, 5]
+
+For a 8 x 8 board","yes","","yes"
+"N-queens-problem","ocaml","n-queens-problem-1","partial","uses the FaCiLe constraint-solver library instead of search code; run: needs the FaCiLe library","runtime_error","Error: Unbound module Facile","partial","","partial"
+"N-queens-problem","haskell","n-queens-problem-1","yes","foldM backtracking","ok","....Q.
+..Q...
+Q.....
+.....Q
+...Q..
+.Q....
+
+...Q..
+Q.....
+....Q.
+.Q....
+.....Q
+..Q...
+
+..Q...
+.....Q
+.Q....
+....Q.
+Q.....
+...Q..
+
+.Q....
+...Q..
+.....Q
+Q.....
+..Q...
+....Q.","yes","","yes"
+"N-queens-problem","racket","n-queens-problem-1","yes","backtracking","ok","(list (Q 3 7) (Q 1 6) (Q 6 5) (Q 2 4) (Q 5 3) (Q 7 2) (Q 4 1) (Q 0 0))","yes","","yes"
+"Non-decimal-radices-Output","python","non-decimal-radices-output-2","yes","octal/decimal/hex table 0..33; Python 2","ok/python2","0  0  0
+   1  1  1
+   2  2  2
+   3  3  3
+   4  4  4
+   5  5  5
+   6  6  6
+   7  7  7
+  10  8  8
+  11  9  9
+  12 10  A
+  13 11  B
+  14 12  C
+  15 13  D
+  16 14  E
+  17 15  F
+  20 16 10
+  21 17 11
+  22 18 12
+  23 19 13
+  24 20 14
+  25 21 15
+  26 22 16
+  27 23 17
+  30 24 18
+  31 25 19
+  32 26 1A
+  33 27 1B
+  34 28 1C
+  35 29 1D
+  36 30 1E
+  37 31 1F
+  40 32 20
+  41 33 21","yes","","yes"
+"Non-decimal-radices-Output","java","non-decimal-radices-output","yes","binary/octal/hex for 0..32; method only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Non-decimal-radices-Output","javascript","non-decimal-radices-output","yes","table of five bases","runtime_error","ReferenceError: print is not defined","yes","","yes"
+"Non-decimal-radices-Output","cpp","non-decimal-radices-output","yes","dec/hex/oct table","ok","0      0      0
+     1      1      1
+     2      2      2
+     3      3      3
+     4      4      4
+     5      5      5
+     6      6      6
+     7      7      7
+     8      8     10
+     9      9     11
+    10      a     12
+    11      b     13
+    12      c     14
+    13      d     15
+    14      e     16
+    15      f     17
+    16     10     20
+    17     11     21
+    18     12     22
+    19","yes","","yes"
+"Non-decimal-radices-Output","go","non-decimal-radices-output","yes","one number in several bases, including big.Int and base 19","ok","1101
+15
+13
+d
+1101
+15
+13
+d
+3c2","yes","","yes"
+"Non-decimal-radices-Output","rust","non-decimal-radices-output","yes","one number in several formats","ok","Binary: 11011110101011011011111011101111
+Binary with 0b prefix: 0b11011110101011011011111011101111
+Octal: 33653337357
+Octal with 0o prefix: 0o33653337357
+Decimal: 3735928559
+Lowercase hexadecimal: deadbeef
+Lowercase hexadecimal with 0x prefix: 0xdeadbeef
+Uppercase hexadecimal: DEADBEEF
+Uppercase hexadecimal with 0x prefix: 0xDEADBEEF","yes","","yes"
+"Non-decimal-radices-Output","csharp","non-decimal-radices-output","yes","binary/octal/hex table","runtime_error","Unhandled exception. System.InvalidOperationException: Cannot read keys when either application does not have a console or when console input has been redirected. Try Console.Read.","yes","","yes"
+"Non-decimal-radices-Output","php","non-decimal-radices-output-1","yes","bin/oct/dec/hex table","ok","0	0	0	0
+1	1	1	1
+10	2	2	2
+11	3	3	3
+100	4	4	4
+101	5	5	5
+110	6	6	6
+111	7	7	7
+1000	10	8	8
+1001	11	9	9
+1010	12	10	a
+1011	13	11	b
+1100	14	12	c
+1101	15	13	d
+1110	16	14	e
+1111	17	15	f
+10000	20	16	10
+10001	21	17	11
+10010	22	18	12
+10011	23	19	13
+10100	24	20	14
+10101	25	21	15
+10110	26	22	16
+10111	27	23	17
+11000	30	24	18
+11001	31	25	19
+11010	32	26	1a
+11011	33	27	1b
+11100	34	28	1c
+11101	35	29	1d
+11110	36	30	1e","yes","","yes"
+"Non-decimal-radices-Output","ruby","non-decimal-radices-output","yes","table plus to_s in several bases","ok","0   0  0  0
+      1   1  1  1
+     10   2  2  2
+     11   3  3  3
+    100   4  4  4
+    101   5  5  5
+    110   6  6  6
+    111   7  7  7
+   1000  10  8  8
+   1001  11  9  9
+   1010  12 10  A
+   1011  13 11  B
+   1100  14 12  C
+   1101  15 13  D
+   1110  16 14  E
+   1111  17 15  F
+  10000  20 16 10
+  10001  21 17 11
+  10010  22 18 12
+  10011  23 19 13
+  10100  24 20 14
+  10101  25 21 15
+  10110  2","yes","","yes"
+"Non-decimal-radices-Output","kotlin","non-decimal-radices-output","yes","table of six bases","ok","2     8    10    16    19    36
+------------------------------------
+     0     0     0     0     0     0
+     1     1     1     1     1     1
+    10     2     2     2     2     2
+    11     3     3     3     3     3
+   100     4     4     4     4     4
+   101     5     5     5     5     5
+   110     6     6     6     6     6
+   111     7     7     7     7     7
+  1000    10     8     8     8     ","yes","","yes"
+"Non-decimal-radices-Output","ocaml","non-decimal-radices-output","yes","octal/decimal/hex table","ok","0  0  0
+   1  1  1
+   2  2  2
+   3  3  3
+   4  4  4
+   5  5  5
+   6  6  6
+   7  7  7
+  10  8  8
+  11  9  9
+  12 10  A
+  13 11  B
+  14 12  C
+  15 13  D
+  16 14  E
+  17 15  F
+  20 16 10
+  21 17 11
+  22 18 12
+  23 19 13
+  24 20 14
+  25 21 15
+  26 22 16
+  27 23 17
+  30 24 18
+  31 25 19
+  32 26 1A
+  33 27 1B
+  34 28 1C
+  35 29 1D
+  36 30 1E
+  37 31 1F
+  40 32 20
+  41 33 21","yes","","yes"
+"Non-decimal-radices-Output","haskell","non-decimal-radices-output-2","yes","octal/decimal/hex table","ok","0 0 0
+ 1 1 1
+ 2 2 2
+ 3 3 3
+ 4 4 4
+ 5 5 5
+ 6 6 6
+ 7 7 7
+ 10 8 8
+ 11 9 9
+ 12 10 a
+ 13 11 b
+ 14 12 c
+ 15 13 d
+ 16 14 e
+ 17 15 f
+ 20 16 10
+ 21 17 11
+ 22 18 12
+ 23 19 13
+ 24 20 14
+ 25 21 15
+ 26 22 16
+ 27 23 17
+ 30 24 18
+ 31 25 19
+ 32 26 1a
+ 33 27 1b
+ 34 28 1c
+ 35 29 1d
+ 36 30 1e
+ 37 31 1f
+ 40 32 20
+ 41 33 21","yes","","yes"
+"Non-decimal-radices-Output","racket","non-decimal-radices-output","yes","one number in bases 2-36","ok","'(""1111011"" ""173"" ""123"" ""7b"")
+'(""1111011"" ""11120"" ""1323"" ""443"" ""323"" ""234"" ""173"" ""146"" ""123"" ""102"" ""a3"" ""96"" ""8b"" ""83"" ""7b"" ""74"" ""6f"" ""69"" ""63"" ""5i"" ""5d"" ""58"" ""53"" ""4n"" ""4j"" ""4f"" ""4b"" ""47"" ""43"" ""3u"" ""3r"" ""3o"" ""3l"" ""3i"" ""3f"")","yes","","yes"
+"Palindrome-detection","python","palindrome-detection-5","no","only a test harness; the palindrome functions it tests are not defined; run: NameError, confirming the tested functions are missing","runtime_error/python2","NameError: name 'is_palindrome' is not defined","no","","no"
+"Palindrome-detection","java","palindrome-detection-3","yes","recursive check; method only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Palindrome-detection","javascript","palindrome-detection-1","yes","reverse-and-compare","ok","true","yes","","yes"
+"Palindrome-detection","cpp","palindrome-detection-2","yes","std::equal over half the string","compile_error","(.text+0x1b): undefined reference to `main'","yes","","yes"
+"Palindrome-detection","go","palindrome-detection-3","yes","rune loop; function only; run: function without package clause (fragment)","compile_error","main.go:1:1: expected 'package', found 'func'","yes","","yes"
+"Palindrome-detection","rust","palindrome-detection-1","yes","half comparison plus a Unicode test macro","ok","'': true
+'a': true
+'ada': true
+'adad': false
+'ingirumimusnocteetconsumimurigni': true
+'人人為我,我為人人': true
+'Я иду с мечем, судия': false
+'아들딸들아': true
+'The quick brown fox': false","yes","","yes"
+"Palindrome-detection","csharp","palindrome-detection-3","yes","two-pointer loop","ok","True","yes","","yes"
+"Palindrome-detection","php","palindrome-detection-2","partial","different approach: a single recursive regex","ok","(no output: no driver or bare expression)","partial","","partial"
+"Palindrome-detection","ruby","palindrome-detection-2","yes","recursive check; function only","ok","(no output: no driver or bare expression)","yes","","yes"
+"Palindrome-detection","kotlin","palindrome-detection","partial","exact plus inexact (normalized) variants with two test suites","ok","'rotor' is an exact palindrome
+'rosetta' is not an exact palindrome
+'step on no pets' is an exact palindrome
+'été' is an exact palindrome
+
+'In girum imus nocte et consumimur igni' is an inexact palindrome
+'Rise to vote, sir' is an inexact palindrome
+'A man, a plan, a canal - Panama!' is an inexact palindrome
+'Ce repère, Perec' is not an inexact palindrome","partial","","partial"
+"Palindrome-detection","ocaml","palindrome-detection-2","no","only a whitespace-removal helper; no palindrome check","ok","(no output: no driver or bare expression)","no","","no"
+"Palindrome-detection","haskell","palindrome-detection-3","yes","recursive check","runtime_error","Main.hs:0:62: error:","yes","","yes"
+"Palindrome-detection","racket","palindrome-detection","partial","REPL transcript with > prompts and printed results; also normalizes case/spaces; run: REPL transcript does not load as a module","runtime_error","file: /tmp/hc_9mq7a1um/main.rkt","partial","","partial"
+"Roman-numerals-Encode","python","roman-numerals-encode-3","partial","non-standard adjustment-table algorithm extended to 1,000,000 (lowercase for overlined values), long test list; Python 2","ok/python2","1 - i
+2 - ii
+3 - iii
+4 - iv
+5 - v
+6 - vi
+7 - vii
+8 - viii
+9 - ix
+10 - x
+11 - xi
+12 - xii
+13 - xiii
+14 - xiv
+15 - xv
+16 - xvi
+17 - xvii
+18 - xviii
+19 - xix
+20 - xx
+25 - xxv
+30 - xxx
+40 - xl
+50 - l
+60 - lx
+69 - lxix
+70 - lxx
+80 - lxxx
+90 - xc
+99 - xcix
+100 - c
+200 - cc
+300 - ccc
+400 - cd
+500 - d
+600 - dc
+666 - dclxvi
+700 - dcc
+800 - dccc
+900 - cm
+1000 - m
+1009 - mix
+1444 - mcdxliv
+1666 - mdclxvi
+194","partial","","partial"
+"Roman-numerals-Encode","java","roman-numerals-encode-2","partial","encode plus decode, enum-based streams","ok","1999 = MCMXCIX
+MCMXCIX = 1999
+25 = XXV
+XXV = 25
+944 = CMXLIV
+CMXLIV = 944","partial","","partial"
+"Roman-numerals-Encode","javascript","roman-numerals-encode-1","yes","greedy value/symbol table; the formatter puts each table entry on its own line","ok","(no output: no driver or bare expression)","yes","","yes"
+"Roman-numerals-Encode","cpp","roman-numerals-encode-2","yes","per-digit pattern approach (the standard alternative); prints 0..2017","ok","0 --> Negative or zero!
+1 --> I
+2 --> II
+3 --> III
+4 --> IV
+5 --> V
+6 --> VI
+7 --> VII
+8 --> VIII
+9 --> IX
+10 --> X
+11 --> XI
+12 --> XII
+13 --> XIII
+14 --> XIV
+15 --> XV
+16 --> XVI
+17 --> XVII
+18 --> XVIII
+19 --> XIX
+20 --> XX
+21 --> XXI
+22 --> XXII
+23 --> XXIII
+24 --> XXIV
+25 --> XXV
+26 --> XXVI
+27 --> XXVII
+28 --> XXVIII
+29 --> XXIX
+30 --> XXX
+31 --> XXXI
+32 --> XXXII
+33 --> XXXIII
+34 --> XXXIV
+","yes","","yes"
+"Roman-numerals-Encode","go","roman-numerals-encode","partial","per-digit lookup tables extended with overline numerals up to 4,000,000","ok","1990 == MCMXC
+2008 == MMVIII
+1666 == MDCLXVI","partial","","partial"
+"Roman-numerals-Encode","rust","roman-numerals-encode","yes","greedy table of structs (formatter expands each entry)","ok","2014 = MMXIV
+1999 = MCMXCIX
+  25 = XXV
+1666 = MDCLXVI
+3888 = MMMDCCCLXXXVIII","yes","","yes"
+"Roman-numerals-Encode","csharp","roman-numerals-encode-1","yes","greedy table","ok","1 = I
+2 = II
+4 = IV
+8 = VIII
+16 = XVI
+32 = XXXII
+64 = LXIV
+128 = CXXVIII
+256 = CCLVI
+512 = DXII
+1024 = MXXIV","yes","","yes"
+"Roman-numerals-Encode","php","roman-numerals-encode","partial","greedy table plus extended parenthesis notation for values >= 4000; no driver","ok","(no output: no driver or bare expression)","partial","","partial"
+"Roman-numerals-Encode","ruby","roman-numerals-encode-2","yes","recursive greedy table; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Roman-numerals-Encode","kotlin","roman-numerals-encode-2","yes","per-digit pattern approach; no driver","runtime_error","no main manifest attribute, in main.jar","yes","","yes"
+"Roman-numerals-Encode","ocaml","roman-numerals-encode","yes","per-digit pattern approach; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Roman-numerals-Encode","haskell","roman-numerals-encode-1","yes","per-digit pattern approach","ok","[""MCMXCIX"",""XXV"",""CMXLIV""]","yes","","yes"
+"Roman-numerals-Encode","racket","roman-numerals-encode-2","yes","greedy table; long test list","ok","1 I
+2 II
+3 III
+4 IV
+5 V
+6 VI
+7 VII
+8 VIII
+9 IX
+10 X
+11 XI
+12 XII
+13 XIII
+14 XIV
+15 XV
+16 XVI
+17 XVII
+18 XVIII
+19 XIX
+20 XX
+25 XXV
+30 XXX
+40 XL
+50 L
+60 LX
+69 LXIX
+70 LXX
+80 LXXX
+90 XC
+99 XCIX
+100 C
+200 CC
+300 CCC
+400 CD
+500 D
+600 DC
+666 DCLXVI
+700 DCC
+800 DCCC
+900 CM
+1000 M
+1009 MIX
+1444 MCDXLIV
+1666 MDCLXVI
+1945 MCMXLV
+1997 MCMXCVII
+1999 MCMXCIX
+2000 MM
+2008 MMVIII
+2010 MMX
+2011 MMXI
+2500 MMD
+3000","yes","","yes"
+"Run-length-encoding","python","run-length-encoding-3","yes","regex encode and decode with a round-trip assert","ok","(no output: no driver or bare expression)","yes","","yes"
+"Run-length-encoding","java","run-length-encoding-3","partial","decode only; method only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","partial","","partial"
+"Run-length-encoding","javascript","run-length-encoding-1","partial","encode only, returning count/char pairs","ok","(no output: no driver or bare expression)","partial","","partial"
+"Run-length-encoding","cpp","run-length-encoding-2","yes","encode and decode (Boost regex) with a round-trip check","ok","WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW encoded:
+12W1B12W3B24W1B14W
+Decoded again:
+WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW
+It must have worked!","yes","","yes"
+"Run-length-encoding","go","run-length-encoding","partial","non-standard binary encoding (count bytes offset by 24), uppercase letters only","ok","source:  67 bytes: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW
+encoded: 12 bytes: [36 22 1 36 22 27 1 48 22 1 38 22]
+decoded: 67 bytes: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW
+decoded = source: true","partial","","partial"
+"Run-length-encoding","rust","run-length-encoding","yes","encode and decode with a round-trip assert","ok","original: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW
+ encoded: 12W1B12W3B24W1B14W
+ decoded: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW","yes","","yes"
+"Run-length-encoding","csharp","run-length-encoding-2","yes","encode/decode to and from tuple lists","compile_error","(no message)","yes","","yes"
+"Run-length-encoding","php","run-length-encoding","yes","regex encode and decode","ok","12W1B12W3B24W1B14W
+WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW","yes","","yes"
+"Run-length-encoding","ruby","run-length-encoding-1","yes","chunk-based encode/decode to pairs; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Run-length-encoding","kotlin","run-length-encoding","partial","encode only","ok","(no output: no driver or bare expression)","partial","","partial"
+"Run-length-encoding","ocaml","run-length-encoding-1","yes","encode/decode to pairs; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Run-length-encoding","haskell","run-length-encoding-4","yes","encode plus decode check","ok","12W1B12W3B24W1B14W
+True","yes","","yes"
+"Run-length-encoding","racket","run-length-encoding","yes","regex encode and decode; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sierpinski-carpet","python","sierpinski-carpet-1","yes","per-cell membership test, ASCII output; no driver call; Python 2","ok/python2","(no output: no driver or bare expression)","yes","","yes"
+"Sierpinski-carpet","java","sierpinski-carpet-2","partial","animated Swing GUI drawing instead of text output","ok","(no output: no driver or bare expression)","partial","","partial"
+"Sierpinski-carpet","javascript","sierpinski-carpet-2","yes","per-cell membership test, orders 1-3","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sierpinski-carpet","cpp","sierpinski-carpet-1","partial","different algorithm: bit-trick base-4 coordinate decrement instead of a membership test or string weaving; run: exits with 'N out of range' only because the test harness passed 20 as N; valid for N<=9","runtime_error","(no message)","partial","","partial"
+"Sierpinski-carpet","go","sierpinski-carpet","yes","string weaving","ok","###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+###   ######   ######   ###
+# #   # ## #   # ## #   # #
+###   ######   ######   ###
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+#########         #########
+# ## ## #         # ## ## #
+#########         #########
+###   ###         ###   ###
+# #   # #         # #   # #
+###   ##","yes","","yes"
+"Sierpinski-carpet","rust","sierpinski-carpet","yes","string weaving for N=0..3","ok","N=0
+#
+
+N=1
+###
+# #
+###
+
+N=2
+#########
+# ## ## #
+#########
+###   ###
+# #   # #
+###   ###
+#########
+# ## ## #
+#########
+
+N=3
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+###   ######   ######   ###
+# #   # ## #   # ## #   # #
+###   ######   ######   ###
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+#########         #######","yes","","yes"
+"Sierpinski-carpet","csharp","sierpinski-carpet","yes","string weaving via LINQ","ok","###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+###   ######   ######   ###
+# #   # ## #   # ## #   # #
+###   ######   ######   ###
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+#########         #########
+# ## ## #         # ## ## #
+#########         #########
+###   ###         ###   ###
+# #   # #         # #   # #
+###   ##","yes","","yes"
+"Sierpinski-carpet","php","sierpinski-carpet","yes","per-cell membership test, N=0..3","ok","N=0
+#
+
+N=1
+###
+# #
+###
+
+N=2
+#########
+# ## ## #
+#########
+###   ###
+# #   # #
+###   ###
+#########
+# ## ## #
+#########
+
+N=3
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+###   ######   ######   ###
+# #   # ## #   # ## #   # #
+###   ######   ######   ###
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+#########         #######","yes","","yes"
+"Sierpinski-carpet","ruby","sierpinski-carpet-2","partial","Processing (JRubyArt) graphical sketch instead of text output; run: needs the JRubyArt/Processing runtime","runtime_error","main.rb:1:in `<main>': undefined method `attr_reader' for main:Object (NoMethodError)","partial","","partial"
+"Sierpinski-carpet","kotlin","sierpinski-carpet-2","partial","animated Swing GUI (port of the Java)","ok","(no output: no driver or bare expression)","partial","","partial"
+"Sierpinski-carpet","ocaml","sierpinski-carpet-1","yes","per-cell membership test; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sierpinski-carpet","haskell","sierpinski-carpet-2","yes","string weaving","ok","###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+###   ######   ######   ###
+# #   # ## #   # ## #   # #
+###   ######   ######   ###
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+#########         #########
+# ## ## #         # ## ## #
+#########         #########
+###   ###         ###   ###
+# #   # #         # #   # #
+###   ##","yes","","yes"
+"Sierpinski-carpet","racket","sierpinski-carpet","yes","recursive string weaving","ok","###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+###   ######   ######   ###
+# #   # ## #   # ## #   # #
+###   ######   ######   ###
+###########################
+# ## ## ## ## ## ## ## ## #
+###########################
+#########         #########
+# ## ## #         # ## ## #
+#########         #########
+###   ###         ###   ###
+# #   # #         # #   # #
+###   ##","yes","","yes"
+"Sieve-of-Eratosthenes","python","sieve-of-eratosthenes-11","partial","NumPy wheel-pattern sieve pre-sieved by small primes; no driver; run: needs NumPy","runtime_error","ModuleNotFoundError: No module named 'numpy'","partial","","partial"
+"Sieve-of-Eratosthenes","java","sieve-of-eratosthenes-5","partial","recursive removal from a TreeSet rather than a boolean array; no driver","runtime_error","error: can't find main(String[]) method in class: Sieve","partial","","partial"
+"Sieve-of-Eratosthenes","javascript","sieve-of-eratosthenes-2","partial","bit-packed odds-only optimized sieve","ok","(no output: no driver or bare expression)","partial","","partial"
+"Sieve-of-Eratosthenes","cpp","sieve-of-eratosthenes-1","yes","array sieve via iterators, printing primes below 1000; run: does not compile on GCC 13 (uint8_t without <cstdint>)","compile_error","main.cpp:36:15: error: ‘uint8_t’ was not declared in this scope","yes","","yes"
+"Sieve-of-Eratosthenes","go","sieve-of-eratosthenes-5","partial","concurrent channel-based incremental sieve printing the last 10 of 25,000 primes","ok","286999 287003 287047 287057 287059 287087 287093 287099 287107 287117","partial","","partial"
+"Sieve-of-Eratosthenes","rust","sieve-of-eratosthenes-4","partial","bit-packed odds-only optimized sieve; function only; run: does not compile (empty/once not imported; fragment)","compile_error","error[E0425]: cannot find function `empty` in this scope","partial","","partial"
+"Sieve-of-Eratosthenes","csharp","sieve-of-eratosthenes-5","partial","incremental priority-queue sieve; MinHeapPQ class not included (fragment)","compile_error","(no message)","partial","","partial"
+"Sieve-of-Eratosthenes","php","sieve-of-eratosthenes","yes","boolean-array sieve","ok","Primes less or equal than 1000 are : 
+2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127 131
+137 139 149 151 157 163 167 173 179 181 191 193 197 199 211 223 227 229 233 239 241 251 257 263 269
+271 277 281 283 293 307 311 313 317 331 337 347 349 353 359 367 373 379 383 389 397 401 409 419 421
+431 433 439 443 449 457 461 463 467 479 487 491 499 503 509 521","yes","","yes"
+"Sieve-of-Eratosthenes","ruby","sieve-of-eratosthenes-1","yes","array sieve","ok","[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]","yes","","yes"
+"Sieve-of-Eratosthenes","kotlin","sieve-of-eratosthenes-2","partial","bit-packed odds-only optimized sieve with a custom iterator; run: correct (78,498 primes below 10^6)","ok","2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 
+78498","partial","","partial"
+"Sieve-of-Eratosthenes","ocaml","sieve-of-eratosthenes-5","yes","list-based sieve striking every n-th element","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sieve-of-Eratosthenes","haskell","sieve-of-eratosthenes-5","partial","segmented incremental odds-only sieve with accumArray","runtime_error","Main.hs:0:62: error:","partial","","partial"
+"Sieve-of-Eratosthenes","racket","sieve-of-eratosthenes-1","yes","list-based sieve","ok","'(2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97)","yes","","yes"
+"Sort-an-integer-array","python","sort-an-integer-array-1","yes","list.sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sort-an-integer-array","java","sort-an-integer-array-2","yes","Collections.sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sort-an-integer-array","javascript","sort-an-integer-array","yes","sort with a numeric comparator","runtime_error","ReferenceError: document is not defined","yes","","yes"
+"Sort-an-integer-array","cpp","sort-an-integer-array-3","yes","std::list::sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sort-an-integer-array","go","sort-an-integer-array","yes","sort.Ints","ok","[1 2 2 3 4]","yes","","yes"
+"Sort-an-integer-array","rust","sort-an-integer-array","yes","Vec::sort","ok","[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]","yes","","yes"
+"Sort-an-integer-array","csharp","sort-an-integer-array","yes","Array.Sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sort-an-integer-array","php","sort-an-integer-array","yes","sort()","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sort-an-integer-array","ruby","sort-an-integer-array","yes","sort and sort!","ok","[1, 2, 2, 3, 4]
+[2, 4, 3, 1, 2]
+[1, 2, 2, 3, 4]","yes","","yes"
+"Sort-an-integer-array","kotlin","sort-an-integer-array","yes","IntArray.sort","ok","[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]","yes","","yes"
+"Sort-an-integer-array","ocaml","sort-an-integer-array-2","yes","List.sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sort-an-integer-array","haskell","sort-an-integer-array","yes","List.sort","runtime_error","Main.hs:3:10: error:","yes","","yes"
+"Sort-an-integer-array","racket","sort-an-integer-array","partial","REPL transcript with -> prompt and printed result; run: REPL transcript does not load as a module","runtime_error","file: /tmp/hc_uoaxf0tc/main.rkt","partial","","partial"
+"Sorting-algorithms-Bogosort","python","sorting-algorithms-bogosort-1","yes","shuffle until in order; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Bogosort","java","sorting-algorithms-bogosort-1","yes","shuffle until sorted, with a driver and shuffle count","ok","Unsorted: 4 5 6 0 7 8 9 1 2 3 
+This took 990524 shuffles.
+Sorted: 0 1 2 3 4 5 6 7 8 9","yes","","yes"
+"Sorting-algorithms-Bogosort","javascript","sorting-algorithms-bogosort","yes","shuffle until sorted","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Bogosort","cpp","sorting-algorithms-bogosort","yes","std::shuffle until is_sorted","ok","-199 -52 2 3 33 56 99 100 177 200","yes","","yes"
+"Sorting-algorithms-Bogosort","go","sorting-algorithms-bogosort","yes","random permutations until sorted","ok","unsorted: [31 41 59 26 53 58 97 93 23 84]
+sorted!   [23 26 31 41 53 58 59 84 93 97]","yes","","yes"
+"Sorting-algorithms-Bogosort","rust","sorting-algorithms-bogosort","yes","generic, run with both orderings","compile_error","error[E0463]: can't find crate for `rand`","yes","","yes"
+"Sorting-algorithms-Bogosort","csharp","sorting-algorithms-bogosort","yes","extension methods plus a driver","ok","-2 1 3 4 4 7 8","yes","","yes"
+"Sorting-algorithms-Bogosort","php","sorting-algorithms-bogosort","yes","shuffle until in order","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Bogosort","ruby","sorting-algorithms-bogosort-3","yes","shuffle! until in order","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Bogosort","kotlin","sorting-algorithms-bogosort","yes","custom shuffle until sorted","ok","Before sorting : [1, 10, 9, 7, 3, 0]
+After sorting  : [0, 1, 3, 7, 9, 10]","yes","","yes"
+"Sorting-algorithms-Bogosort","ocaml","sorting-algorithms-bogosort","yes","recursive shuffle until sorted","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Bogosort","haskell","sorting-algorithms-bogosort","yes","IO-array shuffle until sorted","runtime_error","Main.hs:0:62: error:","yes","","yes"
+"Sorting-algorithms-Bogosort","racket","sorting-algorithms-bogosort","yes","recursive shuffle, plus rackunit checks","ok","(544 593 231 844 772 165 255 417 14 434)
+(14 165 231 255 417 434 544 593 772 844)","yes","","yes"
+"Sorting-algorithms-Shell-sort","python","sorting-algorithms-shell-sort","yes","gapped insertion sort; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Shell-sort","java","sorting-algorithms-shell-sort","yes","gapped insertion sort; method only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","yes","","yes"
+"Sorting-algorithms-Shell-sort","javascript","sorting-algorithms-shell-sort","yes","gapped insertion sort (halving gaps), browser driver","runtime_error","ReferenceError: location is not defined","yes","","yes"
+"Sorting-algorithms-Shell-sort","cpp","sorting-algorithms-shell-sort","partial","not a Shell sort: gap-based exchange passes (comb/bubble-like) inside a class, with a random-array demo; run: output is correctly sorted, but by a gapped exchange (comb/bubble) sort","ok","Before: 
+=========
+33 88 -20 -1 70 1 -16 71 46 91 -6 122 -10 91 -6 -52 -67 62 
+44 -80 0 12 20 37 44 -58 25 95 -98 -71 21 48 35 -4 44 -61 
+-37 28 35 -80 -56 -11 52 105 22 99 35 -2 4 23 -91 -34 41 -18 
+61 -96 16 -29 -21 23 -16 39 19 89 31 72 78 69 33 70 -50 99 
+-10 36 21 -35 56 26 -81 100 -23 17 85 48 10 -39 89 54 4 46 
+-101 29 17 31 45 15 51 -52 -6 1 -12 -35 19 29 -19 49 -38 86 
+9 43 -2 -51 -38 -66","partial","","partial"
+"Sorting-algorithms-Shell-sort","go","sorting-algorithms-shell-sort","yes","gapped insertion sort","ok","before: [170 45 75 -90 -802 24 2 66]
+after:  [-802 -90 2 24 45 66 75 170]","yes","","yes"
+"Sorting-algorithms-Shell-sort","rust","sorting-algorithms-shell-sort","yes","gapped insertion sort","ok","Before: [4, 65, 2, -31, 0, 99, 2, 83, 782, 1]
+After: [-31, 0, 1, 2, 2, 4, 65, 83, 99, 782]","yes","","yes"
+"Sorting-algorithms-Shell-sort","csharp","sorting-algorithms-shell-sort","yes","gapped insertion by swaps; class only","compile_error","(no message)","yes","","yes"
+"Sorting-algorithms-Shell-sort","php","sorting-algorithms-shell-sort","yes","gapped insertion sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Shell-sort","ruby","sorting-algorithms-shell-sort","yes","gapped insertion sort as an Array method","ok","[-5, 2, 4, 7, 8, 22]","yes","","yes"
+"Sorting-algorithms-Shell-sort","kotlin","sorting-algorithms-shell-sort","yes","gapped insertion sort with Ciura gaps, three test arrays","ok","-199, -52, 2, 3, 33, 56, 99, 100, 177, 200
+-31, 0, 1, 2, 2, 4, 65, 83, 99, 782
+7, 17, 18, 25, 28, 47, 53, 62, 69, 83, 86, 95","yes","","yes"
+"Sorting-algorithms-Shell-sort","ocaml","sorting-algorithms-shell-sort-1","yes","gapped insertion sort with a fixed gap sequence","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sorting-algorithms-Shell-sort","haskell","sorting-algorithms-shell-sort","yes","functional variant: column insertion sorts via transpose","runtime_error","Main.hs:0:62: error:","yes","","yes"
+"Sorting-algorithms-Shell-sort","racket","sorting-algorithms-shell-sort","yes","gapped insertion sort","ok","(no output: no driver or bare expression)","yes","","yes"
+"String-case","python","string-case","partial","six Unicode strings times seven case operations","ok","original        : alphaBETA
+upper           : ALPHABETA
+lower           : alphabeta
+capitalize      : Alphabeta
+title           : Alphabeta
+swapcase        : ALPHAbeta
+casefold        : alphabeta
+string.capwords : Alphabeta
+
+original        : ação
+upper           : AÇÃO
+lower           : ação
+capitalize      : Ação
+title           : Ação
+swapcase        : AÇÃO
+casefold        : ação
+string.capword","partial","","partial"
+"String-case","java","string-case-2","partial","single statement: lowercase only","runtime_error","Main.java:1: error: unnamed classes are a preview feature and are disabled by default.","partial","","partial"
+"String-case","javascript","string-case-2","yes","upper and lower","ok","(no output: no driver or bare expression)","yes","","yes"
+"String-case","cpp","string-case-1","yes","upper and lower via transform; functions only","compile_error","(.text+0x1b): undefined reference to `main'","yes","","yes"
+"String-case","go","string-case-1","partial","four strings times five case operations, including title and swap","ok","string:          alphaBETA  len: 9 runes
+All upper case:  ALPHABETA
+All lower case:  alphabeta
+All title case:  ALPHABETA
+Title words:     AlphaBETA
+Swapping case:   ALPHAbeta
+
+string:          alpha BETA  len: 10 runes
+All upper case:  ALPHA BETA
+All lower case:  alpha beta
+All title case:  ALPHA BETA
+Title words:     Alpha BETA
+Swapping case:   ALPHA beta
+
+string:          Ǆǈǌ  len: 3 runes
+All ","partial","","partial"
+"String-case","rust","string-case","yes","upper and lower","ok","JALAPEÑO
+jalapeño","yes","","yes"
+"String-case","csharp","string-case-1","partial","interactive input and a manual swap-case loop instead of upper/lower; run: waits for console input (fails with empty stdin)","runtime_error","Unhandled exception. System.NullReferenceException: Object reference not set to an instance of an object.","partial","","partial"
+"String-case","php","string-case","partial","upper/lower plus first-letter and word-case extras; run: crashes calling lcwords(), which does not exist in PHP; upper/lower part is fine","runtime_error","PHP Fatal error:  Uncaught Error: Call to undefined function lcwords() in /tmp/hc_kuuq2wup/main.php:9","partial","","partial"
+"String-case","ruby","string-case-1","yes","upper/lower plus swapcase/capitalize","ok","(no output: no driver or bare expression)","yes","","yes"
+"String-case","kotlin","string-case","yes","upper/lower plus first-character variants","ok","ALPHABETA
+alphabeta
+AlphaBETA
+alphaBETA","yes","","yes"
+"String-case","ocaml","string-case","yes","upper/lower plus capitalize","ok","ALPHABETA
+alphabeta
+AlphaBETA","yes","","yes"
+"String-case","haskell","string-case","yes","map toUpper/toLower","runtime_error","Main.hs:0:62: error:","yes","","yes"
+"String-case","racket","string-case","yes","upper/lower/titlecase","ok","""ALPHABETA""
+""alphabeta""
+""Alphabeta""","yes","","yes"
+"Sum-digits-of-an-integer","python","sum-digits-of-an-integer-2","yes","divmod loop with a base argument","ok","1
+15
+15
+29
+29","yes","","yes"
+"Sum-digits-of-an-integer","java","sum-digits-of-an-integer","yes","via toString(base), plus BigInteger overloads","ok","1
+15
+15
+29
+29
+90","yes","","yes"
+"Sum-digits-of-an-integer","javascript","sum-digits-of-an-integer-3","yes","parse each digit as base 36","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sum-digits-of-an-integer","cpp","sum-digits-of-an-integer-2","partial","compile-time template metaprogramming instead of a runtime loop; run: correct output (1 15 15 29 29)","ok","1 15 15 29 29","partial","","partial"
+"Sum-digits-of-an-integer","go","sum-digits-of-an-integer-2","no","test file only; the SumString function it tests is not included; run: does not compile (SumString undefined), confirming it is only a test file","compile_error","./main.go:22:14: undefined: SumString","no","","no"
+"Sum-digits-of-an-integer","rust","sum-digits-of-an-integer","yes","digit iterator; base 10, one number","ok","10","yes","","yes"
+"Sum-digits-of-an-integer","csharp","sum-digits-of-an-integer","yes","DivRem digit iterator with a base","ok","1
+15
+15
+29
+29","yes","","yes"
+"Sum-digits-of-an-integer","php","sum-digits-of-an-integer","yes","base_convert then sum digits","ok","1
+15
+15
+29
+29","yes","","yes"
+"Sum-digits-of-an-integer","ruby","sum-digits-of-an-integer","yes","digits(base).sum one-liner; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sum-digits-of-an-integer","kotlin","sum-digits-of-an-integer","yes","string-based with validation, seven examples","ok","The sum of digits is:
+1	base 10	-> 1
+1234	base 10	-> 10
+fe	base 16	-> 29
+f0e	base 16	-> 29
+1010	base 2	-> 2
+777	base 8	-> 21
+16xyz	base 36	-> 109","yes","","yes"
+"Sum-digits-of-an-integer","ocaml","sum-digits-of-an-integer","yes","recursive mod/div","ok","1 15 15 29 29","yes","","yes"
+"Sum-digits-of-an-integer","haskell","sum-digits-of-an-integer-2","yes","unfoldr quotRem","ok","[8,17,12,30]
+[1,10]
+[29,29]","yes","","yes"
+"Sum-digits-of-an-integer","racket","sum-digits-of-an-integer","yes","recursive quotient/remainder","ok","(1)_10 = 1
+(1234)_10 = 10
+(254)_16 = 29
+(3854)_16 = 29","yes","","yes"
+"Sum-of-a-series","python","sum-of-a-series-2","partial","two implementations plus an fTable/compose functional prelude; run: crashes only because our comment stripping removed the module docstring it reads (__doc__)","runtime_error","TypeError: unsupported operand type(s) for +: 'NoneType' and 'str'","partial","","partial"
+"Sum-of-a-series","java","sum-of-a-series-1","yes","loop over 1/x^2","ok","Sum of f(x) from 1.0 to 1000.0 is 1.6439345666815615","yes","","yes"
+"Sum-of-a-series","javascript","sum-of-a-series-1","yes","generic sum with a callback","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sum-of-a-series","cpp","sum-of-a-series","yes","loop over 1/x^2","ok","Sum of f(x) from 1 to 1000 is 1.64393","yes","","yes"
+"Sum-of-a-series","go","sum-of-a-series","yes","loop over 1/x^2, plus the known value","ok","known:    1.6449340668482264
+computed: 1.6439345666815597","yes","","yes"
+"Sum-of-a-series","rust","sum-of-a-series","no","sums the integers 1..1000, not 1/k^2; run: prints 500500, confirming it sums integers instead of 1/k^2","ok","500500
+500500","no","","no"
+"Sum-of-a-series","csharp","sum-of-a-series-1","yes","LINQ Sum over 1/x^2 (missing using directives)","ok","1.6439345666815615","yes","","yes"
+"Sum-of-a-series","php","sum-of-a-series","yes","loop over 1/x^2","ok","1.6439345666816","yes","","yes"
+"Sum-of-a-series","ruby","sum-of-a-series","yes","rational sum over 1/x^2","ok","1.64393456668156","yes","","yes"
+"Sum-of-a-series","kotlin","sum-of-a-series","yes","sumByDouble, plus zeta(2)","ok","Actual sum is 1.6439345666815615
+zeta(2)    is 1.6449340668482264","yes","","yes"
+"Sum-of-a-series","ocaml","sum-of-a-series-2","yes","generic recursive sum; no driver","ok","(no output: no driver or bare expression)","yes","","yes"
+"Sum-of-a-series","haskell","sum-of-a-series-4","yes","one-line sum . map (bare expression); run: bare expression, not a runnable program","runtime_error","Main.hs:1:1: error:","yes","","yes"
+"Sum-of-a-series","racket","sum-of-a-series","yes","Typed Racket for/sum","ok","(no output: no driver or bare expression)","yes","","yes"

@@ -1,0 +1,34 @@
+{
+  "source": "humanevalx",
+  "form": "stripped",
+  "aggregate": "median",
+  "languages": [
+    "python",
+    "cpp",
+    "java",
+    "javascript",
+    "go"
+  ],
+  "bootstrap_resamples": 10000,
+  "n_problems": 164,
+  "tokenizers": [
+    "cl100k",
+    "codellama",
+    "codet5",
+    "gpt2",
+    "llama3",
+    "o200k",
+    "qwen25coder",
+    "starcoder2"
+  ],
+  "variants_per_cell_median": 1.0,
+  "kendall_tau_all_mean": 0.6666666666666667,
+  "kendall_tau_recent_mean": 0.7333333333333333,
+  "reorderings_all": [],
+  "reorderings_recent": [],
+  "variance_shares_log_parity": {
+    "language": 0.7734318658685523,
+    "tokenizer": 0.012412242284006687,
+    "interaction": 0.21415589184744135
+  }
+}

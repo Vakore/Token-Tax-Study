@@ -1,0 +1,15 @@
+lang,bytes,repos_listed,repos_cloned,files,backend
+python,308813698,400,110,31556,seart:python.csv
+java,300003071,400,99,57916,seart:java.csv
+javascript,302109864,400,208,82706,seart:javascript.csv
+typescript,310040459,400,89,49450,seart:typescript.csv
+cpp,301871406,400,122,22927,seart:cpp.csv
+go,303782737,400,181,58332,seart:go.csv
+rust,305289528,400,110,21453,seart:rust.csv
+csharp,307887504,400,103,51837,seart:csharp.csv
+php,311104915,400,216,80340,seart:php.csv
+ruby,201300563,400,400,59468,seart:ruby.csv
+kotlin,300364409,400,290,62309,seart:kotlin.csv
+ocaml,257922582,400,400,27618,seart:ocaml.csv
+haskell,157209168,400,400,20912,seart:haskell.csv
+racket,54991888,238,238,10773,seart:racket.csv

@@ -1,0 +1,6 @@
+lang,train_files,heldout_files,dedup_dropped,train_bytes,heldout_bytes,train_repos,heldout_repos
+python,155,48,0,1692841,502741,4,1
+java,208,57,2,1431537,1012271,3,2
+go,120,105,1,1497341,752148,3,2
+rust,230,32,0,1929791,514828,4,1
+haskell,83,29,0,1699811,509120,3,1

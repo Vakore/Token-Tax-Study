@@ -1,0 +1,6 @@
+lang,bytes,repos_listed,repos_cloned,files,backend
+python,2195582,7,5,203,seart:python.csv
+java,2458046,6,5,267,seart:java.csv
+go,2256970,6,5,226,seart:go.csv
+rust,2444619,6,5,262,seart:rust.csv
+haskell,2208931,6,4,112,seart:haskell.csv

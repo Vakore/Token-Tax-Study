@@ -1,0 +1,27 @@
+# One entry per language. Keys:
+#   pygments     Pygments lexer alias (lexical units L; comment stripping)
+#   treesitter   tree-sitter-language-pack grammar name (AST nodes), null if none
+#   rosetta      directory name in RosettaCodeData/Task/<task>/<dir>
+#   humanevalx   HumanEval-X subset name (null if not covered)
+#   multiple     MultiPL-E subset suffix (humaneval-<x>), null if not covered
+#   stack        directory name in bigcode/the-stack-dedup (resource tiers, RQ3 data)
+#   ext          file extensions used to pick files from repositories (RQ3)
+#   formatter    key into the FORMATTERS table in tokentax/normalize.py (null = none)
+#   minify       full | light | lines   (see docs/METHODS.md "Minified variant")
+#   group        main | symbolic   (J and APL are analysed separately)
+python:     {name: Python,     pygments: python,     treesitter: python,     rosetta: Python,     humanevalx: python, multiple: null, stack: python,     ext: [py],               formatter: black,              minify: full,  group: main}
+java:       {name: Java,       pygments: java,       treesitter: java,       rosetta: Java,       humanevalx: java,   multiple: java, stack: java,       ext: [java],             formatter: google-java-format, minify: full,  group: main}
+javascript: {name: JavaScript, pygments: javascript, treesitter: javascript, rosetta: JavaScript, humanevalx: js,     multiple: js,   stack: javascript, ext: [js, mjs],          formatter: prettier-babel,     minify: full,  group: main}
+typescript: {name: TypeScript, pygments: typescript, treesitter: typescript, rosetta: TypeScript, humanevalx: null,   multiple: ts,   stack: typescript, ext: [ts],               formatter: prettier-ts,        minify: full,  group: main}
+cpp:        {name: C++,        pygments: cpp,        treesitter: cpp,        rosetta: C++,        humanevalx: cpp,    multiple: cpp,  stack: cpp,        ext: [cpp, cc, cxx, hpp], formatter: clang-format,      minify: full,  group: main}
+go:         {name: Go,         pygments: go,         treesitter: go,         rosetta: Go,         humanevalx: go,     multiple: go,   stack: go,         ext: [go],               formatter: gofmt,              minify: full,  group: main}
+rust:       {name: Rust,       pygments: rust,       treesitter: rust,       rosetta: Rust,       humanevalx: null,   multiple: rs,   stack: rust,       ext: [rs],               formatter: rustfmt,            minify: full,  group: main}
+csharp:     {name: C#,         pygments: csharp,     treesitter: csharp,     rosetta: C-sharp,    humanevalx: null,   multiple: cs,   stack: c-sharp,    ext: [cs],               formatter: csharpier,          minify: full,  group: main}
+php:        {name: PHP,        pygments: php,        treesitter: php,        rosetta: PHP,        humanevalx: null,   multiple: php,  stack: php,        ext: [php],              formatter: prettier-php,       minify: full,  group: main}
+ruby:       {name: Ruby,       pygments: ruby,       treesitter: ruby,       rosetta: Ruby,       humanevalx: null,   multiple: rb,   stack: ruby,       ext: [rb],               formatter: rufo,               minify: light, group: main}
+kotlin:     {name: Kotlin,     pygments: kotlin,     treesitter: kotlin,     rosetta: Kotlin,     humanevalx: null,   multiple: null, stack: kotlin,     ext: [kt, kts],          formatter: ktlint,             minify: full,  group: main}
+ocaml:      {name: OCaml,      pygments: ocaml,      treesitter: ocaml,      rosetta: OCaml,      humanevalx: null,   multiple: ml,   stack: ocaml,      ext: [ml],               formatter: ocamlformat,        minify: light, group: main}
+haskell:    {name: Haskell,    pygments: haskell,    treesitter: haskell,    rosetta: Haskell,    humanevalx: null,   multiple: hs,   stack: haskell,    ext: [hs],               formatter: ormolu,             minify: lines, group: main}
+racket:     {name: Racket,     pygments: racket,     treesitter: racket,     rosetta: Racket,     humanevalx: null,   multiple: rkt,  stack: racket,     ext: [rkt],              formatter: raco-fmt,           minify: light, group: main}
+j:          {name: J,          pygments: j,          treesitter: null,       rosetta: J,          humanevalx: null,   multiple: null, stack: j,          ext: [ijs],              formatter: null,               minify: light, group: symbolic}
+apl:        {name: APL,        pygments: apl,        treesitter: null,       rosetta: APL,        humanevalx: null,   multiple: null, stack: apl,        ext: [apl, dyalog],      formatter: null,               minify: light, group: symbolic}

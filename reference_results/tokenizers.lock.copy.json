@@ -1,0 +1,50 @@
+{
+  "resolved": "2026-11-07T06:57:49+00:00",
+  "tiktoken_version": "0.14.0",
+  "tokenizers": {
+    "cl100k": {
+      "encoding": "cl100k_base",
+      "n_vocab": 100277,
+      "ranks_sha256": "32caf9d5a10dc62df3f53a696f2dfcde46bcf9effee44ba1976a1bface64de9e"
+    },
+    "o200k": {
+      "encoding": "o200k_base",
+      "n_vocab": 200019,
+      "ranks_sha256": "9ed685ff713a07ca8458ee4193ce7bfa2fe53841b3dc771ea3dd141f7dbc930e"
+    },
+    "llama3": {
+      "repo": "NousResearch/Meta-Llama-3-8B",
+      "revision": "315b20096dc791d381d514deb5f8bd9c8d6d3061",
+      "configured_revision": "315b20096dc791d381d514deb5f8bd9c8d6d3061"
+    },
+    "qwen25coder": {
+      "repo": "Qwen/Qwen2.5-Coder-7B",
+      "revision": "0396a76181e127dfc13e5c5ec48a8cee09938b02",
+      "configured_revision": "0396a76181e127dfc13e5c5ec48a8cee09938b02"
+    },
+    "starcoder2": {
+      "repo": "bigcode/starcoder2-15b",
+      "revision": "46d44742909c03ac8cee08eb03fdebce02e193ec",
+      "configured_revision": "46d44742909c03ac8cee08eb03fdebce02e193ec"
+    },
+    "codellama": {
+      "repo": "codellama/CodeLlama-7b-hf",
+      "revision": "6c284d1468fe6c413cf56183e69b194dcfa27fe6",
+      "configured_revision": "6c284d1468fe6c413cf56183e69b194dcfa27fe6"
+    },
+    "codet5": {
+      "repo": "Salesforce/codet5-base",
+      "revision": "02cd2d31bb7c6d0e4d91156167b2de044989c733",
+      "configured_revision": "02cd2d31bb7c6d0e4d91156167b2de044989c733"
+    },
+    "gpt2": {
+      "repo": "openai-community/gpt2",
+      "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+      "configured_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e"
+    },
+    "claude": {
+      "model": "claude-opus-5-5",
+      "note": "API-side; not pinnable"
+    }
+  }
+}

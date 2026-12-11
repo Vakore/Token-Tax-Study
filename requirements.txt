@@ -1,0 +1,29 @@
+# Tested combination (Python 3.12/3.13, Ubuntu 24.04). Token counts depend on tokenizer
+# library versions, so keep these pinned for the reported results.
+tiktoken==0.14.0
+tokenizers==0.23.3
+transformers==5.22.1
+sentencepiece==0.2.2
+protobuf==7.36.2
+huggingface_hub==2.4.0
+datasets==5.1.0
+Pygments==2.21.0
+tree-sitter==0.26.0
+tree-sitter-language-pack==1.23.1
+numpy==2.5.4
+pandas==3.1.0
+pyarrow==26.0.0
+scipy==1.18.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+PyYAML==6.0.3
+tqdm==4.70.1
+requests==2.34.2
+tabulate==0.10.0
+# optional: Claude token counting (`measure --tokenizers +claude`)
+anthropic==2.3.0
+black==26.5.1
+# clang-format pinned via PyPI so formatting is identical on Ubuntu 22.04 and 24.04
+clang-format==18.1.8
+# tests
+pytest==8.4.2

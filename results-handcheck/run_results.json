@@ -1,0 +1,3900 @@
+[
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "<function accumulator.<locals>.f at 0x7efca6e18e00>\n8.3\n",
+  "stderr": "",
+  "secs": 0.012005090713500977,
+  "interp": "python3",
+  "p": "Accumulator-factory",
+  "l": "python",
+  "var": "accumulator-factory-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n",
+  "stderr": "",
+  "secs": 1.0337865352630615,
+  "p": "Accumulator-factory",
+  "l": "java",
+  "var": "accumulator-factory-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "function (n) {\n    return (sum += n);\n  }<br>\n8.3\n",
+  "stderr": "",
+  "secs": 0.10022354125976562,
+  "p": "Accumulator-factory",
+  "l": "javascript",
+  "var": "accumulator-factory-1"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:1:1: error: \u2018boost\u2019 does not name a type\n    1 | boost::optional<int> CoerceInt(const CumulantBase_& c) {\n      | ^~~~~\nmain.cpp:5:1: error: \u2018boost\u2019 does not name a type\n    5 | boost::optional<double> CoerceDouble(const CumulantBase_& c) {\n      | ^~~~~\nmain.cpp:10:1: error: \u2018boost\u2019 does not name a type\n   10 | boost::optional<String_> CoerceString(const CumulantBase_& c) {\n      | ^~~~~\n",
+  "secs": 0.012104272842407227,
+  "p": "Accumulator-factory",
+  "l": "cpp",
+  "var": "accumulator-factory-5"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n",
+  "stderr": "",
+  "secs": 6.491558074951172,
+  "p": "Accumulator-factory",
+  "l": "go",
+  "var": "accumulator-factory"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0554]: `#![feature]` may not be used on the stable release channel\n --> main.rs:1:1\n  |\n1 | #![feature(unboxed_closures, fn_traits)]\n  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nerror[E0554]: `#![feature]` may not be used on the stable release channel\n --> main.rs:1:30\n  |\n1 | #![feature(unboxed_closures, fn_traits)]\n  |                              ^^^^^^^^^\n\nerror: aborting due to 2 previous errors\n\nFor more information about this error, try `rustc --explain E0554`.\n",
+  "secs": 0.03947591781616211,
+  "p": "Accumulator-factory",
+  "l": "rust",
+  "var": "accumulator-factory-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n",
+  "stderr": "",
+  "secs": 4.99038553237915,
+  "p": "Accumulator-factory",
+  "l": "csharp",
+  "var": "accumulator-factory"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 255,
+  "stdout": "",
+  "stderr": "PHP Fatal error:  Uncaught Error: Call to undefined function create_function() in /tmp/hc_3hpq0n2z/main.php:4\nStack trace:\n#0 /tmp/hc_3hpq0n2z/main.php(6): accumulator()\n#1 {main}\n  thrown in /tmp/hc_3hpq0n2z/main.php on line 4\n",
+  "secs": 0.012330293655395508,
+  "p": "Accumulator-factory",
+  "l": "php",
+  "var": "accumulator-factory-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n",
+  "stderr": "",
+  "secs": 0.14579415321350098,
+  "p": "Accumulator-factory",
+  "l": "ruby",
+  "var": "accumulator-factory-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n8\n",
+  "stderr": "",
+  "secs": 9.29647970199585,
+  "p": "Accumulator-factory",
+  "l": "kotlin",
+  "var": "accumulator-factory"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n",
+  "stderr": "File \"./main.ml\", line 10, characters 10-25:\n10 |   let _ = accumulator 3.0 in\n               ^^^^^^^^^^^^^^^\nWarning 5 [ignored-partial-application]: this function application is partial,\nmaybe some arguments are missing.\n",
+  "secs": 0.027837753295898438,
+  "p": "Accumulator-factory",
+  "l": "ocaml",
+  "var": "accumulator-factory"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8.3\n",
+  "stderr": "",
+  "secs": 0.1569375991821289,
+  "p": "Accumulator-factory",
+  "l": "haskell",
+  "var": "accumulator-factory-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.4389827251434326,
+  "p": "Accumulator-factory",
+  "l": "racket",
+  "var": "accumulator-factory"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "abel able bale bela elba\ncaret carte cater crate trace\nangel angle galen glean lange\nalger glare lager large regal\nelan lane lean lena neal\nevil levi live veil vile\n",
+  "stderr": "",
+  "secs": 0.045472145080566406,
+  "interp": "python3",
+  "p": "Anagrams",
+  "l": "python",
+  "var": "anagrams-4"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[abel, able, bela, bale, elba]\n[crate, trace, cater, caret, carte]\n[angel, angle, lange, glean, galen]\n[alger, regal, lager, large, glare]\n[lane, lean, lena, neal, elan]\n[live, levi, veil, vile, evil]\n",
+  "stderr": "Main.java:32: warning: [deprecation] URL(String) in URL has been deprecated\n                            new URL(\"http://wiki.puzzlers.org/pub/wordlists/unixdict.txt\")\n                            ^\n1 warning\n",
+  "secs": 1.6312541961669922,
+  "p": "Anagrams",
+  "l": "java",
+  "var": "anagrams-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "abel able bale bela elba\nalger glare lager large regal\nangel angle galen glean lange\ncaret carte cater crate trace\nelan lane lean lena neal\nevil levi live veil vile\nabet bate beat beta\naden dane dean edna\naires aries arise raise\namen mane mean name\n",
+  "stderr": "",
+  "secs": 0.23020005226135254,
+  "p": "Anagrams",
+  "l": "javascript",
+  "var": "anagrams-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "abel, able, bale, bela, elba, \ncaret, carte, cater, crate, trace, \nangel, angle, galen, glean, lange, \nalger, glare, lager, large, regal, \nelan, lane, lean, lena, neal, \nevil, levi, live, veil, vile, \n",
+  "stderr": "",
+  "secs": 1.396895170211792,
+  "p": "Anagrams",
+  "l": "cpp",
+  "var": "anagrams"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[elan lane lean lena neal]\n[angel angle galen glean lange]\n[alger glare lager large regal]\n[evil levi live veil vile]\n[abel able bale bela elba]\n[caret carte cater crate trace]\n",
+  "stderr": "",
+  "secs": 9.755386590957642,
+  "p": "Anagrams",
+  "l": "go",
+  "var": "anagrams"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "loss \nprecious \nexpedient \nsimulcast \nblandish \ntemperance \nwondrous \nglobulin \neuropean \nserious \nbien \ninsert sinter \nshuddery \nbuiltin \nadieu \nhypothetic \nissue susie \nsensate \nhighest \nkindergarten \nkaplan \noppressor \nheft \nquerulous \nsoul \nswampy \nabc cab \nthick \nwoody \nquantify \nlocomotive \nnest sent \nthursday \nvirtuosi \nccny \nfrancisco \nmarinade \nrelish \npdp \nterrapin \nexplanation \nexcretory \ngainesville \nleapt petal plate pleat \nfortran \nmorristown \nmcmahon \nmarilyn \narbitrate \npitilessly \nregistrable \ntopmost \nutilitarian \nbellini \nclammy \ncorinth \nbluestocking \nburn \nderange grenade \nest set \ndepreciate \nlongstanding \nflaunt \nbiopsy \ndrag grad \ngog \nhill \nmuriel \nvotive \nmesopotamia \nyond \nchlorine \nfight \ncouncilwoman \nhyades \nresurrect \nteaspoon \njowl \nimmerse \nbladderwort \nindispensable \nabate \nastigmat stigmata \nflew \nelysian \nlolly \nslop \ndelineament \narrow \ndowry rowdy wordy \npierce recipe \ncrewmen \npulsar \nanastigmatic \ncuprous \nautocracy \nabundant \nengel engle \no'dell \npanoramic \npreoccupy \nsynchronous \nenthusiasm \ntwist \nrazzle \nside \ninterim termini \nweir wier wire \nfragmentary \ncreep crepe \ncoon \nminstrelsy \naerogene \nignominious \nindisposition \njourneyman \nselfish \nemblem \nrash \nheuristic \nisotope \nmoribund \nkerosene \nstatute \nsiege \nadult \ndebbie \nhanoi \nplutonium \nclaim \nmiriam \nforward \nstephenson \nbingham \nstimulate \nspeedup \nresolution \nbudge debug \nlull \ncitrate \npensive \nblouse \nskullcap \ndoria radio \nepicure \newe wee \negan \nrho \nconvoy \nhairpin \nleila \nvitriol \ncautionary \ne's \nragout \nrawhide \nmartyrdom \nmankind \nedgy \nbrickbat \nfruit \nl'oeil \norchestra \ncorpsmen \nprelude \ntail \nsandia \ngasket \nintrinsic \nsociology \nepisodic \nlament mantel mantle mental \nramify \nmediate \nsectoral \nannuity \nsanicle \ntranspire \nligament \nlehman \nrancorous \nsabbath \nhydrothermal \nfestival \ningratitude \nlurid \nmizar \nalteration \nmelamine \nvandenberg \nkeyed \nmezzo \nmonth \nmasculine \ncompare \nsepuchral \nimpatient \ngrievance \nmove \nfarkas \nclutter \nhempstead \nbang \ncontroversial \nfirm \npbs \nclubhouse \nrestitution \nhydraulic \nirvine \ncarib \nabner \ncrewman \ndive vide \nhershel \nracy \nflax \nrosenberg \ndiminution \nillusive \nabernathy \naristocracy \ncotman \nirreclaimable \ncanon \nmagnetite \nmutt \npumpkin \nskied \nconfrere \nexegete \nstead \ngut tug \nfungal \npuddle \nteutonic \nlectionary \ndecrease \ndianne nadine \nsensual \npelt \nbulblet \ndisyllable \nstomp \nbushwhack \nphilistine \nbusinessman \nrotarian \nvolley \nfrigid \nzoe \ninquisitor \nweatherproof \nalight \nherr \nabolition \nafrica \nscience \njazz \nargus sugar \nevidential \nnorway \npremonitory \nrockaway \nprogrammed \nfrigidaire \nbluebush \nquarantine \nchicken \nandrews \nwatery \nspindle \ngeranium \nlauderdale \nmadstone \nwidespread \nyet \ncelandine decennial \ndebit \naudit \nbowman \nmenu \ntelepathy \ntrombone \nconrail \nkhrushchev \njig \nobtrude \nnovice \narkansan \nmacho \nexaggerate \ncavil \nhandicraft \nspherule \nwholehearted \nnarrate \nbridegroom \ntoothpick \nbank \nfascicle \nsleet steel \ntypology \nkeeshond \ndamage \nmackint",
+  "stderr": "",
+  "secs": 1.4786632061004639,
+  "p": "Anagrams",
+  "l": "rust",
+  "var": "anagrams-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "abel able bale bela elba\nalger glare lager large regal\nangel angle galen glean lange\ncaret carte cater crate trace\nelan lane lean lena neal\nevil levi live veil vile\n",
+  "stderr": "",
+  "secs": 2.5348052978515625,
+  "p": "Anagrams",
+  "l": "csharp",
+  "var": "anagrams"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Array\n(\n    [0] => abel\n    [1] => able\n    [2] => bale\n    [3] => bela\n    [4] => elba\n)\nArray\n(\n    [0] => alger\n    [1] => glare\n    [2] => lager\n    [3] => large\n    [4] => regal\n)\nArray\n(\n    [0] => angel\n    [1] => angle\n    [2] => galen\n    [3] => glean\n    [4] => lange\n)\nArray\n(\n    [0] => caret\n    [1] => carte\n    [2] => cater\n    [3] => crate\n    [4] => trace\n)\nArray\n(\n    [0] => elan\n    [1] => lane\n    [2] => lean\n    [3] => lena\n    [4] => neal\n)\nArray\n(\n    [0] => evil\n    [1] => levi\n    [2] => live\n    [3] => veil\n    [4] => vile\n)\n",
+  "stderr": "",
+  "secs": 0.09410858154296875,
+  "p": "Anagrams",
+  "l": "php",
+  "var": "anagrams"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[\"abel\", \"able\", \"bale\", \"bela\", \"elba\"]\n[\"alger\", \"glare\", \"lager\", \"large\", \"regal\"]\n[\"angel\", \"angle\", \"galen\", \"glean\", \"lange\"]\n[\"caret\", \"carte\", \"cater\", \"crate\", \"trace\"]\n[\"elan\", \"lane\", \"lean\", \"lena\", \"neal\"]\n[\"evil\", \"levi\", \"live\", \"veil\", \"vile\"]\n",
+  "stderr": "",
+  "secs": 0.554119348526001,
+  "p": "Anagrams",
+  "l": "ruby",
+  "var": "anagrams-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[abel, able, bale, bela, elba]\n[alger, glare, lager, large, regal]\n[angel, angle, galen, glean, lange]\n[caret, carte, cater, crate, trace]\n[elan, lane, lean, lena, neal]\n[evil, levi, live, veil, vile]\n",
+  "stderr": "",
+  "secs": 9.22940993309021,
+  "p": "Anagrams",
+  "l": "kotlin",
+  "var": "anagrams"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": " regal large lager glare alger\n elba bela bale able abel\n trace crate cater carte caret\n neal lena lean lane elan\n vile veil live levi evil\n lange glean galen angle angel\n",
+  "stderr": "File \"./main.ml\", line 11, characters 10-23:\n11 |   let s = String.create n in\n               ^^^^^^^^^^^^^\nAlert deprecated: Stdlib.String.create\nUse Bytes.create/BytesLabels.create instead.\nFile \"./main.ml\", line 15, characters 6-17:\n15 |       s.[!i] <- c;\n           ^^^^^^^^^^^\nAlert deprecated: Stdlib.String.set\nUse Bytes.set/BytesLabels.set instead.\n",
+  "secs": 0.18579435348510742,
+  "p": "Anagrams",
+  "l": "ocaml",
+  "var": "anagrams"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[\"abel\",\"able\",\"bale\",\"bela\",\"elba\"]\n[\"caret\",\"carte\",\"cater\",\"crate\",\"trace\"]\n[\"angel\",\"angle\",\"galen\",\"glean\",\"lange\"]\n[\"alger\",\"glare\",\"lager\",\"large\",\"regal\"]\n[\"elan\",\"lane\",\"lean\",\"lena\",\"neal\"]\n[\"evil\",\"levi\",\"live\",\"veil\",\"vile\"]\n",
+  "stderr": "",
+  "secs": 0.30985283851623535,
+  "p": "Anagrams",
+  "l": "haskell",
+  "var": "anagrams-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'((\"vile\" \"veil\" \"live\" \"levi\" \"evil\") (\"neal\" \"lena\" \"lean\" \"lane\" \"elan\") (\"lange\" \"glean\" \"galen\" \"angle\" \"angel\") (\"regal\" \"large\" \"lager\" \"glare\" \"alger\") (\"elba\" \"bela\" \"bale\" \"able\" \"abel\") (\"trace\" \"crate\" \"cater\" \"carte\" \"caret\"))\n",
+  "stderr": "",
+  "secs": 1.0799295902252197,
+  "p": "Anagrams",
+  "l": "racket",
+  "var": "anagrams"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"main.py\", line 1, in <module>\n    print \" \".join(map(str, map(square, range(10))))\nNameError: name 'square' is not defined\n",
+  "secs": 0.017029285430908203,
+  "interp": "python2",
+  "p": "Apply-a-callback-to-an-array",
+  "l": "python",
+  "var": "apply-a-callback-to-an-array-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n1\n4\n9\n16\n25\n36\n49\n64\n81\n100\n",
+  "stderr": "",
+  "secs": 1.1160809993743896,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "java",
+  "var": "apply-a-callback-to-an-array-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.13733196258544922,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "javascript",
+  "var": "apply-a-callback-to-an-array-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 4 9 16 25 ",
+  "stderr": "",
+  "secs": 0.6507546901702881,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "cpp",
+  "var": "apply-a-callback-to-an-array-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n4\n9\n16\n25\n[1 4 9 16 25]\n",
+  "stderr": "",
+  "secs": 0.26366186141967773,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "go",
+  "var": "apply-a-callback-to-an-array-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n2\n3\n4\n5\n",
+  "stderr": "",
+  "secs": 0.3614475727081299,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "rust",
+  "var": "apply-a-callback-to-an-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Printing squares using a callback:\n1\n4\n9\n16\n25\nPrinting squares using an anonymous method:\n1\n4\n9\n16\n25\n",
+  "stderr": "",
+  "secs": 1.7043306827545166,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "csharp",
+  "var": "apply-a-callback-to-an-array-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Array\n(\n    [0] => 1\n    [1] => 8\n    [2] => 27\n    [3] => 64\n    [4] => 125\n)\n",
+  "stderr": "",
+  "secs": 0.036203861236572266,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "php",
+  "var": "apply-a-callback-to-an-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n4\n9\n16\n25\n",
+  "stderr": "",
+  "secs": 0.09342098236083984,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "ruby",
+  "var": "apply-a-callback-to-an-array-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[1, 4, 9, 16, 25, 36, 49, 64, 81, 100]\n",
+  "stderr": "",
+  "secs": 7.743343114852905,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "kotlin",
+  "var": "apply-a-callback-to-an-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "12345",
+  "stderr": "",
+  "secs": 0.07723665237426758,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "ocaml",
+  "var": "apply-a-callback-to-an-array-5"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:1:1: error:\n    Parse error: module header, import declaration\n    or top-level declaration expected.\n  |\n1 | [1 .. 10] >>= pure . (^ 2)\n  | ^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+  "secs": 0.3307185173034668,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "haskell",
+  "var": "apply-a-callback-to-an-array-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'#(1 4 9 16 25)\n'#(1 4 9 16 25)\n",
+  "stderr": "",
+  "secs": 0.7528061866760254,
+  "p": "Apply-a-callback-to-an-array",
+  "l": "racket",
+  "var": "apply-a-callback-to-an-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "2.3\n",
+  "stderr": "",
+  "secs": 0.020233154296875,
+  "interp": "python2",
+  "p": "Averages-Arithmetic-mean",
+  "l": "python",
+  "var": "averages-arithmetic-mean-5"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static double avg(double... arr) {\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.6967577934265137,
+  "p": "Averages-Arithmetic-mean",
+  "l": "java",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.10078239440917969,
+  "p": "Averages-Arithmetic-mean",
+  "l": "javascript",
+  "var": "averages-arithmetic-mean-6"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp: In function \u2018double mean(Iterator, Iterator)\u2019:\nmain.cpp:7:15: error: \u2018accumulate\u2019 is not a member of \u2018std\u2019\n    7 |   return std::accumulate(begin, end, 0.0) / std::distance(begin, end);\n      |               ^~~~~~~~~~\n",
+  "secs": 0.497999906539917,
+  "p": "Averages-Arithmetic-mean",
+  "l": "cpp",
+  "var": "averages-arithmetic-mean-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Vector: []\nMean undefined\n\nVector: [+Inf +Inf]\nMean of 2 numbers is +Inf\n\nVector: [+Inf -Inf]\nMean of 2 numbers is NaN\n\nVector: [3 1 4 1 5 9]\nMean of 6 numbers is 3.8333333333333335\n\nVector: [1e+20 3 1 4 1 5 9 -1e+20]\nMean of 8 numbers is 2.875\n\nVector: [10 9 8 7 6 5 4 3 2 1 0 0 0 0 0.11]\nMean of 15 numbers is 3.674\n\nVector: [10 20 30 40 50 -100 4.7 -1100]\nMean of 8 numbers is -130.6625\n\n",
+  "stderr": "",
+  "secs": 0.2763941287994385,
+  "p": "Averages-Arithmetic-mean",
+  "l": "go",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "mean of [2.0, 3.0, 5.0, 7.0, 13.0, 21.0, 33.0, 54.0]: 17.25\nmean of []: NaN\n",
+  "stderr": "",
+  "secs": 0.2224888801574707,
+  "p": "Averages-Arithmetic-mean",
+  "l": "rust",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "3\n3\n",
+  "stderr": "",
+  "secs": 1.3719489574432373,
+  "p": "Averages-Arithmetic-mean",
+  "l": "csharp",
+  "var": "averages-arithmetic-mean-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "3.8333333333333\n",
+  "stderr": "",
+  "secs": 0.014109611511230469,
+  "p": "Averages-Arithmetic-mean",
+  "l": "php",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "array size 6 : 3.8333333333333335\narray size 5 : 2.8\narray size 4 : 2.25\narray size 3 : 2.6666666666666665\narray size 2 : 2.0\narray size 1 : 3.0\narray size 0 : NaN\n",
+  "stderr": "",
+  "secs": 0.0556333065032959,
+  "p": "Averages-Arithmetic-mean",
+  "l": "ruby",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "average = 5.500000\n",
+  "stderr": "",
+  "secs": 6.894414663314819,
+  "p": "Averages-Arithmetic-mean",
+  "l": "kotlin",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.029120445251464844,
+  "p": "Averages-Arithmetic-mean",
+  "l": "ocaml",
+  "var": "averages-arithmetic-mean-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:3:20: error:\n    Not in scope: \u2018Data.List.genericLength\u2019\n    NB: no module named \u2018Data.List\u2019 is imported.\n  |\n3 | mean xs = sum xs / Data.List.genericLength xs\n  |                    ^^^^^^^^^^^^^^^^^^^^^^^\n",
+  "secs": 0.15311622619628906,
+  "p": "Averages-Arithmetic-mean",
+  "l": "haskell",
+  "var": "averages-arithmetic-mean-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "999/2\n3\n5\n",
+  "stderr": "",
+  "secs": 1.830782413482666,
+  "p": "Averages-Arithmetic-mean",
+  "l": "racket",
+  "var": "averages-arithmetic-mean"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "414fa339\n",
+  "stderr": "",
+  "secs": 0.03273797035217285,
+  "interp": "python3",
+  "p": "CRC-32",
+  "l": "python",
+  "var": "crc-32-3"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static void main(String[] args) throws IOException {\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.769946813583374,
+  "p": "CRC-32",
+  "l": "java",
+  "var": "crc-32-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "0x414fa339\n",
+  "stderr": "",
+  "secs": 0.15877723693847656,
+  "p": "CRC-32",
+  "l": "javascript",
+  "var": "crc-32"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "414fa339\n",
+  "stderr": "",
+  "secs": 0.7077629566192627,
+  "p": "CRC-32",
+  "l": "cpp",
+  "var": "crc-32-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "414fa339\n",
+  "stderr": "",
+  "secs": 0.2672150135040283,
+  "p": "CRC-32",
+  "l": "go",
+  "var": "crc-32-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "414fa339\n",
+  "stderr": "",
+  "secs": 0.3179893493652344,
+  "p": "CRC-32",
+  "l": "rust",
+  "var": "crc-32"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "CSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_wlnvh50d/app/app.csproj]\n/tmp/hc_wlnvh50d/app/Program.cs(47,23): error CS0246: The type or namespace name 'CrcException' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_wlnvh50d/app/app.csproj]\n/tmp/hc_wlnvh50d/app/Program.cs(51,23): error CS0246: The type or namespace name 'CrcException' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_wlnvh50d/app/app.csproj]\n/tmp/hc_wlnvh50d/app/Program.cs(55,23): error CS0246: The type or namespace name 'CrcException' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_wlnvh50d/app/app.csproj]\n\nBuild FAILED.\n\nCSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_wlnvh50d/app/app.csproj]\n/tmp/hc_wlnvh50d/app/Program.cs(47,23): error CS0246: The type or namespace name 'CrcException' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_wlnvh50d/app/app.csproj]\n/tmp/hc_wlnvh50d/app/Program.cs(51,23): error CS0246: The type or namespace name 'CrcException' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_wlnvh50d/app/app.csproj]\n/tmp/hc_wlnvh50d/app/Program.cs(55,23): error CS0246: The type or namespace name 'CrcException' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_wlnvh50d/app/app.csproj]\n    0 Warning(s)\n    4 Error(s)\n\nTime Elapsed 00:00:01.02\n",
+  "stderr": "",
+  "secs": 1.3001561164855957,
+  "p": "CRC-32",
+  "l": "csharp",
+  "var": "crc-32-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "414fa339\n",
+  "stderr": "",
+  "secs": 0.02603936195373535,
+  "p": "CRC-32",
+  "l": "php",
+  "var": "crc-32"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "0x414fa339\n",
+  "stderr": "",
+  "secs": 0.07765054702758789,
+  "p": "CRC-32",
+  "l": "ruby",
+  "var": "crc-32-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "The CRC-32 checksum of 'The quick brown fox jumps over the lazy dog' = 414fa339\n",
+  "stderr": "",
+  "secs": 7.242643117904663,
+  "p": "CRC-32",
+  "l": "kotlin",
+  "var": "crc-32"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 2,
+  "stdout": "",
+  "stderr": "File \"./main.ml\", line 3, characters 12-27:\n3 |   let crc = Zlib.update_crc 0l s 0 (String.length s) in\n                ^^^^^^^^^^^^^^^\nError: Unbound module Zlib\n",
+  "secs": 0.02553391456604004,
+  "p": "CRC-32",
+  "l": "ocaml",
+  "var": "crc-32"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "414fa339\n",
+  "stderr": "",
+  "secs": 0.21599888801574707,
+  "p": "CRC-32",
+  "l": "haskell",
+  "var": "crc-32-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\"414fa339\"\n",
+  "stderr": "",
+  "secs": 0.3843400478363037,
+  "p": "CRC-32",
+  "l": "racket",
+  "var": "crc-32"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/tmp/hc_59_ic2nr/main.py\", line 15, in <module>\n    myInstance.myMethod(someParameter)\n                        ^^^^^^^^^^^^^\nNameError: name 'someParameter' is not defined\n",
+  "secs": 0.01439523696899414,
+  "interp": "python3",
+  "p": "Call-an-object-method",
+  "l": "python",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\nClassWithMethod varName = new ClassWithMethod();\n^\n  (use --enable-preview to enable unnamed classes)\nMain.java:2: error: class, interface, enum, or record expected\nvarName.methodName(argument1, argument2);\n^\nMain.java:4: error: class, interface, enum, or record expected\nnew ClassWithMethod().methodName(argument1, argument2);\n^\n3 errors\nerror: compilation failed\n",
+  "secs": 0.6237461566925049,
+  "p": "Call-an-object-method",
+  "l": "java",
+  "var": "call-an-object-method-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_tazv7s_h/main.js:1\nx.y();\n^\n\nReferenceError: x is not defined\n    at Object.<anonymous> (/tmp/hc_tazv7s_h/main.js:1:1)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.17156434059143066,
+  "p": "Call-an-object-method",
+  "l": "javascript",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:1:1: error: \u2018MyClass\u2019 does not name a type; did you mean \u2018class\u2019?\n    1 | MyClass::method(someParameter);\n      | ^~~~~~~\n      | class\nmain.cpp:3:1: error: \u2018myInstance\u2019 does not name a type\n    3 | myInstance.method(someParameter);\n      | ^~~~~~~~~~\nmain.cpp:5:1: error: \u2018MyPointer\u2019 does not name a type\n    5 | MyPointer->method(someParameter);\n      | ^~~~~~~~~\n",
+  "secs": 0.024123430252075195,
+  "p": "Call-an-object-method",
+  "l": "cpp",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 126,
+  "stdout": "",
+  "stderr": "cannot execute: [Errno 13] Permission denied: './prog'",
+  "secs": 0.0529780387878418,
+  "p": "Call-an-object-method",
+  "l": "go",
+  "var": "call-an-object-method-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error: expected `,`, found `lots_of_references`\n  --> main.rs:20:48\n   |\n20 |     println!(\"The answer to life is still {}.\" lots_of_references.get_the_answer_to_life());\n   |                                                ^^^^^^^^^^^^^^^^^^ expected `,`\n\nerror: aborting due to previous error\n\n",
+  "secs": 0.06673884391784668,
+  "p": "Call-an-object-method",
+  "l": "rust",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "/tmp/hc_46zalvvx/app/Program.cs(1,1): error CS0103: The name 'MyClass' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n/tmp/hc_46zalvvx/app/Program.cs(1,16): error CS0103: The name 'someParameter' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n/tmp/hc_46zalvvx/app/Program.cs(3,1): error CS0103: The name 'myInstance' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n/tmp/hc_46zalvvx/app/Program.cs(3,19): error CS0103: The name 'someParameter' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n\nBuild FAILED.\n\n/tmp/hc_46zalvvx/app/Program.cs(1,1): error CS0103: The name 'MyClass' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n/tmp/hc_46zalvvx/app/Program.cs(1,16): error CS0103: The name 'someParameter' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n/tmp/hc_46zalvvx/app/Program.cs(3,1): error CS0103: The name 'myInstance' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n/tmp/hc_46zalvvx/app/Program.cs(3,19): error CS0103: The name 'someParameter' does not exist in the current context [/tmp/hc_46zalvvx/app/app.csproj]\n    0 Warning(s)\n    4 Error(s)\n\nTime Elapsed 00:00:00.74\n",
+  "stderr": "",
+  "secs": 1.0747125148773193,
+  "p": "Call-an-object-method",
+  "l": "csharp",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 255,
+  "stdout": "",
+  "stderr": "PHP Fatal error:  Uncaught Error: Class \"MyClass\" not found in /tmp/hc_l7mbf8m9/main.php:3\nStack trace:\n#0 {main}\n  thrown in /tmp/hc_l7mbf8m9/main.php on line 3\n",
+  "secs": 0.020508289337158203,
+  "p": "Call-an-object-method",
+  "l": "php",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "main.rb:1:in `<main>': uninitialized constant MyClass (NameError)\n\nMyClass.some_method(some_parameter)\n^^^^^^^\n",
+  "secs": 0.09491181373596191,
+  "p": "Call-an-object-method",
+  "l": "ruby",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Hello instance world!\nHello static world!\n",
+  "stderr": "",
+  "secs": 6.806050777435303,
+  "p": "Call-an-object-method",
+  "l": "kotlin",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 2,
+  "stdout": "",
+  "stderr": "File \"./main.ml\", line 1, characters 0-6:\n1 | my_obj#my_meth params\n    ^^^^^^\nError: Unbound value my_obj\n",
+  "secs": 0.02267599105834961,
+  "p": "Call-an-object-method",
+  "l": "ocaml",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:6:19: error: parse error on input \u2018where\u2019\n  |\n6 | instanse Show Obj where\n  |                   ^^^^^\n",
+  "secs": 0.22078800201416016,
+  "p": "Call-an-object-method",
+  "l": "haskell",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "ffi-lib: could not load foreign library\n  path: libfontconfig.so.1\n  system error: libfontconfig.so.1: cannot open shared object file: No such file or directory\n  context...:\n   /usr/share/racket/collects/ffi/unsafe.rkt:131:0: get-ffi-lib\n   body of \"/usr/share/racket/pkgs/draw-lib/racket/draw/unsafe/cairo-lib.rkt\"\n",
+  "secs": 0.7006964683532715,
+  "p": "Call-an-object-method",
+  "l": "racket",
+  "var": "call-an-object-method"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "CAT_DIRECT CATR1      CATR2     \n========== ========== ==========\n1          1          1         \n1          1          1         \n2          2          2         \n5          5          5         \n14         14         14        \n42         42         42        \n132        132        132       \n429        429        429       \n1430       1430       1430      \n4862       4862       4862      \n16796      16796      16796     \n58786      58786      58786     \n208012     208012     208012    \n742900     742900     742900    \n2674440    2674440    2674440   \n",
+  "stderr": "",
+  "secs": 0.015095233917236328,
+  "interp": "python3",
+  "p": "Catalan-numbers",
+  "l": "python",
+  "var": "catalan-numbers-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "           Formula 1     Formula 2     Formula 3\nC( 0) =            1             1             1\nC( 1) =            1             1             1\nC( 2) =            2             2             2\nC( 3) =            5             5             5\nC( 4) =           14            14            14\nC( 5) =           42            42            42\nC( 6) =          132           132           132\nC( 7) =          429           429           429\nC( 8) =        1,430         1,430         1,430\nC( 9) =        4,862         4,862         4,862\nC(10) =       16,796        16,796        16,796\nC(11) =       58,786        58,786        58,786\nC(12) =      208,012       208,012       208,012\nC(13) =      742,900       742,900       742,900\nC(14) =    2,674,440     2,674,440     2,674,440\nC(15) =    9,694,845     9,694,845     9,694,845\n",
+  "stderr": "",
+  "secs": 1.12626051902771,
+  "p": "Catalan-numbers",
+  "l": "java",
+  "var": "catalan-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.09141707420349121,
+  "p": "Catalan-numbers",
+  "l": "javascript",
+  "var": "catalan-numbers-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':\n(.text+0x1b): undefined reference to `main'\ncollect2: error: ld returned 1 exit status\n",
+  "secs": 0.06409239768981934,
+  "p": "Catalan-numbers",
+  "l": "cpp",
+  "var": "catalan-numbers-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n2\n5\n14\n42\n132\n429\n1430\n4862\n16796\n58786\n208012\n742900\n2674440\n9694845\n",
+  "stderr": "",
+  "secs": 0.30207324028015137,
+  "p": "Catalan-numbers",
+  "l": "go",
+  "var": "catalan-numbers-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "c_n(0) = 1\nc_n(1) = 2\nc_n(2) = 5\nc_n(3) = 14\nc_n(4) = 42\nc_n(5) = 132\nc_n(6) = 429\nc_n(7) = 1430\nc_n(8) = 4862\nc_n(9) = 16796\nc_n(10) = 58786\nc_n(11) = 208012\nc_n(12) = 742900\nc_n(13) = 2674440\nc_n(14) = 9694845\n",
+  "stderr": "",
+  "secs": 0.33090853691101074,
+  "p": "Catalan-numbers",
+  "l": "rust",
+  "var": "catalan-numbers-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "/tmp/hc_ssg2d2lc/app/Program.cs(46,1): error CS1529: A using clause must precede all other elements defined in the namespace except extern alias declarations [/tmp/hc_ssg2d2lc/app/app.csproj]\n/tmp/hc_ssg2d2lc/app/Program.cs(47,1): error CS1529: A using clause must precede all other elements defined in the namespace except extern alias declarations [/tmp/hc_ssg2d2lc/app/app.csproj]\n\nBuild FAILED.\n\n/tmp/hc_ssg2d2lc/app/Program.cs(46,1): error CS1529: A using clause must precede all other elements defined in the namespace except extern alias declarations [/tmp/hc_ssg2d2lc/app/app.csproj]\n/tmp/hc_ssg2d2lc/app/Program.cs(47,1): error CS1529: A using clause must precede all other elements defined in the namespace except extern alias declarations [/tmp/hc_ssg2d2lc/app/app.csproj]\n    0 Warning(s)\n    2 Error(s)\n\nTime Elapsed 00:00:01.06\n",
+  "stderr": "",
+  "secs": 1.3739869594573975,
+  "p": "Catalan-numbers",
+  "l": "csharp",
+  "var": "catalan-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "0 = 1\n1 = 1\n2 = 2\n3 = 5\n4 = 14\n5 = 42\n6 = 132\n7 = 429\n8 = 1430\n9 = 4862\n10 = 16796\n11 = 58786\n12 = 208012\n13 = 742900\n14 = 2674440\n15 = 9694845\n",
+  "stderr": "",
+  "secs": 0.028335094451904297,
+  "p": "Catalan-numbers",
+  "l": "php",
+  "var": "catalan-numbers-1"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "<internal:/usr/lib/ruby/vendor_ruby/rubygems/core_ext/kernel_require.rb>:86:in `require': cannot load such file -- memoize (LoadError)\n\tfrom <internal:/usr/lib/ruby/vendor_ruby/rubygems/core_ext/kernel_require.rb>:86:in `require'\n\tfrom main.rb:20:in `<main>'\n",
+  "secs": 0.1014854907989502,
+  "p": "Catalan-numbers",
+  "l": "ruby",
+  "var": "catalan-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "        1        1        1\n        1        1        1\n        2        2        2\n        5        5        5\n       14       14       14\n       42       42       42\n      132      132      132\n      429      429      429\n     1430     1430     1430\n     4862     4862     4862\n    16796    16796    16796\n    58786    58786    58786\n   208012   208012   208012\n   742900   742900   742900\n  2674440  2674440  2674440\n  9694845  9694845  9694845\n",
+  "stderr": "",
+  "secs": 8.20544981956482,
+  "p": "Catalan-numbers",
+  "l": "kotlin",
+  "var": "catalan-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "imperative (10000000 runs) : 4.029\nrecursive (10000000 runs) : 3.672\nhand-memoized (10000000 runs) : 0.860\nmemoized (10000000 runs) : 0.757\n 0       1       1       1       1\n 1       1       1       1       1\n 2       2       2       2       2\n 3       5       5       5       5\n 4      14      14      14      14\n 5      42      42      42      42\n 6     132     132     132     132\n 7     429     429     429     429\n 8    1430    1430    1430    1430\n 9    4862    4862    4862    4862\n10   16796   16796   16796   16796\n11   58786   58786   58786   58786\n12  208012  208012  208012  208012\n13  742900  742900  742900  742900\n14 2674440 2674440 2674440 2674440\n15 9694845 9694845 9694845 9694845\n",
+  "stderr": "",
+  "secs": 9.384544372558594,
+  "p": "Catalan-numbers",
+  "l": "ocaml",
+  "var": "catalan-numbers"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:6:10: warning: [-Wmissing-methods]\n    \u2022 No explicit implementation for\n        \u2018abs\u2019 and \u2018signum\u2019\n    \u2022 In the instance declaration for \u2018Num [a]\u2019\n  |\n6 | instance (Num a) => Num [a] where\n  |          ^^^^^^^^^^^^^^^^^^\n\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.19620728492736816,
+  "p": "Catalan-numbers",
+  "l": "haskell",
+  "var": "catalan-numbers-1"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "main.rkt:2:9: collection not found\n  for module path: planet2\n  collection: \"planet2\"\n  in collection directories:\n   /root/.local/share/racket/8.10/collects\n   /usr/share/racket/collects/\n   ... [166 additional linked and package directories]\n  location...:\n   main.rkt:2:9\n",
+  "secs": 0.36437463760375977,
+  "p": "Catalan-numbers",
+  "l": "racket",
+  "var": "catalan-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Hand 11982\nAH AS 4H AC 2D 6S TS JS\n3D 3H QS QC 8S 7H AD KS\nKD 6H 5S 4D 9H JH 9S 3C\nJC 5D 5C 8C 9D TD KH 7C\n6C 2C TH QH 6D TC 4S 7S\nJD 7D 8H 9C 2H QD 4C 5H\nKC 8D 2S 3S\n",
+  "stderr": "",
+  "secs": 0.03050971031188965,
+  "interp": "python3",
+  "p": "Deal-cards-for-FreeCell",
+  "l": "python",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "JD 2D 9H JC 5D 7H 7C 5H\nKD KC 9S 5S AD QC KH 3H\n2S KS 9D QD JS AS AH 3C\n4C 5C TS QH 4H AC 4D 7S\n3S TD 4S TH 8H 2C JH 7D\n6D 8S 8D QS 6C 3D 8C TC\n6S 9C 2H 6H \n\n7D AD 5C 3S 5S 8C 2D AH\nTD 7S QD AC 6D 8H AS KH\nTH QC 3H 9D 6S 8D 3D TC\nKD 5H 9S 3C 8S 7H 4D JS\n4C QS 9C 9H 7C 6H 2C 2S\n4S TS 2H 5D JC 6C JH QH\nJD KS KC 4H \n",
+  "stderr": "",
+  "secs": 0.9183342456817627,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "java",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_uizvrht0/main.js:3\nClass(\"MSRand\", {\n^\n\nReferenceError: Class is not defined\n    at Object.<anonymous> (/tmp/hc_uizvrht0/main.js:3:1)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.11799764633178711,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "javascript",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:10:13: error: \u2018uint32_t\u2019 has not been declared\n   10 |   void init(uint32_t seed) { _seed = seed; }\n      |             ^~~~~~~~\n",
+  "secs": 0.3402700424194336,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "cpp",
+  "var": "deal-cards-for-freecell-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "usage: deal [game]\n       where game is a number in the range 1 to 32000\n",
+  "stderr": "",
+  "secs": 0.22693276405334473,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "go",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0463]: can't find crate for `linear_congruential_generator`\n --> main.rs:1:1\n  |\n1 | extern crate linear_congruential_generator;\n  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ can't find crate\n\nerror: aborting due to previous error\n\nFor more information about this error, try `rustc --explain E0463`.\n",
+  "secs": 0.07418584823608398,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "rust",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "JD 2D 9H JC 5D 7H 7C 5H \nKD KC 9S 5S AD QC KH 3H \n2S KS 9D QD JS AS AH 3C \n4C 5C TS QH 4H AC 4D 7S \n3S TD 4S TH 8H 2C JH 7D \n6D 8S 8D QS 6C 3D 8C TC \n6S 9C 2H 6H \n\n7D AD 5C 3S 5S 8C 2D AH \nTD 7S QD AC 6D 8H AS KH \nTH QC 3H 9D 6S 8D 3D TC \nKD 5H 9S 3C 8S 7H 4D JS \n4C QS 9C 9H 7C 6H 2C 2S \n4S TS 2H 5D JC 6C JH QH \nJD KS KC 4H \n",
+  "stderr": "",
+  "secs": 1.543318748474121,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "csharp",
+  "var": "deal-cards-for-freecell-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "======= Game 1 ========\nJD 2D 9H JC 5D 7H 7C 5H\nKD KC 9S 5S AD QC KH 3H\n2S KS 9D QD JS AS AH 3C\n4C 5C TS QH 4H AC 4D 7S\n3S TD 4S TH 8H 2C JH 7D\n6D 8S 8D QS 6C 3D 8C TC\n6S 9C 2H 6H\n\n====== Game 617 =======\n7D AD 5C 3S 5S 8C 2D AH\nTD 7S QD AC 6D 8H AS KH\nTH QC 3H 9D 6S 8D 3D TC\nKD 5H 9S 3C 8S 7H 4D JS\n4C QS 9C 9H 7C 6H 2C 2S\n4S TS 2H 5D JC 6C JH QH\nJD KS KC 4H\n\n===== Game 11982 ======\nAH AS 4H AC 2D 6S TS JS\n3D 3H QS QC 8S 7H AD KS\nKD 6H 5S 4D 9H JH 9S 3C\nJC 5D 5C 8C 9D TD KH 7C\n6C 2C TH QH 6D TC 4S 7S\nJD 7D 8H 9C 2H QD 4C 5H\nKC 8D 2S 3S\n\n",
+  "stderr": "",
+  "secs": 0.017533540725708008,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "php",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Game #20\n KS 5H 6S 3H KC 7H KH 8C\n 6H 6D TS 9S 5C 5D 2C 4S\n QC 9D 3D JH 2H TD QS 9H\n JC 7C AC QH JD 3S 5S TC\n TH 9C 3C 8D 8S QD 6C 2D\n KD JS AS 7D 8H 4D 4C AH\n 2S AD 4H 7S\n\nGame #10\n 5S 5H 6H 6S 5D 4D 2H JH\n KD 2S QD 2D AS 9C 3S JD\n JC 9H 6C 7C 7S QH 8H 3C\n TS 7H TC QC KC 4H 9S KS\n 9D TD AH QS 3D 4C JS 2C\n KH AD 8S 7D AC 5C 4S 8C\n 8D 6D TH 3H\n\n",
+  "stderr": "",
+  "secs": 0.04901528358459473,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "ruby",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Game #1:\nJ\u2666  2\u2666  9\u2665  J\u2663  5\u2666  7\u2665  7\u2663  5\u2665  \nK\u2666  K\u2663  9\u2660  5\u2660  A\u2666  Q\u2663  K\u2665  3\u2665  \n2\u2660  K\u2660  9\u2666  Q\u2666  J\u2660  A\u2660  A\u2665  3\u2663  \n4\u2663  5\u2663  T\u2660  Q\u2665  4\u2665  A\u2663  4\u2666  7\u2660  \n3\u2660  T\u2666  4\u2660  T\u2665  8\u2665  2\u2663  J\u2665  7\u2666  \n6\u2666  8\u2660  8\u2666  Q\u2660  6\u2663  3\u2666  8\u2663  T\u2663  \n6\u2660  9\u2663  2\u2665  6\u2665  \n\nGame #617:\n7\u2666  A\u2666  5\u2663  3\u2660  5\u2660  8\u2663  2\u2666  A\u2665  \nT\u2666  7\u2660  Q\u2666  A\u2663  6\u2666  8\u2665  A\u2660  K\u2665  \nT\u2665  Q\u2663  3\u2665  9\u2666  6\u2660  8\u2666  3\u2666  T\u2663  \nK\u2666  5\u2665  9\u2660  3\u2663  8\u2660  7\u2665  4\u2666  J\u2660  \n4\u2663  Q\u2660  9\u2663  9\u2665  7\u2663  6\u2665  2\u2663  2\u2660  \n4\u2660  T\u2660  2\u2665  5\u2666  J\u2663  6\u2663  J\u2665  Q\u2665  \nJ\u2666  K\u2660  K\u2663  4\u2665  \n\n",
+  "stderr": "",
+  "secs": 7.2263994216918945,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "kotlin",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Deal 20:\nKS 5H 6S 3H KC 7H KH 8C\n6H 6D TS 9S 5C 5D 2C 4S\nQC 9D 3D JH 2H TD QS 9H\nJC 7C AC QH JD 3S 5S TC\nTH 9C 3C 8D 8S QD 6C 2D\nKD JS AS 7D 8H 4D 4C AH\n2S AD 4H 7S \n",
+  "stderr": "",
+  "secs": 0.04573392868041992,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "ocaml",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Deal 20:\nKS 5H 6S 3H KC 7H KH 8C\n6H 6D TS 9S 5C 5D 2C 4S\nQC 9D 3D JH 2H TD QS 9H\nJC 7C AC QH JD 3S 5S TC\nTH 9C 3C 8D 8S QD 6C 2D\nKD JS AS 7D 8H 4D 4C AH\n2S AD 4H 7S\n",
+  "stderr": "",
+  "secs": 0.24691390991210938,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "haskell",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Game #1\nJD 2D 9H JC 5D 7H 7C 5H\nKD KC 9S 5S AD QC KH 3H\n2S KS 9D QD JS AS AH 3C\n4C 5C TS QH 4H AC 4D 7S\n3S TD 4S TH 8H 2C JH 7D\n6D 8S 8D QS 6C 3D 8C TC\n6S 9C 2H 6H\n\nGame #617\n7D AD 5C 3S 5S 8C 2D AH\nTD 7S QD AC 6D 8H AS KH\nTH QC 3H 9D 6S 8D 3D TC\nKD 5H 9S 3C 8S 7H 4D JS\n4C QS 9C 9H 7C 6H 2C 2S\n4S TS 2H 5D JC 6C JH QH\nJD KS KC 4H\n",
+  "stderr": "",
+  "secs": 0.593867301940918,
+  "p": "Deal-cards-for-FreeCell",
+  "l": "racket",
+  "var": "deal-cards-for-freecell"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.016808748245239258,
+  "interp": "python3",
+  "p": "Detect-division-by-zero",
+  "l": "python",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static boolean except(double numer, double denom){\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.5705509185791016,
+  "p": "Detect-division-by-zero",
+  "l": "java",
+  "var": "detect-division-by-zero-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_at2j_tha/main.js:6\nalert(divByZero(0, 0));\n^\n\nReferenceError: alert is not defined\n    at Object.<anonymous> (/tmp/hc_at2j_tha/main.js:6:1)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.1688060760498047,
+  "p": "Detect-division-by-zero",
+  "l": "javascript",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "runtime_error",
+  "rc": -4,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.37304234504699707,
+  "p": "Detect-division-by-zero",
+  "l": "cpp",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 true\n0 false\n",
+  "stderr": "",
+  "secs": 0.24688076972961426,
+  "p": "Detect-division-by-zero",
+  "l": "go",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "5 / 4 = 1\n4 / 0 results in a division by zero\n",
+  "stderr": "",
+  "secs": 0.20383334159851074,
+  "p": "Detect-division-by-zero",
+  "l": "rust",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "System.DivideByZeroException: Attempted to divide by zero.\n   at RosettaCode.Program.Main(String[] args) in /tmp/hc_n17bakei/app/Program.cs:line 13\n",
+  "stderr": "",
+  "secs": 1.1204001903533936,
+  "p": "Detect-division-by-zero",
+  "l": "csharp",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.015465259552001953,
+  "p": "Detect-division-by-zero",
+  "l": "php",
+  "var": "detect-division-by-zero-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.06944489479064941,
+  "p": "Detect-division-by-zero",
+  "l": "ruby",
+  "var": "detect-division-by-zero-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Attempted to divide by zero\n",
+  "stderr": "",
+  "secs": 6.7039172649383545,
+  "p": "Detect-division-by-zero",
+  "l": "kotlin",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.027132749557495117,
+  "p": "Detect-division-by-zero",
+  "l": "ocaml",
+  "var": "detect-division-by-zero-1"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:4:3: error:\n    \u2022 Could not deduce (C.Exception e0) arising from a use of \u2018C.catch\u2019\n      from the context: Integral a\n        bound by the inferred type of\n                   check :: Integral a => a -> a -> IO Bool\n        at Main.hs:(3,1)-(6,23)\n      The type variable \u2018e0\u2019 is ambiguous\n      Potentially matching instances:\n        instance C.Exception C.ArithException\n          -- Defined in \u2018GHC.Exception.Type\u2019\n        instance C.Exception C.SomeException\n          -- Defined in \u2018GHC.Exception.Type\u2019\n    \u2022 In the expression:\n        C.catch (x `div` y `seq` return False) (\\ _ -> return True)\n      In an equation for \u2018check\u2019:\n          check x y\n            = C.catch (x `div` y `seq` return False) (\\ _ -> return True)\n  |\n4 |   C.catch\n  |   ^^^^^^^\n",
+  "secs": 0.1625502109527588,
+  "p": "Detect-division-by-zero",
+  "l": "haskell",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Divided by zero\n",
+  "stderr": "",
+  "secs": 0.4085109233856201,
+  "p": "Detect-division-by-zero",
+  "l": "racket",
+  "var": "detect-division-by-zero"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "#100 , fitness: 46.4%, 'MEmHINzSLPTLIhAQICukt WnABOL'\n#200 , fitness: 60.7%, 'METHINCSGITycxbLIKE wOWYAFjL'\n#300 , fitness: 71.4%, 'METHINKS IMPxS yIKE ReWEAXEx'\n#400 , fitness: 85.7%, 'MElHINKj IT IS LIKE AsWEASEH'\n#500 , fitness: 96.4%, 'METHINKS IT IS LIKE A WEASEu'\n#525 , fitness: 100.0%, 'METHINKS IT IS LIKE A WEASEL'\n",
+  "stderr": "",
+  "secs": 0.46149539947509766,
+  "interp": "python2",
+  "p": "Evolutionary-algorithm",
+  "l": "python",
+  "var": "evolutionary-algorithm-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "100: NPCHICKPOCT USPLIKY AOWJYWEL, fitness: 14, rate: 0.455\n200: NPCHIYKPTIT LUPLIKY AAWJAWEL, fitness: 15, rate: 0.42250000000000004\n300: NPCHIYKPTIT LUPLIKY AAWJAWEL, fitness: 15, rate: 0.42250000000000004\n400: MJHHINSNOIT IC LIKW A WERHEL, fitness: 19, rate: 0.29250000000000004\n500: MJTHINQAFIT IS LIKW A WERSEL, fitness: 22, rate: 0.195\nMETHINKS IT IS LIKE A WEASEL, 595\n",
+  "stderr": "",
+  "secs": 1.2234148979187012,
+  "p": "Evolutionary-algorithm",
+  "l": "java",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_6h5ymw4d/main.js:141\nwindow.Generator = Generator;\n^\n\nReferenceError: window is not defined\n    at Object.<anonymous> (/tmp/hc_6h5ymw4d/main.js:141:1)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.15144610404968262,
+  "p": "Evolutionary-algorithm",
+  "l": "javascript",
+  "var": "evolutionary-algorithm-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "SNCYARDVF BFN GJUKCAW FGRSFJ: -154\nQKBYDPGSFZAEQYDGXNCYXACGURIG: -142\nQJZ GRJQD  DSXBF LAZXCAFUTFG: -121\nRMX IPJSAAYBQWAECMDWXCYEWTEG: -97\nOLZAIPJS BABNT DFPDWXAYBWTEJ: -87\nOIYAJOJSZAABNT GGMFW AZBWQEJ: -77\nOIYAJOHSBBAZNT JGJFY ZWBZRDJ: -66\nOFY JQKS BYZNTBJGJFY ZWEZRDJ: -57\nOEYCJPKS EY NSBJDJFY ZWEZRGJ: -51\nOEYCIMKS FW NSDJDJGYAYWEZTGM: -48\nNEYCIMKS FTCLSDJDJGY AWDZTGM: -46\nNEVEIMNS FTCLSAJDJGZ AWDAWGM: -41\nKETBIMNS FTCLSALDJGZ AWEAWEM: -38\nKETAIMKS FT LS LDJGZ AWEAWEM: -32\nMGTAIOKS FT LS LFJGZ AWEAWEM: -30\nMGTAIOKS FT LS LHJE  AWEAYEM: -27\nMGTAIOKS FT LS LHJE  AWEAYEM: -27\nLGTCIOKS IT LS LHJE  AWEAYEM: -23\nNETFIOKS IT LS LHJE  AWEAVGM: -17\nNETFIOKS IT LS LHJE  AWEASGM: -14\nNETFIOKS IT IS LHJE  AWEASGM: -11\nNETHIOKS IT IS LHJE  AWEASGM: -9\nNETHIOKS IT IS LHJE AAWEASGM: -8\nNETHINKS IT IS LHJE AAWEASGM: -7\nNETHINKS IT IS LHJE AAWEASDM: -6\nNETHINKS IT IS LHJE A WEASDM: -5\nNETHINKS IT IS LHJE A WEASDL: -4\nNETHINKS IT IS LHJE A WEASDL: -4\nNETHINKS IT IS LHJE A WEASEL: -3\nNETHINKS IT IS LHJE A WEASEL: -3\nNETHINKS IT IS LHJE A WEASEL: -3\nMETHINKS IT IS LHJE A WEASEL: -2\nMETHINKS IT IS LHJE A WEASEL: -2\nMETHINKS IT IS LHJE A WEASEL: -2\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nMETHINKS IT IS LIJE A WEASEL: -1\nfinal string: METHINKS IT IS LIKE A WEASEL\n",
+  "stderr": "",
+  "secs": 0.8484494686126709,
+  "p": "Evolutionary-algorithm",
+  "l": "cpp",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "MY REOHOOYWQUHPYEHWDJV JEUVN\nMY REOHOOYWQUHPYEHWDJV JAUVN\nMY REOHOOYWQUHPYIHWDJV JAUVN\nMY REOHSOYWQUHPYIHWDJV JAUVN\nME REOHSOYWQUHPWIHWDJV JAUVN\nME REOHSOYWQUHPWIHWDJV JASVN\nME REOHSOYWQUHPWIKWDJV JASVN\nME RBOHSOYWQUHPWIKEDJV JASVN\nME RBOHSOYWQUHPWIKEDAU JASVN\nME RQOHSOYWQIHPWIKEDAU JASVN\nME HQOHSNYWQIHPWIKEDAU JASVN\nME HQOHSNYWQIHPWIKEDA  JASVN\nME HQOHSNIWQIHPWIKEDA  JASVN\nME HQOHSLIWQIHPWIKEDA WJASVN\nME HQOZSLIWQIHPWIKEDA WEASVN\nME HQOZSLIW IHPWIKEDA WEASVN\nME HQOZSLIW ISPWIKEDA WEASVN\nME HQOZSLIT ISPWIKEDA WEASVN\nME HYOZSLIT ISPWIKE A WEASVN\nME HYOZSLIT ISPWIKE A WEASEI\nME HYOKSLIT ISPWIKE A WEASEI\nME HYNKSLIT ISPWIKE A WEASEI\nME HINKSLIT ISPWIKE A WEASEI\nME HINKSLIT ISPLIKE A WEASEI\nME HINKSQIT ISPLIKE A WEASEL\nMETHINKSQIT ISPLIKE A WEASEL\nMETHINKSQIT IS LIKE A WEASEL\nMETHINKS IT IS LIKE A WEASEL\n",
+  "stderr": "",
+  "secs": 0.25989270210266113,
+  "p": "Evolutionary-algorithm",
+  "l": "go",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0463]: can't find crate for `rand`\n --> main.rs:1:1\n  |\n1 | extern crate rand;\n  | ^^^^^^^^^^^^^^^^^^ can't find crate\n\nerror: aborting due to previous error\n\nFor more information about this error, try `rustc --explain E0463`.\n",
+  "secs": 0.0468595027923584,
+  "p": "Evolutionary-algorithm",
+  "l": "rust",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "START:       ZYJYYPFQQ D DZRQXDEHRCLLPQI  fitness: 2\n     #     1 ZYJYYPFQQIV DZRQXDEHRCLLPQI  fitness: 3\n     #     2 ZEJYYPFQQIV DZRQXDEHRCLLPQI  fitness: 4\n     #     3 ZEJYYPFQQIV DZRQXDE RCLLPQIJ fitness: 5\n     #     4 ZEJYYPFQQIV IZRQXDE SCLLPQIJ fitness: 6\n     #     5 ZEMYYPFQQIV IZRLXDE SCLLPQIJ fitness: 7\n     #     6 ZEMYYPFQQIV IZ LXDE YCLLPQIJ fitness: 8\n     #     7 ZEMHYPFQQIV IZ LXDE YCLLPQIJ fitness: 9\n     #     8 ZEMHIPFQQIQ IZ LXDE YCLLPQIJ fitness: 10\n     #     9 ZEMHIPFQQIQ IZ LXDE YCWLPQIJ fitness: 11\n     #    10 ZEMHIPFQ IQ IZ LXDE YCWLPQIJ fitness: 12\n     #    11 ZEMHIPFQ IQ IZ LXDE YCWLPQIJ fitness: 12\n     #    12 XEMHIPFT IQ IZ LXKE YCWLPQIJ fitness: 13\n     #    13 XEMHIPFT IQ IZ LXKE YCWLPQIJ fitness: 13\n     #    14 XEMHIPFT IQ IZ LXKE YCWLPQIJ fitness: 13\n     #    15 XEMHIPFT IQ IZ LXKE YCWEPQZJ fitness: 14\n     #    16 XEMHIPFT IQ IZ LXKE YCWEPQZL fitness: 15\n     #    17 XEMHIPFT IQ IZ LXKE YCWEPQZL fitness: 15\n     #    18 XEMHIPFT IQ IZ LQKE ACWEPQZL fitness: 16\n     #    19 XEMHIPKT IQ IZ LQKE ACWEPQZL fitness: 17\n     #    20 XETHIPKT IQ IZ LQKE ACWEPQZL fitness: 18\n     #    21 XETHIPKT IQ IZ LQKE A WEPQZL fitness: 19\n     #    22 XETHIPKT IQ IZ LQKE A WEPQZL fitness: 19\n     #    23 XETHIPKT IQ IZ LIKE A WEPQZL fitness: 20\n     #    24 XETHIPKT IQ IZ LIKE A WEPQZL fitness: 20\n     #    25 XETHIPKT IQ IZ LIKE A WEPQZL fitness: 20\n     #    26 XETHIPKR IQ IZ LIKE A WEPSZL fitness: 21\n     #    27 XETHIPKR IQ IZ LIKE A WEPSZL fitness: 21\n     #    28 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    29 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    30 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    31 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    32 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    33 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    34 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    35 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    36 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    37 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    38 XETHIPKR IQ IZ LIKE A WEASZL fitness: 22\n     #    39 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    40 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    41 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    42 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    43 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    44 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    45 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    46 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    47 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    48 XETHIPKR IZ IS LIKE A WEASZL fitness: 23\n     #    49 XETHIPKR IT IS LIKE A WEASZL fitness: 24\n     #    50 XETHIPKR IT IS LIKE A WEASZL fitness: 24\n     #    51 XETHIPKS IT IS LIKE A WEASZL fitness: 25\n     #    52 XETHIPKS IT IS LIKE A WEASZL fitness: 25\n     #    53 XETHIPKS IT IS LIKE A WEASZL fitness: 25\n     #    54 XETHIPKS IT IS LIKE A WEASZL fitness: 25\n     #    55 XETHIPKS IT IS LIKE A WEA",
+  "stderr": "",
+  "secs": 1.5461101531982422,
+  "p": "Evolutionary-algorithm",
+  "l": "csharp",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Generation 1, score 27: TXANCTAEQQANWFIKIBINENXUEYNY\nGeneration 2, score 26: TXTNCTAPQQANWFIKIBINEVXUEYNY\nGeneration 3, score 25: TXTNCTPPQQTNWFIKIBINEVJUEYNY\nGeneration 4, score 25: TXTNCTPPQQTNWFIKIBINEVJUEYNY\nGeneration 5, score 25: TXTNCTPPQQTNWFIKIBINEVJUEYNY\nGeneration 6, score 24: TXTNCTPPQQTNWFIKIBINEVWUEYNY\nGeneration 7, score 23: TXTNCTPPQQTNWSIKIBINEVWUEYNY\nGeneration 8, score 22: TXTNCTPPQQTNWS KIBINEVWUEYNY\nGeneration 9, score 22: TXTNCTPPQQTNWS KIBINEVWUEYNY\nGeneration 10, score 21: TXTNCTPPQQTNIS KIBINEVWOEYNY\nGeneration 11, score 20: MXTNCTPPQQTNIS KIFINEVWOEYNY\nGeneration 12, score 19: METNCTP QQTNIS KIFINEVWOEONY\nGeneration 13, score 19: METNCTP QQTNIS KIFINEVWOEONY\nGeneration 14, score 19: METNCTP QQTNIS KIFINEVWOEONY\nGeneration 15, score 18: METNCTP QQTNIS KIFINEVWOEOEY\nGeneration 16, score 17: METNCTPSQQTNIS KIFINEVWOEOEY\nGeneration 17, score 16: METNCTPSHQTNIS LIFINEVWOEOEY\nGeneration 18, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 19, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 20, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 21, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 22, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 23, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 24, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 25, score 15: METNCTPSHQTNIS LIFINE WOEOEY\nGeneration 26, score 14: METNCTKSHQTNIS LIFINE WOEOEY\nGeneration 27, score 13: METNITKSHQTNIS LIFINE WHEOEY\nGeneration 28, score 13: METNITKSHQTNIS LIFINE WHEOEY\nGeneration 29, score 13: METNITKSHQTNIS LIFINE WHEOEY\nGeneration 30, score 12: METNITKSHQTNIS LIFINE WHEOEL\nGeneration 31, score 11: METNITKSHQTNIS LIKINE WHEOEL\nGeneration 32, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 33, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 34, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 35, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 36, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 37, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 38, score 10: METNITKSHITNIS LIKINE WHEOEL\nGeneration 39, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 40, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 41, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 42, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 43, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 44, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 45, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 46, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 47, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 48, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 49, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 50, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 51, score 9: METNITKSHITNIS LIKPNA WHEOEL\nGeneration 52, score 8: METNITKSHITNIS LIKPNA WEEOEL\nGeneration 53, score 8: METNITKSHITNIS LIKPNA WEEOEL\nGeneration 54, score 8: METNITKSHITNIS LIKPNA WEEOEL\nGeneration 55, score 8: METNITKSHITNIS LIKPNA WEEOEL\nGeneration 56, score 8: METNITKSHITNIS LIKPNA WEEOEL\nGen",
+  "stderr": "",
+  "secs": 0.03230452537536621,
+  "p": "Evolutionary-algorithm",
+  "l": "php",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "   1 0.22   0.0 GFWXCPPWOCSLERFSQYUPQLGOPMJW\n   2 0.22   0.0 MFWXCPPWOCSLESFSZAU XLGOAMJI\n   3 0.22   0.0 VFSXCPPWOCSLKSFSZDX X NOAMHH\n   4 0.22   0.0 LFSKCPPWOSSLQSFSZDH A DUAMHH\n   5 0.22   0.0 QFSKCPPWOSH QFFSHDH A DUAYHH\n   6 0.22   0.0 CFSKCPPW IN QFFSHDT A DUAYHP\n   7 0.22   0.0 WFSKCPPW IN QRFQHKT A DMAYHP\n   8 0.22   0.0 WFSJCPPW IE QRFQHKT A TMAYHP\n   9 0.22   0.0 WFSJCPPW JE QRFQHKB A TMAYHP\n  11 0.22   0.0 WFSJHPPR JZ QRDAHKB A TMAYHP\n  12 0.22   0.0 WFSJHPPR JZ QRDMHKB A TMAYHP\n  14 0.22   0.0 WFSJHPMR JZ HRAMHKB A TOAYHP\n  15 0.22   0.0 WFSJHPMR JR HRAMHKB A TIAYHP\n  16 0.22   0.1 IFSFHPMR JR IRAMHKB A TIAYHP\n  17 0.22   0.4 IFSFHPHR JT DR MHAB A TIAYGP\n  18 0.22   0.4 IFSFHPHR JV HR MHAB A TIAYHP\n  19 0.22   0.5 IFSFHPHR JU HR MHAB A TIAYHP\n  23 0.22   0.6 IFSFHPHR JU HR MHAB A TIAWHP\n  25 0.22   0.7 IFSFHPHR JU HR MHHB A TIAWLP\n  31 0.22   1.5 IFSHHPHR JU HR MHMB A TIAWBP\n  32 0.21   3.3 MFSHHPHR JU IR MHME A TIAWBP\n  43 0.21   4.5 MFSHHPHR JU IR MHME A TFAWBP\n  53 0.21   5.0 MFSHIPHR JU IR MHME A TFAWBP\n  57 0.21   6.1 MFSHIPHR JU IR MHME A TFAWFP\n  58 0.21   6.7 MFSHIMHR JU IR MHME A TFAWFP\n  60 0.21   8.2 MFSHIMHR JU IR MHME A TFAQFP\n  63 0.20  12.2 MFSHIMHR JU IR MHME A TFAQFL\n  77 0.19  13.5 MFSHIMIR JU IR MHME A TFAQFL\n 116 0.19  15.0 MFSHIMIR JU IR MHME A TFARFL\n 137 0.18  18.3 MFSHIMIR JU IR MHKE A TFARFL\n 139 0.18  20.2 MESHIMIR JU IR MHKE A TFARFL\n 160 0.18  22.3 MESHIMIR JU IR MIKE A TFARFL\n 162 0.17  24.7 MESHIMIS JU IR MIKE A TFARFL\n 185 0.17  27.3 MESHIMIS JT IR MIKE A TFARFL\n 188 0.16  30.1 MESHINIS JT IR MIKE A TFARFL\n 195 0.14  40.7 MESHINIS JT IR MIKE A WFARFL\n 197 0.13  44.9 MESHINIS JT IR LIKE A WFARFL\n 198 0.12  49.7 METHINIS JT IR LIKE A WFARFL\n 199 0.11  54.9 METHINIS JT IR LIKE A WFASFL\n 209 0.09  60.7 METHINLS JT IR LIKE A WFASFL\n 224 0.08  67.0 METHINLS JT IR LIKE A WEASFL\n 228 0.06  74.1 METHINLS IT IR LIKE A WEASFL\n 231 0.04  81.9 METHINLS IT IS LIKE A WEASFL\n 236 0.02  90.5 METHINKS IT IS LIKE A WEASFL\n 291 0.02 100.0 METHINKS IT IS LIKE A WEASEL\n",
+  "stderr": "",
+  "secs": 0.604489803314209,
+  "p": "Evolutionary-algorithm",
+  "l": "ruby",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": " GWWLPOIKXSFMGXHQIJBG KYXVHN\n GWWLPOIKXSFMGXHQIJBG KZXYHN\nEvolution found target after 156 generations\n",
+  "stderr": "",
+  "secs": 7.63433051109314,
+  "p": "Evolutionary-algorithm",
+  "l": "kotlin",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 2,
+  "stdout": "",
+  "stderr": "File \"./main.ml\", line 8, characters 10-23:\n8 |   let s = String.create tlen in\n              ^^^^^^^^^^^^^\nAlert deprecated: Stdlib.String.create\nUse Bytes.create/BytesLabels.create instead.\nFile \"./main.ml\", line 10, characters 4-38:\n10 |     s.[i] <- charset.[Random.int clen]\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAlert deprecated: Stdlib.String.set\nUse Bytes.set/BytesLabels.set instead.\nFile \"./main.ml\", line 22, characters 10-21:\n22 |   let s = String.copy parent in\n               ^^^^^^^^^^^\nAlert deprecated: Stdlib.String.copy\nStrings now immutable: no need to copy\nFile \"./main.ml\", line 24, characters 36-70:\n24 |     if Random.float 1.0 > rate then s.[i] <- charset.[Random.int clen]\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAlert deprecated: Stdlib.String.set\nUse Bytes.set/BytesLabels.set instead.\nFile \"./main.ml\", line 24, characters 36-37:\n24 |     if Random.float 1.0 > rate then s.[i] <- charset.[Random.int clen]\n                                         ^\nError: This expression has type string but an expression was expected of type\n         bytes\n",
+  "secs": 0.057494163513183594,
+  "p": "Evolutionary-algorithm",
+  "l": "ocaml",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "gen:   0  fitn:   0%  \"XRCXJIETDYHQLAHUGCOPBLG  EFF\"\ngen:  20  fitn:  57%  \"MRFHIRLSDYT LSHUGKJ A TEASEL\"\ngen:  40  fitn:  86%  \"METHIFNS MT IS LXKE A WEASEL\"\ngen:  60  fitn:  93%  \"METHINOS PT IS LIKE A WEASEL\"\ngen:  80  fitn: 100%  \"METHINKS IT IS LIKE A WEASEL\"\n",
+  "stderr": "",
+  "secs": 0.23957276344299316,
+  "p": "Evolutionary-algorithm",
+  "l": "haskell",
+  "var": "evolutionary-algorithm-1"
+ },
+ {
+  "status": "timeout",
+  "rc": "timeout",
+  "stdout": "",
+  "stderr": "",
+  "secs": 20.029778957366943,
+  "p": "Evolutionary-algorithm",
+  "l": "racket",
+  "var": "evolutionary-algorithm"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "main.py\nunixdict.txt\n\n",
+  "stderr": "",
+  "secs": 0.03703022003173828,
+  "interp": "python2",
+  "p": "Execute-a-system-command",
+  "l": "python",
+  "var": "execute-a-system-command-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "total 220\ndrwx------ 2 root   4096 Nov 19 22:19 .\ndrwxrwxrwt 1 root   4096 Nov 19 22:19 ..\n-rw-r--r-- 1 root    852 Nov 19 22:19 Main.java\n-rw-r--r-- 1 root 206403 Nov 19 22:19 unixdict.txt\n",
+  "stderr": "Main.java:12: warning: [deprecation] exec(String) in Runtime has been deprecated\n      Process aProcess = Runtime.getRuntime().exec(string);\n                                             ^\n1 warning\n",
+  "secs": 1.0046608448028564,
+  "p": "Execute-a-system-command",
+  "l": "java",
+  "var": "execute-a-system-command-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_pza8lxzb/main.js:1\nrunCommand(\"cmd\", \"/c\", \"dir\", \"d:\\\\\");\n^\n\nReferenceError: runCommand is not defined\n    at Object.<anonymous> (/tmp/hc_pza8lxzb/main.js:1:1)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.10989141464233398,
+  "p": "Execute-a-system-command",
+  "l": "javascript",
+  "var": "execute-a-system-command-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:1:7: error: expected constructor, destructor, or type conversion before \u2018(\u2019 token\n    1 | system(\"pause\");\n      |       ^\n",
+  "secs": 0.008533239364624023,
+  "p": "Execute-a-system-command",
+  "l": "cpp",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "total 2572\n-rw-r--r-- 1 root root     202 Nov 19 22:19 main.go\n-rwxr-xr-x 1 root root 2417518 Nov 19 22:19 prog\n-rw-r--r-- 1 root root  206403 Nov 19 22:19 unixdict.txt\n",
+  "stderr": "",
+  "secs": 0.33628344535827637,
+  "p": "Execute-a-system-command",
+  "l": "go",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "main.rs\nprog\nunixdict.txt\n\n",
+  "stderr": "",
+  "secs": 0.33078885078430176,
+  "p": "Execute-a-system-command",
+  "l": "rust",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Program.cs\napp.csproj\nobj\nout\n",
+  "stderr": "",
+  "secs": 1.3343818187713623,
+  "p": "Execute-a-system-command",
+  "l": "csharp",
+  "var": "execute-a-system-command-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "main.php\nunixdict.txt\nmain.php\nunixdict.txt\nmain.php\nunixdict.txt\n",
+  "stderr": "",
+  "secs": 0.018804550170898438,
+  "p": "Execute-a-system-command",
+  "l": "php",
+  "var": "execute-a-system-command-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "main.rb\nunixdict.txt\nmain.rb\nunixdict.txt\n",
+  "stderr": "",
+  "secs": 0.062073707580566406,
+  "p": "Execute-a-system-command",
+  "l": "ruby",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Exception in thread \"main\" java.io.IOException: Cannot run program \"cmd\": Exec failed, error: 2 (No such file or directory) \n\tat java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1170)\n\tat java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1089)\n\tat java.base/java.lang.Runtime.exec(Runtime.java:681)\n\tat java.base/java.lang.Runtime.exec(Runtime.java:491)\n\tat java.base/java.lang.Runtime.exec(Runtime.java:366)\n\tat MainKt.main(main.kt:4)\nCaused by: java.io.IOException: Exec failed, error: 2 (No such file or directory) \n\tat java.base/java.lang.ProcessImpl.forkAndExec(Native Method)\n\tat java.base/java.lang.ProcessImpl.<init>(ProcessImpl.java:295)\n\tat java.base/java.lang.ProcessImpl.start(ProcessImpl.java:225)\n\tat java.base/java.lang.ProcessBuilder.start(ProcessBuilder.java:1126)\n\t... 5 more\n",
+  "secs": 6.745539903640747,
+  "p": "Execute-a-system-command",
+  "l": "kotlin",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.05054283142089844,
+  "p": "Execute-a-system-command",
+  "l": "ocaml",
+  "var": "execute-a-system-command-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Main.hs\nunixdict.txt\n",
+  "stderr": "\nMain.hs:1:1: warning: [-Wdeprecations]\n    Module \u2018System.Cmd\u2019 is deprecated: \"Use \\\"System.Process\\\" instead\"\n  |\n1 | import System.Cmd\n  | ^^^^^^^^^^^^^^^^^\n",
+  "secs": 0.19073009490966797,
+  "p": "Execute-a-system-command",
+  "l": "haskell",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "main.rkt\nunixdict.txt\ntotal 208\n-rw-r--r-- 1 root root    170 Nov 19 22:19 main.rkt\n-rw-r--r-- 1 root root 206403 Nov 19 22:19 unixdict.txt\ntotal 208\n-rw-r--r-- 1 root root    170 Nov 19 22:19 main.rkt\n-rw-r--r-- 1 root root 206403 Nov 19 22:19 unixdict.txt\n#t\n'(\"main.rkt\" \"unixdict.txt\")\n#t\n#t\n",
+  "stderr": "",
+  "secs": 0.4720766544342041,
+  "p": "Execute-a-system-command",
+  "l": "racket",
+  "var": "execute-a-system-command"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.02148914337158203,
+  "interp": "python3",
+  "p": "Factors-of-an-integer",
+  "l": "python",
+  "var": "factors-of-an-integer-4"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static TreeSet<Long> factors(long n)\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.5420165061950684,
+  "p": "Factors-of-an-integer",
+  "l": "java",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.1292269229888916,
+  "p": "Factors-of-an-integer",
+  "l": "javascript",
+  "var": "factors-of-an-integer-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Factors of 3135 are: 1 3 5 11 15 19 33 55 57 95 165 209 285 627 1045 3135 \nFactors of   45 are: 1 3 5 9 15 45 \nFactors of   60 are: 1 2 3 4 5 6 10 12 15 20 30 60 \nFactors of   81 are: 1 3 9 27 81 \n",
+  "stderr": "",
+  "secs": 0.8119540214538574,
+  "p": "Factors-of-an-integer",
+  "l": "cpp",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\nFactors of -1 not computed\n\nFactors of 0 not computed\n\nFactors of 1: [1]\nNumber of factors = 1\n\nFactors of 2: [1 2]\nNumber of factors = 2\n\nFactors of 3: [1 3]\nNumber of factors = 2\n\nFactors of 53: [1 53]\nNumber of factors = 2\n\nFactors of 45: [1 3 9 5 15 45]\nNumber of factors = 6\n\nFactors of 64: [1 2 4 8 16 32 64]\nNumber of factors = 7\n\nFactors of 600851475143: [1 71 839 59569 1471 104441 1234169 87625999 6857 486847 5753023 408464633 10086647 716151937 8462696833 600851475143]\nNumber of factors = 16\n\nFactors of 999999999999999989: [1 999999999999999989]\nNumber of factors = 2\n",
+  "stderr": "",
+  "secs": 2.1367530822753906,
+  "p": "Factors-of-an-integer",
+  "l": "go",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.36223602294921875,
+  "p": "Factors-of-an-integer",
+  "l": "rust",
+  "var": "factors-of-an-integer-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 1.2107512950897217,
+  "p": "Factors-of-an-integer",
+  "l": "csharp",
+  "var": "factors-of-an-integer-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.023217201232910156,
+  "p": "Factors-of-an-integer",
+  "l": "php",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "45 : [1, 3, 5, 9, 15, 45]\n53 : [1, 53]\n64 : [1, 2, 4, 8, 16, 32, 64]\n",
+  "stderr": "",
+  "secs": 0.07145905494689941,
+  "p": "Factors-of-an-integer",
+  "l": "ruby",
+  "var": "factors-of-an-integer-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "11 => 1 11\n21 => 1 3 7 21\n32 => 1 2 4 8 16 32\n45 => 1 3 5 9 15 45\n67 => 1 67\n96 => 1 2 3 4 6 8 12 16 24 32 48 96\n",
+  "stderr": "",
+  "secs": 6.7975218296051025,
+  "p": "Factors-of-an-integer",
+  "l": "kotlin",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.03126120567321777,
+  "p": "Factors-of-an-integer",
+  "l": "ocaml",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.28734803199768066,
+  "p": "Factors-of-an-integer",
+  "l": "haskell",
+  "var": "factors-of-an-integer-7"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'(1 2 3 4 5 6 8 10 12 15 20 24 30 40 60 120)\n'(1 2 3 4 5 6 8 10 12 15 20 24 30 40 60 120)\ncpu time: 14 real time: 18 gc time: 0\n7776\n'(1 2 3 4 5 6 8 10 12 15 20 24 30 40 60 120)\ncpu time: 2 real time: 4 gc time: 0\n7776\n",
+  "stderr": "",
+  "secs": 1.2437000274658203,
+  "p": "Factors-of-an-integer",
+  "l": "racket",
+  "var": "factors-of-an-integer"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/tmp/hc_ax8w4laz/main.py\", line 72, in <module>\n    main()\n  File \"/tmp/hc_ax8w4laz/main.py\", line 7, in main\n    fTable(__doc__ + \":\\n\")(repr)(showList)(uncurry(enumFromTo))(\n           ~~~~~~~~^~~~~~~\nTypeError: unsupported operand type(s) for +: 'NoneType' and 'str'\n",
+  "secs": 0.027790546417236328,
+  "interp": "python3",
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "python",
+  "var": "generate-lower-case-ascii-alphabet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "lower ascii: abcdefghijklmnopqrstuvwxyz, length: 26",
+  "stderr": "",
+  "secs": 0.758216142654419,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "java",
+  "var": "generate-lower-case-ascii-alphabet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.11302971839904785,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "javascript",
+  "var": "generate-lower-case-ascii-alphabet-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.3487401008605957,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "cpp",
+  "var": "generate-lower-case-ascii-alphabet"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.go:1:1: expected 'package', found 'func'\n",
+  "secs": 0.0050868988037109375,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "go",
+  "var": "generate-lower-case-ascii-alphabet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "['a', 'b', 'c', 'd', 'e', 'f', 'g', 'h', 'i', 'j', 'k', 'l', 'm', 'n', 'o', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z']\n",
+  "stderr": "",
+  "secs": 0.2526669502258301,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "rust",
+  "var": "generate-lower-case-ascii-alphabet-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "abcdefghijklmnopqrstuvwxyz\n",
+  "stderr": "",
+  "secs": 1.3116791248321533,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "csharp",
+  "var": "generate-lower-case-ascii-alphabet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "array(26) {\n  [0]=>\n  string(1) \"a\"\n  [1]=>\n  string(1) \"b\"\n  [2]=>\n  string(1) \"c\"\n  [3]=>\n  string(1) \"d\"\n  [4]=>\n  string(1) \"e\"\n  [5]=>\n  string(1) \"f\"\n  [6]=>\n  string(1) \"g\"\n  [7]=>\n  string(1) \"h\"\n  [8]=>\n  string(1) \"i\"\n  [9]=>\n  string(1) \"j\"\n  [10]=>\n  string(1) \"k\"\n  [11]=>\n  string(1) \"l\"\n  [12]=>\n  string(1) \"m\"\n  [13]=>\n  string(1) \"n\"\n  [14]=>\n  string(1) \"o\"\n  [15]=>\n  string(1) \"p\"\n  [16]=>\n  string(1) \"q\"\n  [17]=>\n  string(1) \"r\"\n  [18]=>\n  string(1) \"s\"\n  [19]=>\n  string(1) \"t\"\n  [20]=>\n  string(1) \"u\"\n  [21]=>\n  string(1) \"v\"\n  [22]=>\n  string(1) \"w\"\n  [23]=>\n  string(1) \"x\"\n  [24]=>\n  string(1) \"y\"\n  [25]=>\n  string(1) \"z\"\n}\n",
+  "stderr": "",
+  "secs": 0.011806726455688477,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "php",
+  "var": "generate-lower-case-ascii-alphabet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\n[\"a\", \"b\", \"c\", \"d\", \"e\", \"f\", \"g\", \"h\", \"i\", \"j\", \"k\", \"l\", \"m\", \"n\", \"o\", \"p\", \"q\", \"r\", \"s\", \"t\", \"u\", \"v\", \"w\", \"x\", \"y\", \"z\"]\n",
+  "stderr": "",
+  "secs": 0.05683612823486328,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "ruby",
+  "var": "generate-lower-case-ascii-alphabet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "abcdefghijklmnopqrstuvwxyz\n",
+  "stderr": "",
+  "secs": 6.3534252643585205,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "kotlin",
+  "var": "generate-lower-case-ascii-alphabet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.04022359848022461,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "ocaml",
+  "var": "generate-lower-case-ascii-alphabet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\"abcdefghijklmnopqrstuvwxyz\"\n",
+  "stderr": "",
+  "secs": 0.21715879440307617,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "haskell",
+  "var": "generate-lower-case-ascii-alphabet-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "default-load-handler: expected a `module' declaration, but found something else\n  file: /tmp/hc_peh8mqag/main.rkt\n",
+  "secs": 0.14721345901489258,
+  "p": "Generate-lower-case-ASCII-alphabet",
+  "l": "racket",
+  "var": "generate-lower-case-ascii-alphabet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "First 25 Leonardo numbers:\n[1, 1, 3, 5, 9, 15, 25, 41, 67, 109, 177, 287, 465, 753, 1219, 1973\n 3193, 5167, 8361, 13529, 21891, 35421, 57313, 92735, 150049]\n\nFirst 25 Fibonacci numbers:\n[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610\n 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368]\n",
+  "stderr": "",
+  "secs": 0.026642560958862305,
+  "interp": "python3",
+  "p": "Leonardo-numbers",
+  "l": "python",
+  "var": "leonardo-numbers-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "The first 25 Leonardo numbers with L[0] = 1, L[1] = 1 and add number = 1 are:\n[1, 1, 3, 5, 9, 15, 25, 41, 67, 109, 177, 287, 465, 753, 1219, 1973, 3193, 5167, 8361, 13529, 21891, 35421, 57313, 92735, 150049]\n\nThe first 25 Leonardo numbers with L[0] = 0, L[1] = 1 and add number = 0 are:\n[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368]\n",
+  "stderr": "",
+  "secs": 0.9650330543518066,
+  "p": "Leonardo-numbers",
+  "l": "java",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.08281135559082031,
+  "p": "Leonardo-numbers",
+  "l": "javascript",
+  "var": "leonardo-numbers-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Leonardo Numbers: 1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049 \n\nFibonacci Numbers: 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368 ",
+  "stderr": "",
+  "secs": 0.48250293731689453,
+  "p": "Leonardo-numbers",
+  "l": "cpp",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "The first 25 Leonardo numbers with L[0] = 1, L[1] = 1 and add number = 1 are:\n[1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049]\n\nThe first 25 Leonardo numbers with L[0] = 0, L[1] = 1 and add number = 0 are:\n[0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368]\n",
+  "stderr": "",
+  "secs": 0.2389216423034668,
+  "p": "Leonardo-numbers",
+  "l": "go",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "First 25 Leonardo numbers:\n1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049 \nFirst 25 Fibonacci numbers:\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368 \n",
+  "stderr": "",
+  "secs": 0.297222375869751,
+  "p": "Leonardo-numbers",
+  "l": "rust",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368\n",
+  "stderr": "",
+  "secs": 1.207777976989746,
+  "p": "Leonardo-numbers",
+  "l": "csharp",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Leonardo numbers (1, 1, 1):\n1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049 \nFibonacci numbers (0, 1, 0):\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368 \n",
+  "stderr": "",
+  "secs": 0.025337696075439453,
+  "p": "Leonardo-numbers",
+  "l": "php",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[1, 1, 3, 5, 9, 15, 25, 41, 67, 109, 177, 287, 465, 753, 1219, 1973, 3193, 5167, 8361, 13529, 21891, 35421, 57313, 92735, 150049]\n[0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, 233, 377, 610, 987, 1597, 2584, 4181, 6765, 10946, 17711, 28657, 46368]\n",
+  "stderr": "",
+  "secs": 0.0899653434753418,
+  "p": "Leonardo-numbers",
+  "l": "ruby",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "The first 25 Leonardo numbers with L[0] = 1, L[1] = 1 and add number = 1 are:\n1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049\n\nThe first 25 Leonardo numbers with L[0] = 0, L[1] = 1 and add number = 0 are:\n0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368\n",
+  "stderr": "",
+  "secs": 6.832570791244507,
+  "p": "Leonardo-numbers",
+  "l": "kotlin",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "First 25 Leonardo numbers:\n 1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049\nFirst 25 Fibonacci numbers:\n 0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368\n",
+  "stderr": "",
+  "secs": 0.06975579261779785,
+  "p": "Leonardo-numbers",
+  "l": "ocaml",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "First 25 default (1, 1, 1) Leonardo numbers:\n\n\t1,1,3,5,9,15,25,41,67,109,177,287,465,753,1219,1973\n\t3193,5167,8361,13529,21891,35421,57313,92735,150049\n\nFirst 25 of the (0, 1, 0) Leonardo numbers (= Fibonacci numbers):\n\n\t0,1,1,2,3,5,8,13,21,34,55,89,144,233,377,610\n\t987,1597,2584,4181,6765,10946,17711,28657,46368\n\n\n",
+  "stderr": "",
+  "secs": 0.22757506370544434,
+  "p": "Leonardo-numbers",
+  "l": "haskell",
+  "var": "leonardo-numbers-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'(1 1 3 5 9 15 25 41 67 109 177 287 465 753 1219 1973 3193 5167 8361 13529 21891 35421 57313 92735 150049)\n'(0 1 1 2 3 5 8 13 21 34 55 89 144 233 377 610 987 1597 2584 4181 6765 10946 17711 28657 46368)\n",
+  "stderr": "",
+  "secs": 0.6002326011657715,
+  "p": "Leonardo-numbers",
+  "l": "racket",
+  "var": "leonardo-numbers"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "a L.I.S. of [3, 2, 6, 4, 5, 1] is [2, 4, 5]\na L.I.S. of [0, 8, 4, 12, 2, 10, 6, 14, 1, 9, 5, 13, 3, 11, 7, 15] is [0, 2, 6, 9, 11, 15]\n",
+  "stderr": "",
+  "secs": 0.013277530670166016,
+  "interp": "python3",
+  "p": "Longest-increasing-subsequence",
+  "l": "python",
+  "var": "longest-increasing-subsequence-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "an L.I.S. of [3, 2, 6, 4, 5, 1] is [2, 4, 5]\nan L.I.S. of [0, 8, 4, 12, 2, 10, 6, 14, 1, 9, 5, 13, 3, 11, 7, 15] is [0, 2, 6, 9, 11, 15]\n",
+  "stderr": "",
+  "secs": 0.9047939777374268,
+  "p": "Longest-increasing-subsequence",
+  "l": "java",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_9rh8h2k6/main.js:32\nconsole.log(\n        ^\n\nReferenceError: getLongestIncreasingSubsequence is not defined\n    at Object.<anonymous> (/tmp/hc_9rh8h2k6/main.js:32:9)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.17029118537902832,
+  "p": "Longest-increasing-subsequence",
+  "l": "javascript",
+  "var": "longest-increasing-subsequence-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "2 4 5 \n0 2 6 9 11 15 \n",
+  "stderr": "",
+  "secs": 0.6161963939666748,
+  "p": "Longest-increasing-subsequence",
+  "l": "cpp",
+  "var": "longest-increasing-subsequence-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "an L.I.S. of [3 2 6 4 5 1] is [2 4 5]\nan L.I.S. of [0 8 4 12 2 10 6 14 1 9 5 13 3 11 7 15] is [0 2 6 9 11 15]\n",
+  "stderr": "",
+  "secs": 0.21218276023864746,
+  "p": "Longest-increasing-subsequence",
+  "l": "go",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[2, 4, 5]\n[0, 2, 6, 9, 11, 15]\n",
+  "stderr": "",
+  "secs": 0.2540581226348877,
+  "p": "Longest-increasing-subsequence",
+  "l": "rust",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "CSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_naaqwl8b/app/app.csproj]\n\nBuild FAILED.\n\nCSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_naaqwl8b/app/app.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.83\n",
+  "stderr": "",
+  "secs": 1.133413314819336,
+  "p": "Longest-increasing-subsequence",
+  "l": "csharp",
+  "var": "longest-increasing-subsequence-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Array\n(\n    [0] => 2\n    [1] => 4\n    [2] => 5\n)\nArray\n(\n    [0] => 0\n    [1] => 2\n    [2] => 6\n    [3] => 9\n    [4] => 11\n    [5] => 15\n)\n",
+  "stderr": "",
+  "secs": 0.02329230308532715,
+  "p": "Longest-increasing-subsequence",
+  "l": "php",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[2, 4, 5]\n[0, 2, 6, 9, 11, 15]\n",
+  "stderr": "",
+  "secs": 0.1033482551574707,
+  "p": "Longest-increasing-subsequence",
+  "l": "ruby",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[2, 4, 5]\n[0, 2, 6, 9, 11, 15]\n",
+  "stderr": "",
+  "secs": 8.654271364212036,
+  "p": "Longest-increasing-subsequence",
+  "l": "kotlin",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "3 4 5\n0 4 6 9 13 15\n",
+  "stderr": "",
+  "secs": 0.04632973670959473,
+  "p": "Longest-increasing-subsequence",
+  "l": "ocaml",
+  "var": "longest-increasing-subsequence-1"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:15:1: error:\n    Parse error: module header, import declaration\n    or top-level declaration expected.\n   |\n15 | lis \u2237 Ord \u03b1 \u21d2 [\u03b1] \u2192 [\u03b1]\n   | ^^^^^^^^^^^^^^^^^^^^^^^\n",
+  "secs": 0.24813103675842285,
+  "p": "Longest-increasing-subsequence",
+  "l": "haskell",
+  "var": "longest-increasing-subsequence-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.4360690116882324,
+  "p": "Longest-increasing-subsequence",
+  "l": "racket",
+  "var": "longest-increasing-subsequence"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+\n|        |  |                    |        |     |\n+  +--+  +  +  +--+--+  +--+  +--+  +  +  +--+  +\n|  |  |  |     |     |  |     |     |  |        |\n+  +  +  +--+--+  +  +  +--+--+  +--+  +--+--+  +\n|  |     |        |  |     |     |     |        |\n+  +  +--+  +--+--+  +--+  +  +--+  +--+  +--+--+\n|  |        |  |     |     |     |  |  |  |     |\n+  +--+--+--+  +  +--+  +--+--+  +  +  +  +--+  +\n|           |     |     |        |  |     |  |  |\n+  +--+--+  +  +--+  +--+  +--+--+  +  +--+  +  +\n|        |  |  |     |     |     |  |        |  |\n+--+  +--+  +  +--+  +  +--+  +  +  +--+  +--+  +\n|     |     |        |        |  |     |  |     |\n+  +--+  +--+--+--+--+--+--+--+  +--+  +--+  +--+\n|     |                             |           |\n+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+--+\n\n\n",
+  "stderr": "",
+  "secs": 0.02357006072998047,
+  "interp": "python3",
+  "p": "Maze-generation",
+  "l": "python",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+\n|           |       |                                                       |   |\n+---+---+   +   +   +---+---+---+---+---+---+---+   +---+---+---+---+---+   +   +\n|       |   |   |                               |   |       |       |   |   |   |\n+   +   +   +   +---+---+---+---+---+---+---+   +   +   +   +   +   +   +   +   +\n|   |       |   |       |                   |   |       |       |   |       |   |\n+   +---+---+   +   +---+   +---+   +---+   +   +---+   +---+---+   +   +---+   +\n|       |       |   |       |       |       |       |   |           |           |\n+---+   +   +---+   +   +---+   +---+---+---+---+   +   +   +---+---+---+---+   +\n|       |       |       |       |               |   |   |                   |   |\n+   +---+---+   +   +---+   +---+   +---+---+   +   +---+---+   +---+---+   +   +\n|       |       |       |       |       |       |           |           |   |   |\n+---+   +   +---+   +---+---+   +   +---+   +   +---+---+   +---+   +---+   +   +\n|       |   |       |       |       |       |       |       |       |       |   |\n+   +---+   +---+---+   +   +---+---+   +---+---+   +   +---+   +---+   +---+   +\n|       |   |           |               |           |   |           |   |       |\n+---+   +   +   +---+---+   +---+---+---+   +---+---+   +---+---+---+   +   +---+\n|   |       |           |   |           |   |           |               |   |   |\n+   +---+---+   +---+   +---+   +---+   +---+   +---+---+   +---+---+---+   +   +\n|                   |               |                       |                   |\n+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 0.9541606903076172,
+  "p": "Maze-generation",
+  "l": "java",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.21220016479492188,
+  "p": "Maze-generation",
+  "l": "javascript",
+  "var": "maze-generation-1"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:1:10: fatal error: windows.h: No such file or directory\n    1 | #include <windows.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\n",
+  "secs": 0.024190425872802734,
+  "p": "Maze-generation",
+  "l": "cpp",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+\n|       |           |   |\n+   +   +   +---+   +   +\n|   |       |   |   |   |\n+   +---+---+   +   +   +\n|   |       |       |   |\n+   +   +   +---+---+   +\n|       |               |\n+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 0.2641777992248535,
+  "p": "Maze-generation",
+  "l": "go",
+  "var": "maze-generation"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0433]: failed to resolve: use of undeclared crate or module `rand`\n --> main.rs:1:5\n  |\n1 | use rand::{rngs::ThreadRng, thread_rng, Rng};\n  |     ^^^^ use of undeclared crate or module `rand`\n\nerror[E0432]: unresolved import `rand`\n --> main.rs:1:5\n  |\n1 | use rand::{rngs::ThreadRng, thread_rng, Rng};\n  |     ^^^^ use of undeclared crate or module `rand`\n\nerror: aborting due to 2 previous errors\n\nSome errors have detailed explanations: E0432, E0433.\nFor more information about an error, try `rustc --explain E0432`.\n",
+  "secs": 0.04616713523864746,
+  "p": "Maze-generation",
+  "l": "rust",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 1.2811267375946045,
+  "p": "Maze-generation",
+  "l": "csharp",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+---+   +---+---+\n|           |           |                 \n+   +---+---+   +---+   +   +   +---+---+\n|   |       |   |   |   |   |           |\n+   +   +   +   +   +   +   +---+---+   +\n|   |   |       |   |       |           |\n+   +   +---+---+   +---+---+   +---+   +\n|   |   |                   |   |   |   |\n+   +   +   +---+---+   +---+   +   +   +\n|   |   |   |           |       |       |\n+   +   +   +   +---+   +   +   +---+---+\n|   |   |   |   |       |   |   |       |\n+   +   +---+   +   +---+   +   +   +   +\n|       |       |   |       |   |   |   |\n+   +---+   +---+   +   +---+---+   +---+\n|   |           |   |               |   |\n+   +---+---+   +   +---+---+---+---+   +\n|   |           |       |               |\n+   +   +---+---+---+   +---+---+   +   +\n|       |                           |   |\n+---+---+---+---+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 0.013839006423950195,
+  "p": "Maze-generation",
+  "l": "php",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+   +---+---+\n|       |           |                       |               |           |       |\n+   +   +   +---+---+   +---+---+   +---+   +   +---+---+   +   +---+---+   +   +\n|   |       |       |       |       |       |       |       |   |       |   |   |\n+   +---+---+   +   +   +---+   +---+---+---+---+   +   +   +   +   +   +---+   +\n|       |       |       |       |           |       |   |   |       |           |\n+---+   +   +---+---+---+   +   +   +---+   +   +---+   +   +---+---+---+---+   +\n|       |       |           |   |   |   |           |   |       |       |       |\n+   +---+---+   +   +---+---+---+   +   +---+---+---+   +---+   +   +   +   +---+\n|               |   |           |       |           |       |       |   |       |\n+---+---+---+---+   +   +---+   +---+   +   +---+   +---+   +---+---+---+---+   +\n|                   |   |   |       |   |   |               |                   |\n+   +---+   +---+---+   +   +   +---+   +   +---+---+---+   +   +---+---+---+---+\n|   |       |           |   |   |       |           |       |               |   |\n+   +---+   +   +---+---+   +   +   +---+---+---+   +---+---+---+---+---+   +   +\n|       |   |               |   |   |           |                           |   |\n+---+   +---+---+   +---+---+   +   +   +---+   +---+---+---+---+---+---+---+   +\n|       |           |           |   |       |               |           |       |\n+   +---+   +---+---+   +---+---+   +---+---+---+---+   +   +   +---+   +---+   +\n|                   |                                   |       |               |\n+---+---+---+---+---+---+---+---+   +---+---+---+---+---+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 0.05435633659362793,
+  "p": "Maze-generation",
+  "l": "ruby",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+\n|   |                   |           |       |                           |       |\n+   +---+---+---+   +   +   +---+   +   +---+   +---+---+   +   +---+---+   +   +\n|                   |       |   |   |       |       |   |   |   |           |   |\n+---+---+---+---+---+---+---+   +   +---+   +---+   +   +   +---+   +---+---+   +\n|                   |           |   |           |       |           |           |\n+---+---+   +   +---+   +   +---+   +   +---+   +---+   +---+---+   +   +---+   +\n|           |   |       |           |   |       |       |       |   |   |   |   |\n+   +---+---+   +   +---+---+---+---+   +---+---+   +---+   +   +---+   +   +   +\n|   |           |       |               |           |       |       |   |   |   |\n+   +---+---+---+---+   +   +---+   +   +   +---+---+   +---+---+   +   +   +   +\n|                       |   |       |   |           |   |       |       |       |\n+   +---+---+---+---+---+   +   +---+   +---+   +---+   +---+   +---+---+   +---+\n|           |               |       |       |   |       |               |   |   |\n+---+---+   +   +---+---+---+---+   +   +---+   +   +---+   +---+   +---+   +   +\n|       |   |           |       |   |   |       |   |           |   |       |   |\n+   +---+   +---+   +---+   +   +   +---+   +---+   +   +---+   +---+   +---+   +\n|       |       |   |       |   |           |       |       |       |   |       |\n+   +   +---+   +---+   +---+   +---+---+---+   +---+---+   +---+   +   +   +   +\n|   |                   |                       |               |           |   |\n+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 9.597949743270874,
+  "p": "Maze-generation",
+  "l": "kotlin",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+\n|       |                                   |                   |               |\n+   +   +   +---+   +---+---+---+---+---+   +   +---+---+---+   +---+   +---+   +\n|   |       |   |                       |   |       |       |       |   |       |\n+   +---+---+   +---+---+---+---+---+   +   +   +   +---+   +---+   +   +---+---+\n|   |               |           |   |   |   |   |       |       |   |   |       |\n+   +   +---+---+   +   +---+   +   +   +   +---+---+   +   +   +   +   +   +   +\n|       |   |       |   |   |   |   |   |       |       |   |   |       |   |   |\n+---+---+   +   +---+   +   +   +   +   +---+   +   +---+   +---+---+   +---+   +\n|       |       |       |           |   |   |       |       |           |   |   |\n+   +---+   +---+   +---+---+---+---+   +   +---+---+   +   +   +---+---+   +   +\n|   |       |       |                   |   |           |                   |   |\n+   +   +---+   +   +   +---+   +---+---+   +   +---+---+---+---+---+---+   +   +\n|   |   |       |   |       |   |       |   |           |           |       |   |\n+   +   +---+---+   +---+   +---+   +   +   +   +---+---+   +---+   +---+---+   +\n|       |       |       |   |       |   |       |       |   |   |       |       |\n+   +---+   +   +---+   +   +   +---+   +   +---+   +   +   +   +---+   +   +---+\n|   |       |   |       |   |       |   |       |   |       |       |   |   |   |\n+   +---+   +   +   +   +   +---+   +   +---+---+   +---+---+---+   +   +   +   +\n|           |       |   |           |                               |           |\n+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 0.07530999183654785,
+  "p": "Maze-generation",
+  "l": "ocaml",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "+---+---+---+---+---+---+---+---+---+---+---+\n|                       |       |           |\n+   +---+   +---+---+---+---+   +   +   +---+\n|   |       |           |       |   |       |\n+   +---+---+   +---+   +   +---+---+---+   +\n|               |   |       |               |\n+   +---+---+---+   +---+---+   +---+---+   +\n|       |                   |           |   |\n+---+   +   +---+---+---+   +---+---+   +---+\n|   |       |           |   |       |       |\n+   +---+---+   +---+   +   +   +   +---+   +\n|               |       |       |       |   |\n+---+   +---+---+---+---+---+---+---+   +   +\n|       |                           |   |   |\n+   +---+   +---+---+---+---+---+   +   +   +\n|                               |           |\n+---+---+---+---+---+---+---+---+---+---+---+\n",
+  "stderr": "",
+  "secs": 0.37432074546813965,
+  "p": "Maze-generation",
+  "l": "haskell",
+  "var": "maze-generation"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.6713767051696777,
+  "p": "Maze-generation",
+  "l": "racket",
+  "var": "maze-generation-1"
+ },
+ {
+  "status": "timeout",
+  "rc": "timeout",
+  "stdout": "",
+  "stderr": "",
+  "secs": 20.021276473999023,
+  "interp": "python2",
+  "p": "Monte-Carlo-methods",
+  "l": "python",
+  "var": "monte-carlo-methods-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "3.1688\n3.13508\n3.141956\n3.1411428\n3.14145076\n",
+  "stderr": "",
+  "secs": 16.614498138427734,
+  "p": "Monte-Carlo-methods",
+  "l": "java",
+  "var": "monte-carlo-methods-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1000 samples: 3.184\n10000 samples: 3.1276\n100000 samples: 3.14152\n1000000 samples: 3.141444\n10000000 samples: 3.1415376\n",
+  "stderr": "",
+  "secs": 2.0128026008605957,
+  "p": "Monte-Carlo-methods",
+  "l": "javascript",
+  "var": "monte-carlo-methods-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:3:10: fatal error: print: No such file or directory\n    3 | #include <print>\n      |          ^~~~~~~\ncompilation terminated.\n",
+  "secs": 0.16125226020812988,
+  "p": "Monte-Carlo-methods",
+  "l": "cpp",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.go:8:2: no required module provides package golang.org/x/exp/rand: go.mod file not found in current directory or any parent directory; see 'go help modules'\n",
+  "secs": 0.04078054428100586,
+  "p": "Monte-Carlo-methods",
+  "l": "go",
+  "var": "monte-carlo-methods-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0463]: can't find crate for `rand`\n --> main.rs:1:1\n  |\n1 | extern crate rand;\n  | ^^^^^^^^^^^^^^^^^^ can't find crate\n\nerror: aborting due to previous error\n\nFor more information about this error, try `rustc --explain E0463`.\n",
+  "secs": 0.05905556678771973,
+  "p": "Monte-Carlo-methods",
+  "l": "rust",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "     10,000:3.1556\n    100,000:3.14332\n  1,000,000:3.137288\n 10,000,000:3.14146\n100,000,000:3.14123816\n",
+  "stderr": "",
+  "secs": 13.136336088180542,
+  "p": "Monte-Carlo-methods",
+  "l": "csharp",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "<?\n$loop = 1000000;\n$count = 0;\nfor ($i=0; $i<$loop; $i++) {\n  $x = rand() / getrandmax();\n  $y = rand() / getrandmax();\n  if(($x*$x) + ($y*$y)<=1) $count++;\n}\necho \"loop=\".number_format($loop).\", count=\".number_format($count).\", pi=\".($count/$loop*4);\n?>\n ?>\n",
+  "stderr": "",
+  "secs": 0.02029585838317871,
+  "p": "Monte-Carlo-methods",
+  "l": "php",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "    1000 samples: PI = 3.156\n   10000 samples: PI = 3.1352\n  100000 samples: PI = 3.14852\n 1000000 samples: PI = 3.142432\n10000000 samples: PI = 3.1416456\n",
+  "stderr": "",
+  "secs": 2.9684886932373047,
+  "p": "Monte-Carlo-methods",
+  "l": "ruby",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Iterations -> Approx Pi  -> Error%\n----------    ----------    ------\n     1000  -> 3.18000000 -> 1.2225\n    10000  -> 3.13880000 -> 0.0889\n   100000  -> 3.13556000 -> 0.1920\n  1000000  -> 3.14259200 -> 0.0318\n 10000000  -> 3.14079720 -> 0.0253\n100000000  -> 3.14171024 -> 0.0037\n",
+  "stderr": "",
+  "secs": 13.667353868484497,
+  "p": "Monte-Carlo-methods",
+  "l": "kotlin",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.02171182632446289,
+  "p": "Monte-Carlo-methods",
+  "l": "ocaml",
+  "var": "monte-carlo-methods"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "3.232\n3.1528\n3.14008\n3.139092\n",
+  "stderr": "",
+  "secs": 3.021890163421631,
+  "p": "Monte-Carlo-methods",
+  "l": "haskell",
+  "var": "monte-carlo-methods-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1000000 samples of 10000000: 785230 passed -> 78523/25000\n2000000 samples of 10000000: 1571152 passed -> 98197/31250\n3000000 samples of 10000000: 2356463 passed -> 2356463/750000\n4000000 samples of 10000000: 3142053 passed -> 3142053/1000000\n5000000 samples of 10000000: 3927001 passed -> 3927001/1250000\n6000000 samples of 10000000: 4712693 passed -> 4712693/1500000\n7000000 samples of 10000000: 5497824 passed -> 343614/109375\n8000000 samples of 10000000: 6282696 passed -> 785337/250000\n9000000 samples of 10000000: 7068707 passed -> 7068707/2250000\nexact = 7854449/2500000\ninexact = 3.1417796\n(pi - guess) = -0.00018694641020688962\n",
+  "stderr": "",
+  "secs": 2.4277145862579346,
+  "p": "Monte-Carlo-methods",
+  "l": "racket",
+  "var": "monte-carlo-methods-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[(1, 1), (2, 5), (3, 8), (4, 6), (5, 3), (6, 7), (7, 2), (8, 4)]\n",
+  "stderr": "",
+  "secs": 0.012508392333984375,
+  "interp": "python3",
+  "p": "N-queens-problem",
+  "l": "python",
+  "var": "n-queens-problem-4"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\n\nSolution 1\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|_|Q|_|_|\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n\n\nSolution 2\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n\n\nSolution 3\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|Q|_|_|_|_|_|\n\n\nSolution 4\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|Q|_|_|_|_|_|\n\n\nSolution 5\n|_|Q|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|Q|_|_|_|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|_|Q|_|_|_|\n\n\nSolution 6\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|Q|_|_|_|_|\n\n\nSolution 7\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|_|Q|_|_|\n|_|_|Q|_|_|_|_|_|\n\n\nSolution 8\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n\n\nSolution 9\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|Q|_|_|_|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|_|Q|_|_|_|\n\n\nSolution 10\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|Q|_|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n\n\nSolution 11\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|_|Q|_|_|_|_|_|\n\n\nSolution 12\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|_|Q|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n\n\nSolution 13\n|_|_|Q|_|_|_|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n\n\nSolution 14\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n\n\nSolution 15\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|_|Q|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|Q|_|_|_|_|_|_|_|\n\n\nSolution 16\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|_|Q|_|_|\n\n\nSolution 17\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|Q|_|_|_|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n\n\nSolution 18\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|Q|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|_|_|_|Q|_|_|_|_|\n\n\nSolution 19\n|_|_|Q|_|_|_|_|_|\n|_|_|_|_|_|Q|_|_|\n|_|Q|_|_|_|_|_|_|\n|_|_|_|_|_|_|Q|_|\n|Q|_|_|_|_|_|_|_|\n|_|_|_|Q|_|_|_|_|\n|_|_|_|_|_|_|_|Q|\n|_|_|_|_|Q|_|_|_|\n\n\nSolut",
+  "stderr": "",
+  "secs": 0.7866072654724121,
+  "p": "N-queens-problem",
+  "l": "java",
+  "var": "n-queens-problem"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": ".......  .......  .......  .......  \u265b......  \u265b......  \u265b......  \u265b......  \u265b......  \u265b......\n.\u265b.....  ..\u265b....  ...\u265b...  ....\u265b..  ..\u265b....  ..\u265b....  ...\u265b...  ...\u265b...  ...\u265b...  ....\u265b..\n...\u265b...  .....\u265b.  \u265b......  ..\u265b....  .......  ....\u265b..  .......  .\u265b.....  .....\u265b.  .\u265b.....\n.....\u265b.  .\u265b.....  ....\u265b..  \u265b......  .....\u265b.  .......  ..\u265b....  .......  ..\u265b....  .....\u265b.\n\u265b......  ....\u265b..  .\u265b.....  .....\u265b.  ...\u265b...  .\u265b.....  .....\u265b.  .....\u265b.  .......  ..\u265b....\n..\u265b....  \u265b......  .....\u265b.  ...\u265b...  .\u265b.....  ...\u265b...  .\u265b.....  ..\u265b....  .\u265b.....  .......\n....\u265b..  ...\u265b...  ..\u265b....  .\u265b.....  ....\u265b..  .....\u265b.  ....\u265b..  ....\u265b..  ....\u265b..  ...\u265b...\n\n\u265b......  .\u265b.....  .\u265b.....  .\u265b.....  .\u265b.....  .\u265b.....  .\u265b.....  ..\u265b....  ..\u265b....  ..\u265b....\n.....\u265b.  .......  .......  ...\u265b...  ....\u265b..  .....\u265b.  .....\u265b.  .......  .......  \u265b......\n...\u265b...  ....\u265b..  ....\u265b..  .....\u265b.  \u265b......  \u265b......  ..\u265b....  .\u265b.....  ...\u265b...  .....\u265b.\n.\u265b.....  \u265b......  ..\u265b....  \u265b......  ...\u265b...  ..\u265b....  .......  ....\u265b..  \u265b......  ...\u265b...\n.......  ...\u265b...  \u265b......  ..\u265b....  .......  ....\u265b..  ...\u265b...  \u265b......  ....\u265b..  .\u265b.....\n....\u265b..  .....\u265b.  .....\u265b.  ....\u265b..  ..\u265b....  .......  \u265b......  .....\u265b.  .\u265b.....  .......\n..\u265b....  ..\u265b....  ...\u265b...  .......  .....\u265b.  ...\u265b...  ....\u265b..  ...\u265b...  .....\u265b.  ....\u265b..\n\n..\u265b....  ..\u265b....  ..\u265b....  ...\u265b...  ...\u265b...  ...\u265b...  ...\u265b...  ...\u265b...  ...\u265b...  ....\u265b..\n....\u265b..  .....\u265b.  .....\u265b.  .......  .......  \u265b......  .\u265b.....  .....\u265b.  .....\u265b.  .......\n.......  .\u265b.....  ...\u265b...  ..\u265b....  ....\u265b..  ....\u265b..  .......  \u265b......  \u265b......  .\u265b.....\n.\u265b.....  ....\u265b..  \u265b......  .....\u265b.  ..\u265b....  .\u265b.....  ....\u265b..  ..\u265b....  ....\u265b..  ...\u265b...\n...\u265b...  \u265b......  ....\u265b..  .\u265b.....  \u265b......  .....\u265b.  ..\u265b....  ....\u265b..  .\u265b.....  .....\u265b.\n.....\u265b.  ...\u265b...  .......  ....\u265b..  .....\u265b.  ..\u265b....  \u265b......  .......  .......  \u265b......\n\u265b......  .......  .\u265b.....  \u265b......  .\u265b.....  .......  .....\u265b.  .\u265b.....  ..\u265b....  ..\u265b....\n\n....\u265b..  ....\u265b..  ....\u265b..  ....\u265b..  ....\u265b..  ....\u265b..  .....\u265b.  .....\u265b.  .....\u265b.  .....\u265b.\n\u265b......  .\u265b.....  .\u265b.....  .\u265b.....  ..\u265b....  ..\u265b....  \u265b......  .\u265b.....  ..\u265b....  ...\u265b...\n...\u265b...  .......  ...\u265b...  .....\u265b.  \u265b......  .....\u265b.  ..\u265b....  ....\u265b..  .......  .\u265b.....\n.......  ..\u265b....  .....\u265b.  ..\u265b....  .....\u265b.  .......  ....\u265b..  \u265b......  ...\u265b...  .......\n..\u265b....  .....\u265b.  .......  .......  ...\u265b...  .\u265b.....  .......  ...\u265b...  \u265b......  ....\u265b..\n.....\u265b.  ...\u265b...  ..\u265b....  ...\u265b...  .\u265b.....  ...\u265b...  .\u265b.....  .......  ....\u265b..  ..\u265b....\n.\u265b.....  \u265b......  \u265b......  \u265b......  .......  \u265b......  ...\u265b...  ..\u265b....  .\u265b.....  \u265b......\n",
+  "stderr": "",
+  "secs": 0.11242485046386719,
+  "p": "N-queens-problem",
+  "l": "javascript",
+  "var": "n-queens-problem-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp:1:10: fatal error: windows.h: No such file or directory\n    1 | #include <windows.h>\n      |          ^~~~~~~~~~~\ncompilation terminated.\n",
+  "secs": 0.007615804672241211,
+  "p": "N-queens-problem",
+  "l": "cpp",
+  "var": "n-queens-problem-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "0,0 1,6 2,4 3,7 4,1 5,3 6,5 7,2\n \u2655  .  .  .  .  .  .  . \n .  .  .  .  .  .  \u2655  . \n .  .  .  .  \u2655  .  .  . \n .  .  .  .  .  .  .  \u2655 \n .  \u2655  .  .  .  .  .  . \n .  .  .  \u2655  .  .  .  . \n .  .  .  .  .  \u2655  .  . \n .  .  \u2655  .  .  .  .  . \n",
+  "stderr": "",
+  "secs": 0.17977213859558105,
+  "p": "N-queens-problem",
+  "l": "go",
+  "var": "n-queens-problem-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0463]: can't find crate for `itertools`\n --> main.rs:1:1\n  |\n1 | extern crate itertools;\n  | ^^^^^^^^^^^^^^^^^^^^^^^ can't find crate\n\nerror[E0599]: no method named `permutations` found for struct `std::ops::Range` in the current scope\n --> main.rs:8:31\n  |\n8 |     let permutations = (0..N).permutations(N);\n  |                               ^^^^^^^^^^^^ method not found in `Range<usize>`\n\nerror: aborting due to 2 previous errors\n\nSome errors have detailed explanations: E0463, E0599.\nFor more information about an error, try `rustc --explain E0463`.\n",
+  "secs": 0.04835247993469238,
+  "p": "N-queens-problem",
+  "l": "rust",
+  "var": "n-queens-problem-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "8-queens has 92 solutions\nPosition is row, value is column:-\nFirst Solution: 0 4 7 5 2 6 1 3\n",
+  "stderr": "",
+  "secs": 1.6666202545166016,
+  "p": "N-queens-problem",
+  "l": "csharp",
+  "var": "n-queens-problem-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "<html>\n<head>\n<title>\nn x n Queen solving program\n</title>\n</head>\n<body>\n<h1>n x n Queen solving program</h1><form name=\"input\" action=\"index.php\" method=\"post\">\n&nbsp&nbsp&nbsp&nbspNumber of columns/rows <select name=\"boardX\" />\n<option value=\"1\">One</option>\n<option value=\"2\">Two</option>\n<option value=\"3\">Three</option>\n<option value=\"4\" >Four</option>\n<option value=\"5\">Five</option>\n<option value=\"6\">Six</option>\n<option value=\"7\">Seven</option>\n<option value=\"8\" selected=\"selected\">Eight</option>\n<option value=\"9\">Nine</option>\n<option value=\"10\">Ten</option>\n</select>\n    <input type=\"hidden\" name=\"process\" value=\"yes\" />\n&nbsp<input type=\"submit\" value=\"Process\" />\n</form>\n</body>\n</html>\n",
+  "stderr": "PHP Warning:  Undefined array key \"boardX\" in /tmp/hc_sskcnst4/main.php on line 11\nPHP Warning:  Undefined array key \"boardX\" in /tmp/hc_sskcnst4/main.php on line 12\n",
+  "secs": 0.013244867324829102,
+  "p": "N-queens-problem",
+  "l": "php",
+  "var": "n-queens-problem-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "n=1\nQ\n\nn=2\nno solutions for n=2\n\n\nn=3\nno solutions for n=3\n\n\nn=4\n. Q . .\n. . . Q\nQ . . .\n. . Q .\n\nn=5\n. Q . . .\n. . . Q .\nQ . . . .\n. . Q . .\n. . . . Q\n\nn=6\n. Q . . . .\n. . . Q . .\n. . . . . Q\nQ . . . . .\n. . Q . . .\n. . . . Q .\n\nn=7\n. Q . . . . .\n. . . Q . . .\n. . . . . Q .\nQ . . . . . .\n. . Q . . . .\n. . . . Q . .\n. . . . . . Q\n\nn=8\n. Q . . . . . .\n. . . Q . . . .\n. . . . . Q . .\n. . . . . . . Q\n. . Q . . . . .\nQ . . . . . . .\n. . . . . . Q .\n. . . . Q . . .\n\nn=9\n. Q . . . . . . .\n. . . Q . . . . .\n. . . . . Q . . .\n. . . . . . . Q .\n. . . . Q . . . .\n. . . . . . Q . .\n. . . . . . . . Q\nQ . . . . . . . .\n. . Q . . . . . .\n\nn=10\n. Q . . . . . . . .\n. . . Q . . . . . .\n. . . . . Q . . . .\n. . . . . . . Q . .\n. . . . . . . . . Q\nQ . . . . . . . . .\n. . Q . . . . . . .\n. . . . Q . . . . .\n. . . . . . Q . . .\n. . . . . . . . Q .\n\nn=11\n. Q . . . . . . . . .\n. . . Q . . . . . . .\n. . . . . Q . . . . .\n. . . . . . . Q . . .\n. . . . . . . . . Q .\nQ . . . . . . . . . .\n. . Q . . . . . . . .\n. . . . Q . . . . . .\n. . . . . . Q . . . .\n. . . . . . . . Q . .\n. . . . . . . . . . Q\n\nn=12\n. Q . . . . . . . . . .\n. . . Q . . . . . . . .\n. . . . . Q . . . . . .\n. . . . . . . Q . . . .\n. . . . . . . . . Q . .\n. . . . . . . . . . . Q\nQ . . . . . . . . . . .\n. . Q . . . . . . . . .\n. . . . Q . . . . . . .\n. . . . . . Q . . . . .\n. . . . . . . . Q . . .\n. . . . . . . . . . Q .\n\nn=13\n. Q . . . . . . . . . . .\n. . . Q . . . . . . . . .\n. . . . . Q . . . . . . .\n. . . . . . . Q . . . . .\n. . . . . . . . . Q . . .\n. . . . . . . . . . . Q .\nQ . . . . . . . . . . . .\n. . Q . . . . . . . . . .\n. . . . Q . . . . . . . .\n. . . . . . Q . . . . . .\n. . . . . . . . Q . . . .\n. . . . . . . . . . Q . .\n. . . . . . . . . . . . Q\n\nn=14\n. Q . . . . . . . . . . . .\n. . . Q . . . . . . . . . .\n. . . . . Q . . . . . . . .\n. . . . . . . Q . . . . . .\n. . . . . . . . . Q . . . .\n. . . . . . . . . . . Q . .\n. . . . . . . . . . . . . Q\n. . Q . . . . . . . . . . .\nQ . . . . . . . . . . . . .\n. . . . . . Q . . . . . . .\n. . . . . . . . Q . . . . .\n. . . . . . . . . . Q . . .\n. . . . . . . . . . . . Q .\n. . . . Q . . . . . . . . .\n\nn=15\n. Q . . . . . . . . . . . . .\n. . . Q . . . . . . . . . . .\n. . . . . Q . . . . . . . . .\n. . . . . . . Q . . . . . . .\n. . . . . . . . . Q . . . . .\n. . . . . . . . . . . Q . . .\n. . . . . . . . . . . . . Q .\n. . . . Q . . . . . . . . . .\n. . . . . . Q . . . . . . . .\n. . . . . . . . Q . . . . . .\n. . . . . . . . . . Q . . . .\n. . . . . . . . . . . . Q . .\n. . . . . . . . . . . . . . Q\nQ . . . . . . . . . . . . . .\n. . Q . . . . . . . . . . . .\n\n",
+  "stderr": "",
+  "secs": 0.05104875564575195,
+  "p": "N-queens-problem",
+  "l": "ruby",
+  "var": "n-queens-problem-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "For a 1 x 1 board:\n  Solutions = 1\n  First is [0]\n\nFor a 2 x 2 board:\n  Solutions = 0\n\nFor a 3 x 3 board:\n  Solutions = 0\n\nFor a 4 x 4 board:\n  Solutions = 2\n  First is [1, 3, 0, 2]\n\nFor a 5 x 5 board:\n  Solutions = 10\n  First is [0, 2, 4, 1, 3]\n\nFor a 6 x 6 board:\n  Solutions = 4\n  First is [1, 3, 5, 0, 2, 4]\n\nFor a 7 x 7 board:\n  Solutions = 40\n  First is [0, 2, 4, 6, 1, 3, 5]\n\nFor a 8 x 8 board:\n  Solutions = 92\n  First is [0, 4, 7, 5, 2, 6, 1, 3]\n\nFor a 9 x 9 board:\n  Solutions = 352\n  First is [0, 2, 5, 7, 1, 3, 8, 6, 4]\n\nFor a 10 x 10 board:\n  Solutions = 724\n  First is [0, 2, 5, 7, 9, 4, 8, 1, 3, 6]\n\nFor a 11 x 11 board:\n  Solutions = 2680\n  First is [0, 2, 4, 6, 8, 10, 1, 3, 5, 7, 9]\n\nFor a 12 x 12 board:\n  Solutions = 14200\n  First is [0, 2, 4, 7, 9, 11, 5, 10, 1, 6, 8, 3]\n\nFor a 13 x 13 board:\n  Solutions = 73712\n  First is [0, 2, 4, 1, 8, 11, 9, 12, 3, 5, 7, 10, 6]\n\nFor a 14 x 14 board:\n  Solutions = 365596\n  First is [0, 2, 4, 6, 11, 9, 12, 3, 13, 8, 1, 5, 7, 10]\n\n",
+  "stderr": "",
+  "secs": 13.429367065429688,
+  "p": "N-queens-problem",
+  "l": "kotlin",
+  "var": "n-queens-problem"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 2,
+  "stdout": "",
+  "stderr": "File \"./main.ml\", line 1, characters 5-11:\n1 | open Facile\n         ^^^^^^\nError: Unbound module Facile\n",
+  "secs": 0.02342391014099121,
+  "p": "N-queens-problem",
+  "l": "ocaml",
+  "var": "n-queens-problem-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "....Q.\n..Q...\nQ.....\n.....Q\n...Q..\n.Q....\n\n...Q..\nQ.....\n....Q.\n.Q....\n.....Q\n..Q...\n\n..Q...\n.....Q\n.Q....\n....Q.\nQ.....\n...Q..\n\n.Q....\n...Q..\n.....Q\nQ.....\n..Q...\n....Q.\n\n",
+  "stderr": "",
+  "secs": 0.15787625312805176,
+  "p": "N-queens-problem",
+  "l": "haskell",
+  "var": "n-queens-problem-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "(list (Q 3 7) (Q 1 6) (Q 6 5) (Q 2 4) (Q 5 3) (Q 7 2) (Q 4 1) (Q 0 0))\n",
+  "stderr": "",
+  "secs": 0.4296290874481201,
+  "p": "N-queens-problem",
+  "l": "racket",
+  "var": "n-queens-problem-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "   0  0  0\n   1  1  1\n   2  2  2\n   3  3  3\n   4  4  4\n   5  5  5\n   6  6  6\n   7  7  7\n  10  8  8\n  11  9  9\n  12 10  A\n  13 11  B\n  14 12  C\n  15 13  D\n  16 14  E\n  17 15  F\n  20 16 10\n  21 17 11\n  22 18 12\n  23 19 13\n  24 20 14\n  25 21 15\n  26 22 16\n  27 23 17\n  30 24 18\n  31 25 19\n  32 26 1A\n  33 27 1B\n  34 28 1C\n  35 29 1D\n  36 30 1E\n  37 31 1F\n  40 32 20\n  41 33 21\n",
+  "stderr": "",
+  "secs": 0.008111238479614258,
+  "interp": "python2",
+  "p": "Non-decimal-radices-Output",
+  "l": "python",
+  "var": "non-decimal-radices-output-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static void main(String args[]){\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.5878653526306152,
+  "p": "Non-decimal-radices-Output",
+  "l": "java",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_4i7e2s4q/main.js:5\n  print(row.join(\", \"));\n  ^\n\nReferenceError: print is not defined\n    at Object.<anonymous> (/tmp/hc_4i7e2s4q/main.js:5:3)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.10776329040527344,
+  "p": "Non-decimal-radices-Output",
+  "l": "javascript",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "     0      0      0\n     1      1      1\n     2      2      2\n     3      3      3\n     4      4      4\n     5      5      5\n     6      6      6\n     7      7      7\n     8      8     10\n     9      9     11\n    10      a     12\n    11      b     13\n    12      c     14\n    13      d     15\n    14      e     16\n    15      f     17\n    16     10     20\n    17     11     21\n    18     12     22\n    19     13     23\n    20     14     24\n    21     15     25\n    22     16     26\n    23     17     27\n    24     18     30\n    25     19     31\n    26     1a     32\n    27     1b     33\n    28     1c     34\n    29     1d     35\n    30     1e     36\n    31     1f     37\n    32     20     40\n    33     21     41\n",
+  "stderr": "",
+  "secs": 0.40100574493408203,
+  "p": "Non-decimal-radices-Output",
+  "l": "cpp",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1101\n15\n13\nd\n1101\n15\n13\nd\n3c2\n",
+  "stderr": "",
+  "secs": 0.2711489200592041,
+  "p": "Non-decimal-radices-Output",
+  "l": "go",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Binary: 11011110101011011011111011101111\nBinary with 0b prefix: 0b11011110101011011011111011101111\nOctal: 33653337357\nOctal with 0o prefix: 0o33653337357\nDecimal: 3735928559\nLowercase hexadecimal: deadbeef\nLowercase hexadecimal with 0x prefix: 0xdeadbeef\nUppercase hexadecimal: DEADBEEF\nUppercase hexadecimal with 0x prefix: 0xDEADBEEF\n",
+  "stderr": "",
+  "secs": 0.25572872161865234,
+  "p": "Non-decimal-radices-Output",
+  "l": "rust",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "runtime_error",
+  "rc": -6,
+  "stdout": "Decimal: 0, Binary: 0, Octal: 0, Hexadecimal: 0\nDecimal: 1, Binary: 1, Octal: 1, Hexadecimal: 1\nDecimal: 2, Binary: 10, Octal: 2, Hexadecimal: 2\nDecimal: 3, Binary: 11, Octal: 3, Hexadecimal: 3\nDecimal: 4, Binary: 100, Octal: 4, Hexadecimal: 4\nDecimal: 5, Binary: 101, Octal: 5, Hexadecimal: 5\nDecimal: 6, Binary: 110, Octal: 6, Hexadecimal: 6\nDecimal: 7, Binary: 111, Octal: 7, Hexadecimal: 7\nDecimal: 8, Binary: 1000, Octal: 10, Hexadecimal: 8\nDecimal: 9, Binary: 1001, Octal: 11, Hexadecimal: 9\nDecimal: 10, Binary: 1010, Octal: 12, Hexadecimal: a\nDecimal: 11, Binary: 1011, Octal: 13, Hexadecimal: b\nDecimal: 12, Binary: 1100, Octal: 14, Hexadecimal: c\nDecimal: 13, Binary: 1101, Octal: 15, Hexadecimal: d\nDecimal: 14, Binary: 1110, Octal: 16, Hexadecimal: e\nDecimal: 15, Binary: 1111, Octal: 17, Hexadecimal: f\nDecimal: 16, Binary: 10000, Octal: 20, Hexadecimal: 10\nDecimal: 17, Binary: 10001, Octal: 21, Hexadecimal: 11\nDecimal: 18, Binary: 10010, Octal: 22, Hexadecimal: 12\nDecimal: 19, Binary: 10011, Octal: 23, Hexadecimal: 13\nDecimal: 20, Binary: 10100, Octal: 24, Hexadecimal: 14\nDecimal: 21, Binary: 10101, Octal: 25, Hexadecimal: 15\nDecimal: 22, Binary: 10110, Octal: 26, Hexadecimal: 16\nDecimal: 23, Binary: 10111, Octal: 27, Hexadecimal: 17\nDecimal: 24, Binary: 11000, Octal: 30, Hexadecimal: 18\nDecimal: 25, Binary: 11001, Octal: 31, Hexadecimal: 19\nDecimal: 26, Binary: 11010, Octal: 32, Hexadecimal: 1a\nDecimal: 27, Binary: 11011, Octal: 33, Hexadecimal: 1b\nDecimal: 28, Binary: 11100, Octal: 34, Hexadecimal: 1c\nDecimal: 29, Binary: 11101, Octal: 35, Hexadecimal: 1d\nDecimal: 30, Binary: 11110, Octal: 36, Hexadecimal: 1e\nDecimal: 31, Binary: 11111, Octal: 37, Hexadecimal: 1f\nDecimal: 32, Binary: 100000, Octal: 40, Hexadecimal: 20\nDecimal: 33, Binary: 100001, Octal: 41, Hexadecimal: 21\nDecimal: 34, Binary: 100010, Octal: 42, Hexadecimal: 22\nDecimal: 35, Binary: 100011, Octal: 43, Hexadecimal: 23\nDecimal: 36, Binary: 100100, Octal: 44, Hexadecimal: 24\nDecimal: 37, Binary: 100101, Octal: 45, Hexadecimal: 25\nDecimal: 38, Binary: 100110, Octal: 46, Hexadecimal: 26\nDecimal: 39, Binary: 100111, Octal: 47, Hexadecimal: 27\nDecimal: 40, Binary: 101000, Octal: 50, Hexadecimal: 28\nDecimal: 41, Binary: 101001, Octal: 51, Hexadecimal: 29\n",
+  "stderr": "Unhandled exception. System.InvalidOperationException: Cannot read keys when either application does not have a console or when console input has been redirected. Try Console.Read.\n   at System.ConsolePal.ReadKey(Boolean intercept)\n   at NonDecimalRadicesOutput.Program.Main(String[] args) in /tmp/hc_bixe5yv_/app/Program.cs:line 25\n",
+  "secs": 1.2188165187835693,
+  "p": "Non-decimal-radices-Output",
+  "l": "csharp",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "0\t0\t0\t0\n1\t1\t1\t1\n10\t2\t2\t2\n11\t3\t3\t3\n100\t4\t4\t4\n101\t5\t5\t5\n110\t6\t6\t6\n111\t7\t7\t7\n1000\t10\t8\t8\n1001\t11\t9\t9\n1010\t12\t10\ta\n1011\t13\t11\tb\n1100\t14\t12\tc\n1101\t15\t13\td\n1110\t16\t14\te\n1111\t17\t15\tf\n10000\t20\t16\t10\n10001\t21\t17\t11\n10010\t22\t18\t12\n10011\t23\t19\t13\n10100\t24\t20\t14\n10101\t25\t21\t15\n10110\t26\t22\t16\n10111\t27\t23\t17\n11000\t30\t24\t18\n11001\t31\t25\t19\n11010\t32\t26\t1a\n11011\t33\t27\t1b\n11100\t34\t28\t1c\n11101\t35\t29\t1d\n11110\t36\t30\t1e\n11111\t37\t31\t1f\n100000\t40\t32\t20\n100001\t41\t33\t21\n",
+  "stderr": "",
+  "secs": 0.020644187927246094,
+  "p": "Non-decimal-radices-Output",
+  "l": "php",
+  "var": "non-decimal-radices-output-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "      0   0  0  0\n      1   1  1  1\n     10   2  2  2\n     11   3  3  3\n    100   4  4  4\n    101   5  5  5\n    110   6  6  6\n    111   7  7  7\n   1000  10  8  8\n   1001  11  9  9\n   1010  12 10  A\n   1011  13 11  B\n   1100  14 12  C\n   1101  15 13  D\n   1110  16 14  E\n   1111  17 15  F\n  10000  20 16 10\n  10001  21 17 11\n  10010  22 18 12\n  10011  23 19 13\n  10100  24 20 14\n  10101  25 21 15\n  10110  26 22 16\n  10111  27 23 17\n  11000  30 24 18\n  11001  31 25 19\n  11010  32 26 1A\n  11011  33 27 1B\n  11100  34 28 1C\n  11101  35 29 1D\n  11110  36 30 1E\n  11111  37 31 1F\n 100000  40 32 20\n 100001  41 33 21\n\n 100.to_s(2) => 1100100\n 100.to_s(8) => 144\n 100.to_s(10) => 100\n 100.to_s(16) => 64\n 100.to_s(36) => 2s\n",
+  "stderr": "",
+  "secs": 0.08546233177185059,
+  "p": "Non-decimal-radices-Output",
+  "l": "ruby",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "     2     8    10    16    19    36\n------------------------------------\n     0     0     0     0     0     0\n     1     1     1     1     1     1\n    10     2     2     2     2     2\n    11     3     3     3     3     3\n   100     4     4     4     4     4\n   101     5     5     5     5     5\n   110     6     6     6     6     6\n   111     7     7     7     7     7\n  1000    10     8     8     8     8\n  1001    11     9     9     9     9\n  1010    12    10     a     a     a\n  1011    13    11     b     b     b\n  1100    14    12     c     c     c\n  1101    15    13     d     d     d\n  1110    16    14     e     e     e\n  1111    17    15     f     f     f\n 10000    20    16    10     g     g\n 10001    21    17    11     h     h\n 10010    22    18    12     i     i\n 10011    23    19    13    10     j\n 10100    24    20    14    11     k\n 10101    25    21    15    12     l\n 10110    26    22    16    13     m\n 10111    27    23    17    14     n\n 11000    30    24    18    15     o\n 11001    31    25    19    16     p\n 11010    32    26    1a    17     q\n 11011    33    27    1b    18     r\n 11100    34    28    1c    19     s\n 11101    35    29    1d    1a     t\n 11110    36    30    1e    1b     u\n 11111    37    31    1f    1c     v\n100000    40    32    20    1d     w\n100001    41    33    21    1e     x\n100010    42    34    22    1f     y\n100011    43    35    23    1g     z\n",
+  "stderr": "",
+  "secs": 6.942772626876831,
+  "p": "Non-decimal-radices-Output",
+  "l": "kotlin",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "   0  0  0\n   1  1  1\n   2  2  2\n   3  3  3\n   4  4  4\n   5  5  5\n   6  6  6\n   7  7  7\n  10  8  8\n  11  9  9\n  12 10  A\n  13 11  B\n  14 12  C\n  15 13  D\n  16 14  E\n  17 15  F\n  20 16 10\n  21 17 11\n  22 18 12\n  23 19 13\n  24 20 14\n  25 21 15\n  26 22 16\n  27 23 17\n  30 24 18\n  31 25 19\n  32 26 1A\n  33 27 1B\n  34 28 1C\n  35 29 1D\n  36 30 1E\n  37 31 1F\n  40 32 20\n  41 33 21\n",
+  "stderr": "",
+  "secs": 0.025862693786621094,
+  "p": "Non-decimal-radices-Output",
+  "l": "ocaml",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": " 0 0 0\n 1 1 1\n 2 2 2\n 3 3 3\n 4 4 4\n 5 5 5\n 6 6 6\n 7 7 7\n 10 8 8\n 11 9 9\n 12 10 a\n 13 11 b\n 14 12 c\n 15 13 d\n 16 14 e\n 17 15 f\n 20 16 10\n 21 17 11\n 22 18 12\n 23 19 13\n 24 20 14\n 25 21 15\n 26 22 16\n 27 23 17\n 30 24 18\n 31 25 19\n 32 26 1a\n 33 27 1b\n 34 28 1c\n 35 29 1d\n 36 30 1e\n 37 31 1f\n 40 32 20\n 41 33 21\n",
+  "stderr": "",
+  "secs": 0.13335704803466797,
+  "p": "Non-decimal-radices-Output",
+  "l": "haskell",
+  "var": "non-decimal-radices-output-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'(\"1111011\" \"173\" \"123\" \"7b\")\n'(\"1111011\" \"11120\" \"1323\" \"443\" \"323\" \"234\" \"173\" \"146\" \"123\" \"102\" \"a3\" \"96\" \"8b\" \"83\" \"7b\" \"74\" \"6f\" \"69\" \"63\" \"5i\" \"5d\" \"58\" \"53\" \"4n\" \"4j\" \"4f\" \"4b\" \"47\" \"43\" \"3u\" \"3r\" \"3o\" \"3l\" \"3i\" \"3f\")\n",
+  "stderr": "",
+  "secs": 0.445284366607666,
+  "p": "Non-decimal-radices-Output",
+  "l": "racket",
+  "var": "non-decimal-radices-output"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"main.py\", line 8, in <module>\n    for ispal in is_palindrome, is_palindrome_r, is_palindrome_r2:\nNameError: name 'is_palindrome' is not defined\n",
+  "secs": 0.01723170280456543,
+  "interp": "python2",
+  "p": "Palindrome-detection",
+  "l": "python",
+  "var": "palindrome-detection-5"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static boolean rPali(String testMe){\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.6955671310424805,
+  "p": "Palindrome-detection",
+  "l": "java",
+  "var": "palindrome-detection-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "true\n",
+  "stderr": "",
+  "secs": 0.12919139862060547,
+  "p": "Palindrome-detection",
+  "l": "javascript",
+  "var": "palindrome-detection-1"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':\n(.text+0x1b): undefined reference to `main'\ncollect2: error: ld returned 1 exit status\n",
+  "secs": 0.40122389793395996,
+  "p": "Palindrome-detection",
+  "l": "cpp",
+  "var": "palindrome-detection-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.go:1:1: expected 'package', found 'func'\n",
+  "secs": 0.007392406463623047,
+  "p": "Palindrome-detection",
+  "l": "go",
+  "var": "palindrome-detection-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'': true\n'a': true\n'ada': true\n'adad': false\n'ingirumimusnocteetconsumimurigni': true\n'\u4eba\u4eba\u70ba\u6211,\u6211\u70ba\u4eba\u4eba': true\n'\u042f \u0438\u0434\u0443 \u0441 \u043c\u0435\u0447\u0435\u043c, \u0441\u0443\u0434\u0438\u044f': false\n'\uc544\ub4e4\ub538\ub4e4\uc544': true\n'The quick brown fox': false\n",
+  "stderr": "",
+  "secs": 0.36179089546203613,
+  "p": "Palindrome-detection",
+  "l": "rust",
+  "var": "palindrome-detection-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "True\n",
+  "stderr": "",
+  "secs": 1.3614177703857422,
+  "p": "Palindrome-detection",
+  "l": "csharp",
+  "var": "palindrome-detection-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.013465404510498047,
+  "p": "Palindrome-detection",
+  "l": "php",
+  "var": "palindrome-detection-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.056528329849243164,
+  "p": "Palindrome-detection",
+  "l": "ruby",
+  "var": "palindrome-detection-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'rotor' is an exact palindrome\n'rosetta' is not an exact palindrome\n'step on no pets' is an exact palindrome\n'\u00e9t\u00e9' is an exact palindrome\n\n'In girum imus nocte et consumimur igni' is an inexact palindrome\n'Rise to vote, sir' is an inexact palindrome\n'A man, a plan, a canal - Panama!' is an inexact palindrome\n'Ce rep\u00e8re, Perec' is not an inexact palindrome\n",
+  "stderr": "",
+  "secs": 6.980042219161987,
+  "p": "Palindrome-detection",
+  "l": "kotlin",
+  "var": "palindrome-detection"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.05671501159667969,
+  "p": "Palindrome-detection",
+  "l": "ocaml",
+  "var": "palindrome-detection-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.24688482284545898,
+  "p": "Palindrome-detection",
+  "l": "haskell",
+  "var": "palindrome-detection-3"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "default-load-handler: expected a `module' declaration, but found something else\n  file: /tmp/hc_9mq7a1um/main.rkt\n",
+  "secs": 0.08095169067382812,
+  "p": "Palindrome-detection",
+  "l": "racket",
+  "var": "palindrome-detection"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 - i\n2 - ii\n3 - iii\n4 - iv\n5 - v\n6 - vi\n7 - vii\n8 - viii\n9 - ix\n10 - x\n11 - xi\n12 - xii\n13 - xiii\n14 - xiv\n15 - xv\n16 - xvi\n17 - xvii\n18 - xviii\n19 - xix\n20 - xx\n25 - xxv\n30 - xxx\n40 - xl\n50 - l\n60 - lx\n69 - lxix\n70 - lxx\n80 - lxxx\n90 - xc\n99 - xcix\n100 - c\n200 - cc\n300 - ccc\n400 - cd\n500 - d\n600 - dc\n666 - dclxvi\n700 - dcc\n800 - dccc\n900 - cm\n1000 - m\n1009 - mix\n1444 - mcdxliv\n1666 - mdclxvi\n1945 - mcmxlv\n1997 - mcmxcvii\n1999 - mcmxcix\n2000 - mm\n2008 - mmviii\n2500 - mmd\n3000 - mmm\n4000 - mV\n4999 - mVcmxcix\n5000 - V\n6666 - Vmdclxvi\n10000 - X\n50000 - L\n100000 - C\n500000 - D\n1000000 - M\n",
+  "stderr": "",
+  "secs": 0.014659881591796875,
+  "interp": "python2",
+  "p": "Roman-numerals-Encode",
+  "l": "python",
+  "var": "roman-numerals-encode-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1999 = MCMXCIX\nMCMXCIX = 1999\n25 = XXV\nXXV = 25\n944 = CMXLIV\nCMXLIV = 944\n",
+  "stderr": "",
+  "secs": 1.1879539489746094,
+  "p": "Roman-numerals-Encode",
+  "l": "java",
+  "var": "roman-numerals-encode-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.13407063484191895,
+  "p": "Roman-numerals-Encode",
+  "l": "javascript",
+  "var": "roman-numerals-encode-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "0 --> Negative or zero!\n1 --> I\n2 --> II\n3 --> III\n4 --> IV\n5 --> V\n6 --> VI\n7 --> VII\n8 --> VIII\n9 --> IX\n10 --> X\n11 --> XI\n12 --> XII\n13 --> XIII\n14 --> XIV\n15 --> XV\n16 --> XVI\n17 --> XVII\n18 --> XVIII\n19 --> XIX\n20 --> XX\n21 --> XXI\n22 --> XXII\n23 --> XXIII\n24 --> XXIV\n25 --> XXV\n26 --> XXVI\n27 --> XXVII\n28 --> XXVIII\n29 --> XXIX\n30 --> XXX\n31 --> XXXI\n32 --> XXXII\n33 --> XXXIII\n34 --> XXXIV\n35 --> XXXV\n36 --> XXXVI\n37 --> XXXVII\n38 --> XXXVIII\n39 --> XXXIX\n40 --> XL\n41 --> XLI\n42 --> XLII\n43 --> XLIII\n44 --> XLIV\n45 --> XLV\n46 --> XLVI\n47 --> XLVII\n48 --> XLVIII\n49 --> XLIX\n50 --> L\n51 --> LI\n52 --> LII\n53 --> LIII\n54 --> LIV\n55 --> LV\n56 --> LVI\n57 --> LVII\n58 --> LVIII\n59 --> LIX\n60 --> LX\n61 --> LXI\n62 --> LXII\n63 --> LXIII\n64 --> LXIV\n65 --> LXV\n66 --> LXVI\n67 --> LXVII\n68 --> LXVIII\n69 --> LXIX\n70 --> LXX\n71 --> LXXI\n72 --> LXXII\n73 --> LXXIII\n74 --> LXXIV\n75 --> LXXV\n76 --> LXXVI\n77 --> LXXVII\n78 --> LXXVIII\n79 --> LXXIX\n80 --> LXXX\n81 --> LXXXI\n82 --> LXXXII\n83 --> LXXXIII\n84 --> LXXXIV\n85 --> LXXXV\n86 --> LXXXVI\n87 --> LXXXVII\n88 --> LXXXVIII\n89 --> LXXXIX\n90 --> XC\n91 --> XCI\n92 --> XCII\n93 --> XCIII\n94 --> XCIV\n95 --> XCV\n96 --> XCVI\n97 --> XCVII\n98 --> XCVIII\n99 --> XCIX\n100 --> C\n101 --> CI\n102 --> CII\n103 --> CIII\n104 --> CIV\n105 --> CV\n106 --> CVI\n107 --> CVII\n108 --> CVIII\n109 --> CIX\n110 --> CX\n111 --> CXI\n112 --> CXII\n113 --> CXIII\n114 --> CXIV\n115 --> CXV\n116 --> CXVI\n117 --> CXVII\n118 --> CXVIII\n119 --> CXIX\n120 --> CXX\n121 --> CXXI\n122 --> CXXII\n123 --> CXXIII\n124 --> CXXIV\n125 --> CXXV\n126 --> CXXVI\n127 --> CXXVII\n128 --> CXXVIII\n129 --> CXXIX\n130 --> CXXX\n131 --> CXXXI\n132 --> CXXXII\n133 --> CXXXIII\n134 --> CXXXIV\n135 --> CXXXV\n136 --> CXXXVI\n137 --> CXXXVII\n138 --> CXXXVIII\n139 --> CXXXIX\n140 --> CXL\n141 --> CXLI\n142 --> CXLII\n143 --> CXLIII\n144 --> CXLIV\n145 --> CXLV\n146 --> CXLVI\n147 --> CXLVII\n148 --> CXLVIII\n149 --> CXLIX\n150 --> CL\n151 --> CLI\n152 --> CLII\n153 --> CLIII\n154 --> CLIV\n155 --> CLV\n156 --> CLVI\n157 --> CLVII\n158 --> CLVIII\n159 --> CLIX\n160 --> CLX\n161 --> CLXI\n162 --> CLXII\n163 --> CLXIII\n164 --> CLXIV\n165 --> CLXV\n166 --> CLXVI\n167 --> CLXVII\n168 --> CLXVIII\n169 --> CLXIX\n170 --> CLXX\n171 --> CLXXI\n172 --> CLXXII\n173 --> CLXXIII\n174 --> CLXXIV\n175 --> CLXXV\n176 --> CLXXVI\n177 --> CLXXVII\n178 --> CLXXVIII\n179 --> CLXXIX\n180 --> CLXXX\n181 --> CLXXXI\n182 --> CLXXXII\n183 --> CLXXXIII\n184 --> CLXXXIV\n185 --> CLXXXV\n186 --> CLXXXVI\n187 --> CLXXXVII\n188 --> CLXXXVIII\n189 --> CLXXXIX\n190 --> CXC\n191 --> CXCI\n192 --> CXCII\n193 --> CXCIII\n194 --> CXCIV\n195 --> CXCV\n196 --> CXCVI\n197 --> CXCVII\n198 --> CXCVIII\n199 --> CXCIX\n200 --> CC\n201 --> CCI\n202 --> CCII\n203 --> CCIII\n204 --> CCIV\n205 --> CCV\n206 --> CCVI\n207 --> CCVII\n208 --> CCVIII\n209 --> CCIX\n210 --> CCX\n211 --> CCXI\n212 --> CCXII\n213 --> CCXIII\n214 --> CCXIV\n215 --> CCXV\n216 --> CCXVI\n217 --> CCXVII\n218 --> CCXVIII\n219 --> CCXIX\n220 --> CCXX\n221 --> CCXXI\n222 --> CCXXII\n223 --> CCXXIII\n224 --> CCXXIV\n225 --> CCXXV\n226 --> CCXXVI\n227 --> CCXXVII\n228 -",
+  "stderr": "",
+  "secs": 0.590484619140625,
+  "p": "Roman-numerals-Encode",
+  "l": "cpp",
+  "var": "roman-numerals-encode-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1990 == MCMXC\n2008 == MMVIII\n1666 == MDCLXVI\n",
+  "stderr": "",
+  "secs": 0.2545309066772461,
+  "p": "Roman-numerals-Encode",
+  "l": "go",
+  "var": "roman-numerals-encode"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "2014 = MMXIV\n1999 = MCMXCIX\n  25 = XXV\n1666 = MDCLXVI\n3888 = MMMDCCCLXXXVIII\n",
+  "stderr": "",
+  "secs": 0.22864103317260742,
+  "p": "Roman-numerals-Encode",
+  "l": "rust",
+  "var": "roman-numerals-encode"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 = I\n2 = II\n4 = IV\n8 = VIII\n16 = XVI\n32 = XXXII\n64 = LXIV\n128 = CXXVIII\n256 = CCLVI\n512 = DXII\n1024 = MXXIV\n",
+  "stderr": "",
+  "secs": 1.3476440906524658,
+  "p": "Roman-numerals-Encode",
+  "l": "csharp",
+  "var": "roman-numerals-encode-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.021533966064453125,
+  "p": "Roman-numerals-Encode",
+  "l": "php",
+  "var": "roman-numerals-encode"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.05744218826293945,
+  "p": "Roman-numerals-Encode",
+  "l": "ruby",
+  "var": "roman-numerals-encode-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "no main manifest attribute, in main.jar\n",
+  "secs": 6.386690616607666,
+  "p": "Roman-numerals-Encode",
+  "l": "kotlin",
+  "var": "roman-numerals-encode-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "File \"./main.ml\", lines 1-10, characters 18-17:\n 1 | ..................function\n 2 |   | 1 -> [ x ]\n 3 |   | 2 -> [ x; x ]\n 4 |   | 3 -> [ x; x; x ]\n 5 |   | 4 -> [ x; y ]\n 6 |   | 5 -> [ y ]\n 7 |   | 6 -> [ y; x ]\n 8 |   | 7 -> [ y; x; x ]\n 9 |   | 8 -> [ y; x; x; x ]\n10 |   | 9 -> [ x; z ]\nWarning 8 [partial-match]: this pattern-matching is not exhaustive.\nHere is an example of a case that is not matched:\n0\n",
+  "secs": 0.0470123291015625,
+  "p": "Roman-numerals-Encode",
+  "l": "ocaml",
+  "var": "roman-numerals-encode"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[\"MCMXCIX\",\"XXV\",\"CMXLIV\"]\n",
+  "stderr": "",
+  "secs": 0.18709635734558105,
+  "p": "Roman-numerals-Encode",
+  "l": "haskell",
+  "var": "roman-numerals-encode-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 I\n2 II\n3 III\n4 IV\n5 V\n6 VI\n7 VII\n8 VIII\n9 IX\n10 X\n11 XI\n12 XII\n13 XIII\n14 XIV\n15 XV\n16 XVI\n17 XVII\n18 XVIII\n19 XIX\n20 XX\n25 XXV\n30 XXX\n40 XL\n50 L\n60 LX\n69 LXIX\n70 LXX\n80 LXXX\n90 XC\n99 XCIX\n100 C\n200 CC\n300 CCC\n400 CD\n500 D\n600 DC\n666 DCLXVI\n700 DCC\n800 DCCC\n900 CM\n1000 M\n1009 MIX\n1444 MCDXLIV\n1666 MDCLXVI\n1945 MCMXLV\n1997 MCMXCVII\n1999 MCMXCIX\n2000 MM\n2008 MMVIII\n2010 MMX\n2011 MMXI\n2500 MMD\n3000 MMM\n3999 MMMCMXCIX\n",
+  "stderr": "",
+  "secs": 0.4099290370941162,
+  "p": "Roman-numerals-Encode",
+  "l": "racket",
+  "var": "roman-numerals-encode-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.03552818298339844,
+  "interp": "python3",
+  "p": "Run-length-encoding",
+  "l": "python",
+  "var": "run-length-encoding-3"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\nString decode(String string) {\n^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.5846867561340332,
+  "p": "Run-length-encoding",
+  "l": "java",
+  "var": "run-length-encoding-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.08062434196472168,
+  "p": "Run-length-encoding",
+  "l": "javascript",
+  "var": "run-length-encoding-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW encoded:\n12W1B12W3B24W1B14W\nDecoded again:\nWWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW\nIt must have worked!\n",
+  "stderr": "",
+  "secs": 5.7010252475738525,
+  "p": "Run-length-encoding",
+  "l": "cpp",
+  "var": "run-length-encoding-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "source:  67 bytes: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW\nencoded: 12 bytes: [36 22 1 36 22 27 1 48 22 1 38 22]\ndecoded: 67 bytes: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW\ndecoded = source: true\n",
+  "stderr": "",
+  "secs": 0.24426841735839844,
+  "p": "Run-length-encoding",
+  "l": "go",
+  "var": "run-length-encoding"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "original: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW\n encoded: 12W1B12W3B24W1B14W\n decoded: WWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW\n",
+  "stderr": "",
+  "secs": 0.3827676773071289,
+  "p": "Run-length-encoding",
+  "l": "rust",
+  "var": "run-length-encoding"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "/tmp/hc_t5s779z_/app/Program.cs(15,53): error CS0103: The name 'Empty' does not exist in the current context [/tmp/hc_t5s779z_/app/app.csproj]\n/tmp/hc_t5s779z_/app/Program.cs(39,50): error CS1929: 'string' does not contain a definition for 'TupleListToString' and the best extension method overload 'Program.TupleListToString(IEnumerable<(int i, char c)>)' requires a receiver of type 'System.Collections.Generic.IEnumerable<(int i, char c)>' [/tmp/hc_t5s779z_/app/app.csproj]\n/tmp/hc_t5s779z_/app/Program.cs(41,55): error CS1503: Argument 1: cannot convert from 'string' to 'System.Collections.Generic.IEnumerable<(int i, char c)>' [/tmp/hc_t5s779z_/app/app.csproj]\n\nBuild FAILED.\n\n/tmp/hc_t5s779z_/app/Program.cs(15,53): error CS0103: The name 'Empty' does not exist in the current context [/tmp/hc_t5s779z_/app/app.csproj]\n/tmp/hc_t5s779z_/app/Program.cs(39,50): error CS1929: 'string' does not contain a definition for 'TupleListToString' and the best extension method overload 'Program.TupleListToString(IEnumerable<(int i, char c)>)' requires a receiver of type 'System.Collections.Generic.IEnumerable<(int i, char c)>' [/tmp/hc_t5s779z_/app/app.csproj]\n/tmp/hc_t5s779z_/app/Program.cs(41,55): error CS1503: Argument 1: cannot convert from 'string' to 'System.Collections.Generic.IEnumerable<(int i, char c)>' [/tmp/hc_t5s779z_/app/app.csproj]\n    0 Warning(s)\n    3 Error(s)\n\nTime Elapsed 00:00:00.75\n",
+  "stderr": "",
+  "secs": 1.0052001476287842,
+  "p": "Run-length-encoding",
+  "l": "csharp",
+  "var": "run-length-encoding-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "12W1B12W3B24W1B14W\nWWWWWWWWWWWWBWWWWWWWWWWWWBBBWWWWWWWWWWWWWWWWWWWWWWWWBWWWWWWWWWWWWWW\n",
+  "stderr": "",
+  "secs": 0.020540237426757812,
+  "p": "Run-length-encoding",
+  "l": "php",
+  "var": "run-length-encoding"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.05504202842712402,
+  "p": "Run-length-encoding",
+  "l": "ruby",
+  "var": "run-length-encoding-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 6.832398414611816,
+  "p": "Run-length-encoding",
+  "l": "kotlin",
+  "var": "run-length-encoding"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.025984525680541992,
+  "p": "Run-length-encoding",
+  "l": "ocaml",
+  "var": "run-length-encoding-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "12W1B12W3B24W1B14W\nTrue\n",
+  "stderr": "",
+  "secs": 0.31345152854919434,
+  "p": "Run-length-encoding",
+  "l": "haskell",
+  "var": "run-length-encoding-4"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.6547162532806396,
+  "p": "Run-length-encoding",
+  "l": "racket",
+  "var": "run-length-encoding"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.008934259414672852,
+  "interp": "python2",
+  "p": "Sierpinski-carpet",
+  "l": "python",
+  "var": "sierpinski-carpet-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "Exception in thread \"AWT-EventQueue-0\" java.awt.HeadlessException: \nNo X11 DISPLAY variable was set,\nor no headful library support was found,\nbut this program performed an operation which requires it.\n\tat java.desktop/java.awt.GraphicsEnvironment.checkHeadless(GraphicsEnvironment.java:164)\n\tat java.desktop/java.awt.Window.<init>(Window.java:553)\n\tat java.desktop/java.awt.Frame.<init>(Frame.java:428)\n\tat java.desktop/java.awt.Frame.<init>(Frame.java:393)\n\tat java.desktop/javax.swing.JFrame.<init>(JFrame.java:180)\n\tat SierpinskiCarpet.lambda$main$1(Main.java:50)\n\tat java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318)\n\tat java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773)\n\tat java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)\n\tat java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:400)\n\tat java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)\n\tat java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742)\n\tat java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)\n\tat java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)\n",
+  "secs": 2.1036789417266846,
+  "p": "Sierpinski-carpet",
+  "l": "java",
+  "var": "sierpinski-carpet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.07545995712280273,
+  "p": "Sierpinski-carpet",
+  "l": "javascript",
+  "var": "sierpinski-carpet-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "N out of range (use 0..9): 20\n",
+  "stderr": "",
+  "secs": 0.07207107543945312,
+  "p": "Sierpinski-carpet",
+  "l": "cpp",
+  "var": "sierpinski-carpet-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###   ###         ###   ###\n# #   # #         # #   # #\n###   ###         ###   ###\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n",
+  "stderr": "",
+  "secs": 0.19032597541809082,
+  "p": "Sierpinski-carpet",
+  "l": "go",
+  "var": "sierpinski-carpet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\nN=0\n#\n\nN=1\n###\n# #\n###\n\nN=2\n#########\n# ## ## #\n#########\n###   ###\n# #   # #\n###   ###\n#########\n# ## ## #\n#########\n\nN=3\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###   ###         ###   ###\n# #   # #         # #   # #\n###   ###         ###   ###\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n",
+  "stderr": "",
+  "secs": 0.4676661491394043,
+  "p": "Sierpinski-carpet",
+  "l": "rust",
+  "var": "sierpinski-carpet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###   ###         ###   ###\n# #   # #         # #   # #\n###   ###         ###   ###\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n",
+  "stderr": "",
+  "secs": 1.4027976989746094,
+  "p": "Sierpinski-carpet",
+  "l": "csharp",
+  "var": "sierpinski-carpet"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "N=0\n#\n\nN=1\n###\n# #\n###\n\nN=2\n#########\n# ## ## #\n#########\n###   ###\n# #   # #\n###   ###\n#########\n# ## ## #\n#########\n\nN=3\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###   ###         ###   ###\n# #   # #         # #   # #\n###   ###         ###   ###\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n\n",
+  "stderr": "",
+  "secs": 0.6194679737091064,
+  "p": "Sierpinski-carpet",
+  "l": "php",
+  "var": "sierpinski-carpet"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "main.rb:1:in `<main>': undefined method `attr_reader' for main:Object (NoMethodError)\n\nattr_reader :limit\n^^^^^^^^^^^\n",
+  "secs": 0.05039167404174805,
+  "p": "Sierpinski-carpet",
+  "l": "ruby",
+  "var": "sierpinski-carpet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "Exception in thread \"AWT-EventQueue-0\" java.awt.HeadlessException: \nNo X11 DISPLAY variable was set,\nor no headful library support was found,\nbut this program performed an operation which requires it.\n\tat java.desktop/java.awt.GraphicsEnvironment.checkHeadless(GraphicsEnvironment.java:164)\n\tat java.desktop/java.awt.Window.<init>(Window.java:553)\n\tat java.desktop/java.awt.Frame.<init>(Frame.java:428)\n\tat java.desktop/java.awt.Frame.<init>(Frame.java:393)\n\tat java.desktop/javax.swing.JFrame.<init>(JFrame.java:180)\n\tat MainKt.main$lambda$0(main.kt:50)\n\tat java.desktop/java.awt.event.InvocationEvent.dispatch(InvocationEvent.java:318)\n\tat java.desktop/java.awt.EventQueue.dispatchEventImpl(EventQueue.java:773)\n\tat java.desktop/java.awt.EventQueue$4.run(EventQueue.java:720)\n\tat java.desktop/java.awt.EventQueue$4.run(EventQueue.java:714)\n\tat java.base/java.security.AccessController.doPrivileged(AccessController.java:400)\n\tat java.base/java.security.ProtectionDomain$JavaSecurityAccessImpl.doIntersectionPrivilege(ProtectionDomain.java:87)\n\tat java.desktop/java.awt.EventQueue.dispatchEvent(EventQueue.java:742)\n\tat java.desktop/java.awt.EventDispatchThread.pumpOneEventForFilters(EventDispatchThread.java:203)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEventsForFilter(EventDispatchThread.java:124)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEventsForHierarchy(EventDispatchThread.java:113)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:109)\n\tat java.desktop/java.awt.EventDispatchThread.pumpEvents(EventDispatchThread.java:101)\n\tat java.desktop/java.awt.EventDispatchThread.run(EventDispatchThread.java:90)\n",
+  "secs": 10.38081693649292,
+  "p": "Sierpinski-carpet",
+  "l": "kotlin",
+  "var": "sierpinski-carpet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.0455021858215332,
+  "p": "Sierpinski-carpet",
+  "l": "ocaml",
+  "var": "sierpinski-carpet-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###   ###         ###   ###\n# #   # #         # #   # #\n###   ###         ###   ###\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n",
+  "stderr": "",
+  "secs": 0.1843423843383789,
+  "p": "Sierpinski-carpet",
+  "l": "haskell",
+  "var": "sierpinski-carpet-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###   ###         ###   ###\n# #   # #         # #   # #\n###   ###         ###   ###\n#########         #########\n# ## ## #         # ## ## #\n#########         #########\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n###   ######   ######   ###\n# #   # ## #   # ## #   # #\n###   ######   ######   ###\n###########################\n# ## ## ## ## ## ## ## ## #\n###########################\n",
+  "stderr": "",
+  "secs": 0.35639190673828125,
+  "p": "Sierpinski-carpet",
+  "l": "racket",
+  "var": "sierpinski-carpet"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/tmp/hc_716vk97l/main.py\", line 1, in <module>\n    from numpy import array, bool_, multiply, nonzero, ones, put, resize\nModuleNotFoundError: No module named 'numpy'\n",
+  "secs": 0.011864662170410156,
+  "interp": "python3",
+  "p": "Sieve-of-Eratosthenes",
+  "l": "python",
+  "var": "sieve-of-eratosthenes-11"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "error: can't find main(String[]) method in class: Sieve\n",
+  "secs": 0.9759635925292969,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "java",
+  "var": "sieve-of-eratosthenes-5"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.17200613021850586,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "javascript",
+  "var": "sieve-of-eratosthenes-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "main.cpp: In function \u2018int main()\u2019:\nmain.cpp:36:15: error: \u2018uint8_t\u2019 was not declared in this scope\n   36 |   std::vector<uint8_t> is_composite(1000);\n      |               ^~~~~~~\nmain.cpp:5:1: note: \u2018uint8_t\u2019 is defined in header \u2018<cstdint>\u2019; did you forget to \u2018#include <cstdint>\u2019?\n    4 | #include <vector>\n  +++ |+#include <cstdint>\n    5 | \nmain.cpp:36:22: error: template argument 1 is invalid\n   36 |   std::vector<uint8_t> is_composite(1000);\n      |                      ^\nmain.cpp:36:22: error: template argument 2 is invalid\nmain.cpp:37:29: error: request for member \u2018begin\u2019 in \u2018is_composite\u2019, which is of non-class type \u2018int\u2019\n   37 |   sieve_primes(is_composite.begin(), is_composite.end(),\n      |                             ^~~~~\nmain.cpp:37:51: error: request for member \u2018end\u2019 in \u2018is_composite\u2019, which is of non-class type \u2018int\u2019\n   37 |   sieve_primes(is_composite.begin(), is_composite.end(),\n      |                                                   ^~~\n",
+  "secs": 0.4551060199737549,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "cpp",
+  "var": "sieve-of-eratosthenes-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "286999 287003 287047 287057 287059 287087 287093 287099 287107 287117 \n",
+  "stderr": "",
+  "secs": 1.5109293460845947,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "go",
+  "var": "sieve-of-eratosthenes-5"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0425]: cannot find function `empty` in this scope\n --> main.rs:4:22\n  |\n4 |             Box::new(empty())\n  |                      ^^^^^ not found in this scope\n  |\nhelp: consider importing one of these items\n  |\n1 + use core::iter::empty;\n  |\n1 + use std::io::empty;\n  |\n1 + use std::iter::empty;\n  |\n\nerror[E0425]: cannot find function `once` in this scope\n --> main.rs:6:22\n  |\n6 |             Box::new(once(2))\n  |                      ^^^^ not found in this scope\n  |\nhelp: consider importing one of these items\n  |\n1 + use core::iter::once;\n  |\n1 + use std::iter::once;\n  |\n\nerror[E0601]: `main` function not found in crate `main`\n  --> main.rs:41:2\n   |\n41 | }\n   |  ^ consider adding a `main` function to `main.rs`\n\nerror[E0782]: trait objects must include the `dyn` keyword\n --> main.rs:1:41\n  |\n1 | fn optimized_sieve(limit: usize) -> Box<Iterator<Item = usize>> {\n  |                                         ^^^^^^^^^^^^^^^^^^^^^^\n  |\nhelp: add `dyn` keyword before this trait\n  |\n1 | fn optimized_sieve(limit: usize) -> Box<dyn Iterator<Item = usize>> {\n  |                                         +++\n\nerror: aborting due to 4 previous errors\n\nSome errors have detailed explanations: E0425, E0601, E0782.\nFor more information about an error, try `rustc --explain E0425`.\n",
+  "secs": 0.0526578426361084,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "rust",
+  "var": "sieve-of-eratosthenes-4"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "CSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(11,9): error CS0246: The type or namespace name 'MinHeapPQ<>' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(11,32): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(32,22): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(36,26): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(43,30): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(44,30): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n\nBuild FAILED.\n\nCSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(11,9): error CS0246: The type or namespace name 'MinHeapPQ<>' could not be found (are you missing a using directive or an assembly reference?) [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(11,32): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(32,22): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(36,26): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(43,30): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n/tmp/hc_yj5ozxc0/app/Program.cs(44,30): error CS0103: The name 'MinHeapPQ' does not exist in the current context [/tmp/hc_yj5ozxc0/app/app.csproj]\n    0 Warning(s)\n    7 Error(s)\n\nTime Elapsed 00:00:00.91\n",
+  "stderr": "",
+  "secs": 1.1937730312347412,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "csharp",
+  "var": "sieve-of-eratosthenes-5"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Primes less or equal than 1000 are : \n2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 101 103 107 109 113 127 131\n137 139 149 151 157 163 167 173 179 181 191 193 197 199 211 223 227 229 233 239 241 251 257 263 269\n271 277 281 283 293 307 311 313 317 331 337 347 349 353 359 367 373 379 383 389 397 401 409 419 421\n431 433 439 443 449 457 461 463 467 479 487 491 499 503 509 521 523 541 547 557 563 569 571 577 587\n593 599 601 607 613 617 619 631 641 643 647 653 659 661 673 677 683 691 701 709 719 727 733 739 743\n751 757 761 769 773 787 797 809 811 821 823 827 829 839 853 857 859 863 877 881 883 887 907 911 919\n929 937 941 947 953 967 971 977 983 991 997",
+  "stderr": "",
+  "secs": 0.022582292556762695,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "php",
+  "var": "sieve-of-eratosthenes"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97]\n",
+  "stderr": "",
+  "secs": 0.0698702335357666,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "ruby",
+  "var": "sieve-of-eratosthenes-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97 \n78498\n",
+  "stderr": "",
+  "secs": 7.898144006729126,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "kotlin",
+  "var": "sieve-of-eratosthenes-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.03748321533203125,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "ocaml",
+  "var": "sieve-of-eratosthenes-5"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.21000909805297852,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "haskell",
+  "var": "sieve-of-eratosthenes-5"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "'(2 3 5 7 11 13 17 19 23 29 31 37 41 43 47 53 59 61 67 71 73 79 83 89 97)\n",
+  "stderr": "",
+  "secs": 0.43666529655456543,
+  "p": "Sieve-of-Eratosthenes",
+  "l": "racket",
+  "var": "sieve-of-eratosthenes-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.018702983856201172,
+  "interp": "python3",
+  "p": "Sort-an-integer-array",
+  "l": "python",
+  "var": "sort-an-integer-array-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.894085168838501,
+  "p": "Sort-an-integer-array",
+  "l": "java",
+  "var": "sort-an-integer-array-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_v43qp7g7/main.js:6\ndocument.write(numbers);\n^\n\nReferenceError: document is not defined\n    at Object.<anonymous> (/tmp/hc_v43qp7g7/main.js:6:1)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.10567498207092285,
+  "p": "Sort-an-integer-array",
+  "l": "javascript",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.21088862419128418,
+  "p": "Sort-an-integer-array",
+  "l": "cpp",
+  "var": "sort-an-integer-array-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[1 2 2 3 4]\n",
+  "stderr": "",
+  "secs": 0.3184201717376709,
+  "p": "Sort-an-integer-array",
+  "l": "go",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]\n",
+  "stderr": "",
+  "secs": 0.33223867416381836,
+  "p": "Sort-an-integer-array",
+  "l": "rust",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 1.2608802318572998,
+  "p": "Sort-an-integer-array",
+  "l": "csharp",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.015720605850219727,
+  "p": "Sort-an-integer-array",
+  "l": "php",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[1, 2, 2, 3, 4]\n[2, 4, 3, 1, 2]\n[1, 2, 2, 3, 4]\n",
+  "stderr": "",
+  "secs": 0.07992196083068848,
+  "p": "Sort-an-integer-array",
+  "l": "ruby",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n",
+  "stderr": "",
+  "secs": 6.853747129440308,
+  "p": "Sort-an-integer-array",
+  "l": "kotlin",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.02054309844970703,
+  "p": "Sort-an-integer-array",
+  "l": "ocaml",
+  "var": "sort-an-integer-array-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:3:10: error:\n    Not in scope: \u2018List.sort\u2019\n    NB: no module named \u2018List\u2019 is imported.\n  |\n3 | sorted = List.sort nums\n  |          ^^^^^^^^^\n",
+  "secs": 0.19506621360778809,
+  "p": "Sort-an-integer-array",
+  "l": "haskell",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "default-load-handler: expected a `module' declaration, but found something else\n  file: /tmp/hc_uoaxf0tc/main.rkt\n",
+  "secs": 0.13176321983337402,
+  "p": "Sort-an-integer-array",
+  "l": "racket",
+  "var": "sort-an-integer-array"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.025750160217285156,
+  "interp": "python3",
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "python",
+  "var": "sorting-algorithms-bogosort-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Unsorted: 4 5 6 0 7 8 9 1 2 3 \nThis took 990524 shuffles.\nSorted: 0 1 2 3 4 5 6 7 8 9 \n",
+  "stderr": "",
+  "secs": 1.2224156856536865,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "java",
+  "var": "sorting-algorithms-bogosort-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.10981488227844238,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "javascript",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "-199 -52 2 3 33 56 99 100 177 200 \n",
+  "stderr": "",
+  "secs": 1.0276975631713867,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "cpp",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "unsorted: [31 41 59 26 53 58 97 93 23 84]\nsorted!   [23 26 31 41 53 58 59 84 93 97]\n",
+  "stderr": "",
+  "secs": 1.9125566482543945,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "go",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "error[E0463]: can't find crate for `rand`\n --> main.rs:1:1\n  |\n1 | extern crate rand;\n  | ^^^^^^^^^^^^^^^^^^ can't find crate\n\nerror: aborting due to previous error\n\nFor more information about this error, try `rustc --explain E0463`.\n",
+  "secs": 0.034502506256103516,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "rust",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "-2 1 3 4 4 7 8 ",
+  "stderr": "",
+  "secs": 1.1645686626434326,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "csharp",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.018115758895874023,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "php",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.09888601303100586,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "ruby",
+  "var": "sorting-algorithms-bogosort-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Before sorting : [1, 10, 9, 7, 3, 0]\nAfter sorting  : [0, 1, 3, 7, 9, 10]\n",
+  "stderr": "",
+  "secs": 6.81492805480957,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "kotlin",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.053324222564697266,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "ocaml",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.24556636810302734,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "haskell",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "(544 593 231 844 772 165 255 417 14 434)\n(14 165 231 255 417 434 544 593 772 844)\n",
+  "stderr": "",
+  "secs": 0.9779233932495117,
+  "p": "Sorting-algorithms-Bogosort",
+  "l": "racket",
+  "var": "sorting-algorithms-bogosort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.011420726776123047,
+  "interp": "python3",
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "python",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\npublic static void shell(int[] a) {\n              ^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.5066375732421875,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "java",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "/tmp/hc_lcmo33tl/main.js:13\nvar n = location.href.match(/\\?(\\d+)|$/)[1] || 10;\n        ^\n\nReferenceError: location is not defined\n    at Object.<anonymous> (/tmp/hc_lcmo33tl/main.js:13:9)\n    at Module._compile (node:internal/modules/cjs/loader:1356:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1414:10)\n    at Module.load (node:internal/modules/cjs/loader:1197:32)\n    at Module._load (node:internal/modules/cjs/loader:1013:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:128:12)\n    at node:internal/main/run_main_module:28:49\n\nNode.js v18.19.1\n",
+  "secs": 0.18582606315612793,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "javascript",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": " Before: \n=========\n33 88 -20 -1 70 1 -16 71 46 91 -6 122 -10 91 -6 -52 -67 62 \n44 -80 0 12 20 37 44 -58 25 95 -98 -71 21 48 35 -4 44 -61 \n-37 28 35 -80 -56 -11 52 105 22 99 35 -2 4 23 -91 -34 41 -18 \n61 -96 16 -29 -21 23 -16 39 19 89 31 72 78 69 33 70 -50 99 \n-10 36 21 -35 56 26 -81 100 -23 17 85 48 10 -39 89 54 4 46 \n-101 29 17 31 45 15 51 -52 -6 1 -12 -35 19 29 -19 49 -38 86 \n9 43 -2 -51 -38 -66 21 -41 21 -43 -62 65 -66 50 -61 0 2 2 \n\n After: \n========\n-101 -98 -96 -91 -81 -80 -80 -71 -67 -66 -66 -62 -61 -61 -58 -56 -52 -52 \n-51 -50 -43 -41 -39 -38 -38 -37 -35 -35 -34 -29 -23 -21 -20 -19 -18 -16 \n-16 -12 -11 -10 -10 -6 -6 -6 -4 -2 -2 -1 0 0 1 1 2 2 \n4 4 9 10 12 15 16 17 17 19 19 20 21 21 21 21 22 23 \n23 25 26 28 29 29 31 31 33 33 35 35 35 36 37 39 41 43 \n44 44 44 45 46 46 48 48 49 50 51 52 54 56 61 62 65 69 \n70 70 71 72 78 85 86 88 89 89 91 91 95 99 99 100 105 122 \n\n\n",
+  "stderr": "sh: 1: pause: not found\n",
+  "secs": 0.4113636016845703,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "cpp",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "before: [170 45 75 -90 -802 24 2 66]\nafter:  [-802 -90 2 24 45 66 75 170]\n",
+  "stderr": "",
+  "secs": 0.24389195442199707,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "go",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Before: [4, 65, 2, -31, 0, 99, 2, 83, 782, 1]\nAfter: [-31, 0, 1, 2, 2, 4, 65, 83, 99, 782]\n",
+  "stderr": "",
+  "secs": 0.2925553321838379,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "rust",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "CSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_6k273odh/app/app.csproj]\n\nBuild FAILED.\n\nCSC : error CS5001: Program does not contain a static 'Main' method suitable for an entry point [/tmp/hc_6k273odh/app/app.csproj]\n    0 Warning(s)\n    1 Error(s)\n\nTime Elapsed 00:00:00.83\n",
+  "stderr": "",
+  "secs": 1.0883088111877441,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "csharp",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.011372089385986328,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "php",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[-5, 2, 4, 7, 8, 22]\n",
+  "stderr": "",
+  "secs": 0.06762027740478516,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "ruby",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "-199, -52, 2, 3, 33, 56, 99, 100, 177, 200\n-31, 0, 1, 2, 2, 4, 65, 83, 99, 782\n7, 17, 18, 25, 28, 47, 53, 62, 69, 83, 86, 95\n",
+  "stderr": "",
+  "secs": 7.47853946685791,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "kotlin",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.025481700897216797,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "ocaml",
+  "var": "sorting-algorithms-shell-sort-1"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.21794676780700684,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "haskell",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.4088613986968994,
+  "p": "Sorting-algorithms-Shell-sort",
+  "l": "racket",
+  "var": "sorting-algorithms-shell-sort"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "original        : alphaBETA\nupper           : ALPHABETA\nlower           : alphabeta\ncapitalize      : Alphabeta\ntitle           : Alphabeta\nswapcase        : ALPHAbeta\ncasefold        : alphabeta\nstring.capwords : Alphabeta\n\noriginal        : a\u00e7\u00e3o\nupper           : A\u00c7\u00c3O\nlower           : a\u00e7\u00e3o\ncapitalize      : A\u00e7\u00e3o\ntitle           : A\u00e7\u00e3o\nswapcase        : A\u00c7\u00c3O\ncasefold        : a\u00e7\u00e3o\nstring.capwords : A\u00e7\u00e3o\n\noriginal        : o'hare O'HARE o\u2019hare don't\nupper           : O'HARE O'HARE O\u2019HARE DON'T\nlower           : o'hare o'hare o\u2019hare don't\ncapitalize      : O'hare o'hare o\u2019hare don't\ntitle           : O'Hare O'Hare O\u2019Hare Don'T\nswapcase        : O'HARE o'hare O\u2019HARE DON'T\ncasefold        : o'hare o'hare o\u2019hare don't\nstring.capwords : O'hare O'hare O\u2019hare Don't\n\noriginal        : Stro\u00dfb\u00f9rri\nupper           : STROSSB\u00d9RRI\nlower           : stro\u00dfb\u00f9rri\ncapitalize      : Stro\u00dfb\u00f9rri\ntitle           : Stro\u00dfb\u00f9rri\nswapcase        : sTROSSB\u00d9RRI\ncasefold        : strossb\u00f9rri\nstring.capwords : Stro\u00dfb\u00f9rri\n\noriginal        : \u0125\u00e5\u00e7\u00fd\u0434\u0436\u043a\nupper           : \u0124\u00c5\u00c7\u00dd\u0414\u0416\u041a\nlower           : \u0125\u00e5\u00e7\u00fd\u0434\u0436\u043a\ncapitalize      : \u0124\u00e5\u00e7\u00fd\u0434\u0436\u043a\ntitle           : \u0124\u00e5\u00e7\u00fd\u0434\u0436\u043a\nswapcase        : \u0124\u00c5\u00c7\u00dd\u0414\u0416\u041a\ncasefold        : \u0125\u00e5\u00e7\u00fd\u0434\u0436\u043a\nstring.capwords : \u0124\u00e5\u00e7\u00fd\u0434\u0436\u043a\n\noriginal        : \u01c4\u01c8\u01cc\nupper           : \u01c4\u01c7\u01ca\nlower           : \u01c6\u01c9\u01cc\ncapitalize      : \u01c5\u01c9\u01cc\ntitle           : \u01c5\u01c9\u01cc\nswapcase        : \u01c6\u01c8\u01ca\ncasefold        : \u01c6\u01c9\u01cc\nstring.capwords : \u01c5\u01c9\u01cc\n\n",
+  "stderr": "",
+  "secs": 0.05151724815368652,
+  "interp": "python3",
+  "p": "String-case",
+  "l": "python",
+  "var": "string-case"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Main.java:1: error: unnamed classes are a preview feature and are disabled by default.\nString string = \"alphaBETA\".toLowerCase();\n^\n  (use --enable-preview to enable unnamed classes)\n1 error\nerror: compilation failed\n",
+  "secs": 0.6161899566650391,
+  "p": "String-case",
+  "l": "java",
+  "var": "string-case-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.09879088401794434,
+  "p": "String-case",
+  "l": "javascript",
+  "var": "string-case-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "/usr/bin/ld: /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o: in function `_start':\n(.text+0x1b): undefined reference to `main'\ncollect2: error: ld returned 1 exit status\n",
+  "secs": 0.3194756507873535,
+  "p": "String-case",
+  "l": "cpp",
+  "var": "string-case-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\nstring:          alphaBETA  len: 9 runes\nAll upper case:  ALPHABETA\nAll lower case:  alphabeta\nAll title case:  ALPHABETA\nTitle words:     AlphaBETA\nSwapping case:   ALPHAbeta\n\nstring:          alpha BETA  len: 10 runes\nAll upper case:  ALPHA BETA\nAll lower case:  alpha beta\nAll title case:  ALPHA BETA\nTitle words:     Alpha BETA\nSwapping case:   ALPHA beta\n\nstring:          \u01c4\u01c8\u01cc  len: 3 runes\nAll upper case:  \u01c4\u01c7\u01ca\nAll lower case:  \u01c6\u01c9\u01cc\nAll title case:  \u01c5\u01c8\u01cb\nTitle words:     \u01c5\u01c8\u01cc\nSwapping case:   \u01c5\u01c9\u01ca\n\nstring:          o'hare O'HARE o\u2019hare don't  len: 26 runes\nAll upper case:  O'HARE O'HARE O\u2019HARE DON'T\nAll lower case:  o'hare o'hare o\u2019hare don't\nAll title case:  O'HARE O'HARE O\u2019HARE DON'T\nTitle words:     O'Hare O'HARE O\u2019hare Don'T\nSwapping case:   O'HARE o'hare O\u2019HARE DON'T\n",
+  "stderr": "",
+  "secs": 0.28715085983276367,
+  "p": "String-case",
+  "l": "go",
+  "var": "string-case-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "JALAPE\u00d1O\njalape\u00f1o\n",
+  "stderr": "",
+  "secs": 0.31546568870544434,
+  "p": "String-case",
+  "l": "rust",
+  "var": "string-case"
+ },
+ {
+  "status": "runtime_error",
+  "rc": -6,
+  "stdout": "Enter a series of letters: ",
+  "stderr": "Unhandled exception. System.NullReferenceException: Object reference not set to an instance of an object.\n   at Program.stringCase(String str) in /tmp/hc_234dd_oi/app/Program.cs:line 13\n   at Program.Main(String[] args) in /tmp/hc_234dd_oi/app/Program.cs:line 7\n",
+  "secs": 1.4361767768859863,
+  "p": "String-case",
+  "l": "csharp",
+  "var": "string-case-1"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 255,
+  "stdout": "ALPHABETA\nalphabeta\nAlphaBETA\nfOObar\nFoO BaR BaZ\n",
+  "stderr": "PHP Fatal error:  Uncaught Error: Call to undefined function lcwords() in /tmp/hc_kuuq2wup/main.php:9\nStack trace:\n#0 {main}\n  thrown in /tmp/hc_kuuq2wup/main.php on line 9\n",
+  "secs": 0.021772146224975586,
+  "p": "String-case",
+  "l": "php",
+  "var": "string-case"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.09745240211486816,
+  "p": "String-case",
+  "l": "ruby",
+  "var": "string-case-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "ALPHABETA\nalphabeta\nAlphaBETA\nalphaBETA\n",
+  "stderr": "",
+  "secs": 6.922146558761597,
+  "p": "String-case",
+  "l": "kotlin",
+  "var": "string-case"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "ALPHABETA\nalphabeta\nAlphaBETA\n",
+  "stderr": "",
+  "secs": 0.03946065902709961,
+  "p": "String-case",
+  "l": "ocaml",
+  "var": "string-case"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:0:62: error:\n    Variable not in scope: main :: IO a0\n    Suggested fix: Perhaps use \u2018min\u2019 (imported from Prelude)\n",
+  "secs": 0.18879032135009766,
+  "p": "String-case",
+  "l": "haskell",
+  "var": "string-case"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "\"ALPHABETA\"\n\"alphabeta\"\n\"Alphabeta\"\n",
+  "stderr": "",
+  "secs": 0.4607844352722168,
+  "p": "String-case",
+  "l": "racket",
+  "var": "string-case"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n15\n15\n29\n29\n",
+  "stderr": "",
+  "secs": 0.01274728775024414,
+  "interp": "python3",
+  "p": "Sum-digits-of-an-integer",
+  "l": "python",
+  "var": "sum-digits-of-an-integer-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n15\n15\n29\n29\n90\n",
+  "stderr": "",
+  "secs": 0.9176647663116455,
+  "p": "Sum-digits-of-an-integer",
+  "l": "java",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.1219949722290039,
+  "p": "Sum-digits-of-an-integer",
+  "l": "javascript",
+  "var": "sum-digits-of-an-integer-3"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 15 15 29 29\n",
+  "stderr": "",
+  "secs": 0.5649864673614502,
+  "p": "Sum-digits-of-an-integer",
+  "l": "cpp",
+  "var": "sum-digits-of-an-integer-2"
+ },
+ {
+  "status": "compile_error",
+  "stdout": "",
+  "stderr": "# command-line-arguments\n./main.go:22:14: undefined: SumString\n./main.go:43:13: undefined: SumString\n",
+  "secs": 0.6109130382537842,
+  "p": "Sum-digits-of-an-integer",
+  "l": "go",
+  "var": "sum-digits-of-an-integer-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "10\n",
+  "stderr": "",
+  "secs": 0.23768925666809082,
+  "p": "Sum-digits-of-an-integer",
+  "l": "rust",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n15\n15\n29\n29\n",
+  "stderr": "",
+  "secs": 1.3824076652526855,
+  "p": "Sum-digits-of-an-integer",
+  "l": "csharp",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1\n15\n15\n29\n29\n",
+  "stderr": "PHP Warning:  Undefined variable $result in /tmp/hc_k0t8dq0n/main.php on line 6\nPHP Warning:  Undefined variable $result in /tmp/hc_k0t8dq0n/main.php on line 6\nPHP Warning:  Undefined variable $result in /tmp/hc_k0t8dq0n/main.php on line 6\nPHP Warning:  Undefined variable $result in /tmp/hc_k0t8dq0n/main.php on line 6\nPHP Warning:  Undefined variable $result in /tmp/hc_k0t8dq0n/main.php on line 6\n",
+  "secs": 0.025244951248168945,
+  "p": "Sum-digits-of-an-integer",
+  "l": "php",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.08783149719238281,
+  "p": "Sum-digits-of-an-integer",
+  "l": "ruby",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "The sum of digits is:\n1\tbase 10\t-> 1\n1234\tbase 10\t-> 10\nfe\tbase 16\t-> 29\nf0e\tbase 16\t-> 29\n1010\tbase 2\t-> 2\n777\tbase 8\t-> 21\n16xyz\tbase 36\t-> 109\n",
+  "stderr": "",
+  "secs": 6.431135654449463,
+  "p": "Sum-digits-of-an-integer",
+  "l": "kotlin",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1 15 15 29 29\n",
+  "stderr": "File \"./main.ml\", line 8, characters 36-46:\n8 |   Printf.printf \"%d %d %d %d %d\\n\" (sum_digits 1 10) (sum_digits 12345 10)\n                                        ^^^^^^^^^^\nWarning 6 [labels-omitted]: labels digits, base were omitted in the application of this function.\nFile \"./main.ml\", line 8, characters 54-64:\n8 |   Printf.printf \"%d %d %d %d %d\\n\" (sum_digits 1 10) (sum_digits 12345 10)\n                                                          ^^^^^^^^^^\nWarning 6 [labels-omitted]: labels digits, base were omitted in the application of this function.\nFile \"./main.ml\", line 9, characters 5-15:\n9 |     (sum_digits 123045 10) (sum_digits 0xfe 16) (sum_digits 0xf0e 16)\n         ^^^^^^^^^^\nWarning 6 [labels-omitted]: labels digits, base were omitted in the application of this function.\nFile \"./main.ml\", line 9, characters 28-38:\n9 |     (sum_digits 123045 10) (sum_digits 0xfe 16) (sum_digits 0xf0e 16)\n                                ^^^^^^^^^^\nWarning 6 [labels-omitted]: labels digits, base were omitted in the application of this function.\nFile \"./main.ml\", line 9, characters 49-59:\n9 |     (sum_digits 123045 10) (sum_digits 0xfe 16) (sum_digits 0xf0e 16)\n                                                     ^^^^^^^^^^\nWarning 6 [labels-omitted]: labels digits, base were omitted in the application of this function.\n",
+  "secs": 0.035592079162597656,
+  "p": "Sum-digits-of-an-integer",
+  "l": "ocaml",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "[8,17,12,30]\n[1,10]\n[29,29]\n",
+  "stderr": "",
+  "secs": 0.13624858856201172,
+  "p": "Sum-digits-of-an-integer",
+  "l": "haskell",
+  "var": "sum-digits-of-an-integer-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "(1)_10 = 1\n(1234)_10 = 10\n(254)_16 = 29\n(3854)_16 = 29\n",
+  "stderr": "",
+  "secs": 0.41684675216674805,
+  "p": "Sum-digits-of-an-integer",
+  "l": "racket",
+  "var": "sum-digits-of-an-integer"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "Traceback (most recent call last):\n  File \"/tmp/hc_lm5n6q4f/main.py\", line 43, in <module>\n    main()\n  File \"/tmp/hc_lm5n6q4f/main.py\", line 17, in main\n    fTable(__doc__ + \":\\n\" + \"(1/x^2 over x = 1..1000)\")(\n           ~~~~~~~~^~~~~~~\nTypeError: unsupported operand type(s) for +: 'NoneType' and 'str'\n",
+  "secs": 0.029140710830688477,
+  "interp": "python3",
+  "p": "Sum-of-a-series",
+  "l": "python",
+  "var": "sum-of-a-series-2"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Sum of f(x) from 1.0 to 1000.0 is 1.6439345666815615\n",
+  "stderr": "",
+  "secs": 0.8520820140838623,
+  "p": "Sum-of-a-series",
+  "l": "java",
+  "var": "sum-of-a-series-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.07495760917663574,
+  "p": "Sum-of-a-series",
+  "l": "javascript",
+  "var": "sum-of-a-series-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Sum of f(x) from 1 to 1000 is 1.64393\n",
+  "stderr": "",
+  "secs": 0.47847914695739746,
+  "p": "Sum-of-a-series",
+  "l": "cpp",
+  "var": "sum-of-a-series"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "known:    1.6449340668482264\ncomputed: 1.6439345666815597\n",
+  "stderr": "",
+  "secs": 0.2449355125427246,
+  "p": "Sum-of-a-series",
+  "l": "go",
+  "var": "sum-of-a-series"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "500500\n500500\n",
+  "stderr": "",
+  "secs": 0.200714111328125,
+  "p": "Sum-of-a-series",
+  "l": "rust",
+  "var": "sum-of-a-series"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1.6439345666815615\n",
+  "stderr": "",
+  "secs": 1.1555070877075195,
+  "p": "Sum-of-a-series",
+  "l": "csharp",
+  "var": "sum-of-a-series-1"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1.6439345666816",
+  "stderr": "",
+  "secs": 0.016108036041259766,
+  "p": "Sum-of-a-series",
+  "l": "php",
+  "var": "sum-of-a-series"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "1.64393456668156\n",
+  "stderr": "",
+  "secs": 0.08647727966308594,
+  "p": "Sum-of-a-series",
+  "l": "ruby",
+  "var": "sum-of-a-series"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "Actual sum is 1.6439345666815615\nzeta(2)    is 1.6449340668482264\n",
+  "stderr": "",
+  "secs": 4.73580002784729,
+  "p": "Sum-of-a-series",
+  "l": "kotlin",
+  "var": "sum-of-a-series"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 0.022099971771240234,
+  "p": "Sum-of-a-series",
+  "l": "ocaml",
+  "var": "sum-of-a-series-2"
+ },
+ {
+  "status": "runtime_error",
+  "rc": 1,
+  "stdout": "",
+  "stderr": "\nMain.hs:1:1: error:\n    Parse error: module header, import declaration\n    or top-level declaration expected.\n  |\n1 | (sum . map ((1 /) . (^ 2))) [1 .. 1000]\n  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n",
+  "secs": 0.13401556015014648,
+  "p": "Sum-of-a-series",
+  "l": "haskell",
+  "var": "sum-of-a-series-4"
+ },
+ {
+  "status": "ok",
+  "rc": 0,
+  "stdout": "",
+  "stderr": "",
+  "secs": 1.2466304302215576,
+  "p": "Sum-of-a-series",
+  "l": "racket",
+  "var": "sum-of-a-series"
+ }
+]

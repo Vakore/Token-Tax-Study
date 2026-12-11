@@ -1,0 +1,22 @@
+# Small RQ3 configuration for the pilot / smoke test (TOKENTAX_RQ3=rq3.pilot.yaml).
+# Uses the ungated the-stack-smol backend; languages limited to ones it contains.
+languages: [python, java, go, rust, haskell]
+vocab_sizes: [4000, 8000]
+mixes: [natural, balanced]
+seeds: [0, 1, 2]
+total_bytes: auto
+max_repeat: 4
+heldout_repo_frac: 0.34
+eval_files_per_lang: 100
+min_frequency: 2
+special_tokens: ["<|endoftext|>"]
+filters:
+  min_stars: 0
+  min_commits: 0
+  min_contributors: 0
+  exclude_forks: true
+  licenses: [MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, Unlicense]
+  max_repos_per_lang: 7
+  max_file_bytes: 200000
+  max_bytes_per_repo: 500000
+  max_bytes_per_lang: 2000000

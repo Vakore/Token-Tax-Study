@@ -1,0 +1,18 @@
+{"stage": "tiers", "started": "2026-11-07T06:57:51+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 1.37, "cpu_s": 0.07, "api_usd": 0.0}
+{"stage": "corpus:humanevalx", "started": "2026-11-07T06:57:53+00:00", "host": "vm", "cpus": 4, "n": 820, "status": "ok", "wall_s": 0.06, "cpu_s": 0.06, "api_usd": 0.0}
+{"stage": "corpus:rosetta", "started": "2026-11-07T06:57:53+00:00", "host": "vm", "cpus": 4, "langs": ["apl", "cpp", "csharp", "go", "haskell", "j", "java", "javascript", "kotlin", "ocaml", "php", "python", "racket", "ruby", "rust"], "n": 26600, "status": "ok", "wall_s": 13.63, "cpu_s": 9.95, "api_usd": 0.0}
+{"stage": "normalize:humanevalx", "started": "2026-11-07T06:58:07+00:00", "host": "vm", "cpus": 4, "n": 820, "status": "ok", "wall_s": 15.7, "cpu_s": 57.37, "api_usd": 0.0}
+{"stage": "measure:humanevalx", "started": "2026-11-07T06:58:23+00:00", "host": "vm", "cpus": 4, "n_rows": 3280, "tokenizers": ["cl100k", "o200k", "llama3", "qwen25coder", "starcoder2", "codellama", "codet5", "gpt2"], "status": "ok", "wall_s": 5.99, "cpu_s": 10.02, "api_usd": 0.0}
+{"stage": "normalize:rosetta", "started": "2026-11-07T06:58:29+00:00", "host": "vm", "cpus": 4, "n": 26600, "status": "ok", "wall_s": 536.93, "cpu_s": 1888.74, "api_usd": 0.0}
+{"stage": "measure:rosetta", "started": "2026-11-07T07:07:28+00:00", "host": "vm", "cpus": 4, "n_rows": 106400, "tokenizers": ["cl100k", "o200k", "llama3", "qwen25coder", "starcoder2", "codellama", "codet5", "gpt2"], "status": "ok", "wall_s": 156.43, "cpu_s": 509.95, "api_usd": 0.0}
+{"stage": "analysis:humanevalx-formatted-median", "started": "2026-11-07T07:10:06+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 1.11, "cpu_s": 3.27, "api_usd": 0.0}
+{"stage": "analysis:rosetta-formatted-median", "started": "2026-11-07T07:10:08+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 2.71, "cpu_s": 8.45, "api_usd": 0.0}
+{"stage": "analysis:rosetta-formatted-min", "started": "2026-11-07T07:10:12+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 1.15, "cpu_s": 2.97, "api_usd": 0.0}
+{"stage": "analysis:rosetta-raw-median", "started": "2026-11-07T07:10:14+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 1.29, "cpu_s": 3.35, "api_usd": 0.0}
+{"stage": "analysis:humanevalx-raw-median", "started": "2026-11-07T07:10:16+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 0.55, "cpu_s": 1.61, "api_usd": 0.0}
+{"stage": "analysis:rosetta-stripped-median", "started": "2026-11-07T07:10:18+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 1.13, "cpu_s": 2.78, "api_usd": 0.0}
+{"stage": "analysis:humanevalx-stripped-median", "started": "2026-11-07T07:10:20+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 0.54, "cpu_s": 1.57, "api_usd": 0.0}
+{"stage": "analysis:rosetta-minified-median", "started": "2026-11-07T07:10:21+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 1.1, "cpu_s": 2.72, "api_usd": 0.0}
+{"stage": "analysis:humanevalx-minified-median", "started": "2026-11-07T07:10:23+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 0.53, "cpu_s": 1.55, "api_usd": 0.0}
+{"stage": "analysis:rosetta-formatted-only", "started": "2026-11-07T07:10:24+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 0.87, "cpu_s": 2.21, "api_usd": 0.0}
+{"stage": "analysis:symbolic", "started": "2026-11-07T07:10:26+00:00", "host": "vm", "cpus": 4, "status": "ok", "wall_s": 0.52, "cpu_s": 1.1, "api_usd": 0.0}

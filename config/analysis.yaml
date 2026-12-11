@@ -1,0 +1,12 @@
+# Language sets per source. Fix `rosetta` after the pilot (`python -m tokentax coverage`):
+# TypeScript has only ~60 Rosetta tasks, so it is analysed on HumanEval-style sources only.
+humanevalx: [python, cpp, java, javascript, go]
+rosetta:    [python, java, javascript, cpp, go, rust, csharp, php, ruby, kotlin, ocaml, haskell, racket]
+symbolic:   [python, j, apl]            # analysed separately (non-ASCII glyphs)
+multiple:   [python, java, javascript, typescript, cpp, go, rust, csharp, php, ruby, ocaml, haskell, racket]
+# Rosetta quality filter: keep a variant only if tree-sitter parses it with at most this
+# fraction of bytes inside ERROR/MISSING nodes (languages without a grammar are kept).
+rosetta_max_error_frac: 0.0
+rosetta_max_bytes: 20000
+bootstrap_resamples: 10000
+pilot_problems: 20

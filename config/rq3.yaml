@@ -1,0 +1,22 @@
+# RQ3 retraining grid (proposal section 4). 3 vocab sizes x 2 mixes x 3 corpus samples = 18 tokenizers.
+languages: [python, java, javascript, typescript, cpp, go, rust, csharp, php, ruby, kotlin, ocaml, haskell, racket]
+vocab_sizes: [16000, 32000, 64000]
+mixes: [natural, balanced]
+seeds: [0, 1, 2]
+total_bytes: auto          # bytes per training corpus (same for both mixes); "auto" = largest feasible
+max_repeat: 4              # balanced mix may repeat rare-language data up to this factor (reported)
+heldout_repo_frac: 0.10    # repositories held out for evaluation
+eval_files_per_lang: 500   # held-out files per language used in evaluation
+min_frequency: 2
+special_tokens: ["<|endoftext|>"]
+# repository sampling filters (SEART GitHub Search / GitHub API) -- report these in the paper
+filters:
+  min_stars: 10
+  min_commits: 50
+  min_contributors: 2
+  exclude_forks: true
+  licenses: [MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, ISC, Unlicense]
+  max_repos_per_lang: 400
+  max_file_bytes: 1000000
+  max_bytes_per_repo: 20000000    # no single repository dominates a language
+  max_bytes_per_lang: 300000000

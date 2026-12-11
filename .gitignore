@@ -1,0 +1,39 @@
+.venv/
+tools/
+data/
+results/*
+!results/.gitkeep
+__pycache__/
+*.egg-info/
+.env
+data-pilot/
+results-pilot/
+CLAUDE.md
+# --- paper (kept out of the repository) ---
+paper/
+paper-overleaf.zip
+docs/paper_draft.md
+
+# --- local only ---
+backups/
+logs/
+.cache/
+.claude/
+.pytest_cache/
+.idea/
+.vscode/
+*:Zone.Identifier
+results/analysis-pre-claude/
+results/counts/pre-claude/
+results/rq3-pilot/
+
+# --- dotfiles that don't belong to the project ---
+.bash_profile
+.bashrc
+.profile
+.zprofile
+.zshrc
+.ripgreprc
+.mcp.json
+.gitconfig
+.gitmodules

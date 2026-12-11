@@ -1,0 +1,42 @@
+{
+  "source": "rosetta",
+  "form": "minified",
+  "aggregate": "median",
+  "languages": [
+    "python",
+    "java",
+    "javascript",
+    "cpp",
+    "go",
+    "rust",
+    "csharp",
+    "php",
+    "ruby",
+    "kotlin",
+    "ocaml",
+    "haskell",
+    "racket"
+  ],
+  "bootstrap_resamples": 10000,
+  "n_problems": 231,
+  "tokenizers": [
+    "cl100k",
+    "codellama",
+    "codet5",
+    "gpt2",
+    "llama3",
+    "o200k",
+    "qwen25coder",
+    "starcoder2"
+  ],
+  "variants_per_cell_median": 1.0,
+  "kendall_tau_all_mean": 0.882034632034632,
+  "kendall_tau_recent_mean": 0.9151515151515148,
+  "reorderings_all": [],
+  "reorderings_recent": [],
+  "variance_shares_log_parity": {
+    "language": 0.9615748930769389,
+    "tokenizer": 0.002063908822781062,
+    "interaction": 0.03636119810027999
+  }
+}

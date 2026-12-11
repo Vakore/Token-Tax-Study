@@ -1,0 +1,18 @@
+# List prices used to convert token counts to dollars. Because cost is the subject of the
+# study, every price must carry the date it was recorded and the source URL.
+# Entries with `recorded: null` are placeholders: `python -m tokentax cost` skips them
+# unless --allow-unverified is passed. CHECK AND FILL THESE IN before reporting.
+context_window: 128000
+models:
+  - {model: claude-opus-5-5,  tokenizer: claude,      usd_per_mtok_input: 4.00, recorded: 2026-11-20, source: "https://platform.claude.com/docs/en/about-claude/pricing"}
+  - {model: gpt-4o,           tokenizer: o200k,       usd_per_mtok_input: 2.50, recorded: 2026-11-20, source: "https://developers.openai.com/api/docs/pricing"}
+  # EXCLUDED: gpt-4-turbo is retired. It is not on OpenAI's API pricing page (checked 2026-11-20), and the
+  # archived price page could not be retrieved (2026-12-11). No verifiable price, so cost skips it.
+  - {model: gpt-4-turbo,      tokenizer: cl100k,      usd_per_mtok_input: null, recorded: null, source: "retired; no current official price"}
+  # PROXY: Llama 3 8B is no longer hosted by DeepInfra or Together AI. Llama 3.1 8B uses the same tokenizer
+  # (the 128K-vocabulary Llama 3 tokenizer), so its price stands in for it.
+  # DeepInfra lists "Meta-Llama-3.1-8B-Instruct-Turbo" (an FP8 deployment). Say "proxy" in the paper.
+  - {model: "llama-3.1-8b (DeepInfra; proxy for llama-3-8b)", tokenizer: llama3, usd_per_mtok_input: 0.02, recorded: 2026-11-20, source: "https://deepinfra.com/pricing"}
+  # EXCLUDED: Qwen2.5-Coder-7B is not listed by DeepInfra, Together AI (2026-11-20), OpenRouter (model page 404),
+  # Fireworks or Novita (2026-12-11). No hosted price, so cost skips it.
+  - {model: qwen2.5-coder-7b (hosted), tokenizer: qwen25coder, usd_per_mtok_input: null, recorded: null, source: "not hosted by any provider checked"}
